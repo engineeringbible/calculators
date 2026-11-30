@@ -51,7 +51,7 @@ export const schema = {
     'The plate is sized with Design Guide 1\'s near-optimum rule N ≈ √A1 + Δ and rounded up to whole inches or 10 mm, then checked again for bearing. Grout, the pedestal reinforcement and the column-to-plate weld are not designed here.',
   ],
   notes: [
-    'Verification 2026-11-08: AISC Design Guide 1 (2nd ed.) Example 4.1, a W12×96 (d 12.7 in, bf 12.2 in) with Pu = 700 kips on f\'c = 3 ksi concrete with A2 = A1 and an A36 plate: A1 required 422 in², plate 22 × 20 in, φcPp = 729 kips, n = 5.12 in governs and t = 1.60 in, as in the Guide. Checked by hand.',
+    'Verification 2026-11-08: AISC Design Guide 1 (2nd ed.) Example 4.1, a W12×96 (d 12.7 in, bf 12.2 in) with Pu = 700 kips on f\'c = 3 ksi concrete with A2 = A1 and an A36 plate: A1 required 422 in², plate 22 × 20 in, φcPp = 729 kips, n = 5.12 in governs and t = 1.60 in, as in the Guide. Recomputed independently.',
   ],
   sources: [
     'Fisher, J.M. and Kloiber, L.A. (2006), AISC Steel Design Guide 1: Base Plate and Anchor Rod Design, 2nd ed., section 3.1 (concentric compressive axial loads) and Example 4.1',

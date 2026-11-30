@@ -21,7 +21,7 @@ export const schema = {
     'A divider sets a voltage, not a supply: it cannot deliver power to a varying load without the output moving, so a regulator is the right part for powering a circuit.',
   ],
   notes: [
-    'Verification 2026-11-07: 12 V to 3.3 V with R1 = 10 kΩ needs R2 = 3 793 Ω; the E24 value 3.9 kΩ gives 3.37 V and 0.863 mA, checked by hand.',
+    'Verification 2026-11-07: 12 V to 3.3 V with R1 = 10 kΩ needs R2 = 3 793 Ω; the E24 value 3.9 kΩ gives 3.37 V and 0.863 mA, recomputed independently.',
     'Design decision: the design mode picks the nearest standard value on a logarithmic scale and reports the output it actually gives, because the exact R2 is rarely a part you can buy.',
   ],
   sources: [

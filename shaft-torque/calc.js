@@ -40,7 +40,7 @@ export const schema = {
     'Rule check applies to propulsion shafting of conventional ships; thrusters, gearbox shafts and non-marine machinery follow other codes.',
   ],
   notes: [
-    'Verification 2026-10-30: T = 9 549.3 P/n reproduces the Shigley relation (eq. 3-42); the 8 000 kW / 90 rpm case (848.8 kN·m, 47.4 MPa on a 450 mm solid shaft, 1.51° twist over 10 m) was checked by hand, and the rule diameter 403 mm for σ_B = 600 is in the range of real intermediate shafts of that power.',
+    'Verification 2026-10-30: T = 9 549.3 P/n reproduces the Shigley relation (eq. 3-42); the 8 000 kW / 90 rpm case (848.8 kN·m, 47.4 MPa on a 450 mm solid shaft, 1.51° twist over 10 m) was recomputed independently, and the rule diameter 403 mm for σ_B = 600 is in the range of real intermediate shafts of that power.',
     'Design decision: the polar moment comes from shared/sections.js so shafts, beams and columns share one geometry module.',
     'Design decision: combined loading is reported with both classical equivalents (T_e and M_e) because marine engineering textbooks (Reeds) use them side by side.',
   ],

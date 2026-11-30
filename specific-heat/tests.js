@@ -1,5 +1,5 @@
 /**
- * specific-heat/tests.js — checks against Q = m c ΔT by hand.
+ * specific-heat/tests.js — checks against Q = m c ΔT, recomputed independently.
  * Run: node run-tests.js specific-heat
  */
 import { calculate } from './calc.js';

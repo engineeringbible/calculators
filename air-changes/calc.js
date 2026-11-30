@@ -23,7 +23,7 @@ export const schema = {
     'ASHRAE 62.2 gives the total mechanical ventilation for a whole dwelling from its conditioned floor area and number of bedrooms; infiltration credits and local exhaust requirements are not included.',
   ],
   notes: [
-    'Verification 2026-11-07: a 12 × 15 × 8 ft room (1 440 ft³) at 6 ACH needs 144 cfm (245 m³/h, 68 L/s); a 2 000 ft² three-bedroom house needs 90 cfm under ASHRAE 62.2. Checked by hand.',
+    'Verification 2026-11-07: a 12 × 15 × 8 ft room (1 440 ft³) at 6 ACH needs 144 cfm (245 m³/h, 68 L/s); a 2 000 ft² three-bedroom house needs 90 cfm under ASHRAE 62.2. Recomputed independently.',
   ],
   sources: [
     'ANSI/ASHRAE Standard 62.2-2022, Ventilation and Acceptable Indoor Air Quality in Residential Buildings, 4.1.1 (Q_tot = 0.03 A_floor + 7.5 (N_br + 1))',

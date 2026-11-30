@@ -60,7 +60,7 @@ export const schema = {
     'Parshall flumes must be built to the standard dimensions; the free-flow equations apply while the submergence H_b/H_a stays below 0.5 (1 to 3 in), 0.6 (6 to 9 in) or 0.7 (1 to 8 ft). Accuracy is about ±5 % for weirs and ±3 to 5 % for flumes.',
   ],
   notes: [
-    'Verification 2026-11-08: a 2 ft contracted rectangular weir with 0.5 ft head carries 3.33 × 1.9 × 0.5^1.5 = 2.24 ft³/s (63.3 L/s); a 90° V-notch at 0.5 ft gives 0.446 ft³/s; a 1 ft Parshall flume at 1.00 ft gives 3.95 ft³/s, as in USBR Table A8-12. Checked by hand.',
+    'Verification 2026-11-08: a 2 ft contracted rectangular weir with 0.5 ft head carries 3.33 × 1.9 × 0.5^1.5 = 2.24 ft³/s (63.3 L/s); a 90° V-notch at 0.5 ft gives 0.446 ft³/s; a 1 ft Parshall flume at 1.00 ft gives 3.95 ft³/s, as in USBR Table A8-12. Recomputed independently.',
     'Parshall coefficients and head ranges transcribed from USBR WMM Table 8-6 and the free-flow tables A8-7 to A8-12; the 2 to 8 ft flumes use the table formula Q = 4 W H_a^(1.522 W^0.026), which Table 8-6 rounds to two-decimal exponents.',
   ],
   sources: [

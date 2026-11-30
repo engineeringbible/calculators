@@ -25,7 +25,7 @@ export const schema = {
     'Sodium hypochlorite loses strength in storage, faster when warm; check the strength of the product on delivery and periodically.',
   ],
   notes: [
-    'Verification 2026-11-08: 100 m³/h dosed at 5 mg/L needs 0.5 kg/h of active chemical, 12.0 kg a day; with 12.5 % w/v hypochlorite of density 1 200 kg/m³ the pump delivers 4.00 L/h (25.4 US gal/day), 115.2 kg of product a day. Checked by hand.',
+    'Verification 2026-11-08: 100 m³/h dosed at 5 mg/L needs 0.5 kg/h of active chemical, 12.0 kg a day; with 12.5 % w/v hypochlorite of density 1 200 kg/m³ the pump delivers 4.00 L/h (25.4 US gal/day), 115.2 kg of product a day. Recomputed independently.',
   ],
   sources: [
     'Office of Water Programs, California State University, Sacramento: Water Treatment Plant Operation, Vol. I, chapter on disinfection (chlorine dose = demand + residual; pounds formula lb/day = MGD × mg/L × 8.34)',

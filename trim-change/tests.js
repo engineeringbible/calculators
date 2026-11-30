@@ -8,7 +8,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: 'Shift 120 t forward 45 m, MCTC 240, L 126 m, LCF 60 m from AP: trim 22.5 cm by the head, aft −10.7 cm, forward +11.8 cm',
-    source: 'Derrett & Barrass, Ship Stability for Masters and Mates, ch. 15 (change of trim = w d / MCTC, shared in the ratio of the LCF position); hand calculation',
+    source: 'Derrett & Barrass, Ship Stability for Masters and Mates, ch. 15 (change of trim = w d / MCTC, shared in the ratio of the LCF position); independent calculation',
     run: () => {
       const o = calculate({ lbp_m: 126, draft_fwd_m: 5.5, draft_aft_m: 6.5, lcf_m: 60, tpc: 20, mctc: 240, operation: 'shift', weight_t: 120, shift_m: 45 }).outputs;
       assertClose(o.trim_change_cm, -22.5, { rel: 1e-12 }, 'trim');
@@ -19,7 +19,7 @@ export const tests = [
   },
   {
     name: 'Load 300 t at 110 m from AP (LCF 72 m, TPC 25, MCTC 180, L 150): sinkage 12 cm, trim 63.3 cm by the head, A 7.816 m, F 7.649 m',
-    source: 'Derrett & Barrass ch. 9 and 15 (bodily sinkage then trim about the LCF); hand calculation',
+    source: 'Derrett & Barrass ch. 9 and 15 (bodily sinkage then trim about the LCF); independent calculation',
     run: () => {
       const o = calculate({}).outputs;
       assertClose(o.sinkage_cm, 12, { rel: 1e-12 }, 'sinkage');

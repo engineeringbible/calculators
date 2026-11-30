@@ -23,7 +23,7 @@ export const tests = [
   },
   {
     name: 'Mass and energy balance: W and h of the mix are the dry-air-mass weighted means of the two streams',
-    source: 'ASHRAE Fundamentals Ch. 1, eqs. 46–48 (hand calculation from the stream states)',
+    source: 'ASHRAE Fundamentals Ch. 1, eqs. 46–48 (independent calculation from the stream states)',
     run: () => {
       const o = calculate({ oa_flow_m3s: 1, oa_t_c: 30, oa_hum: 'rh', oa_rh: 0.6, ra_flow_m3s: 3, ra_t_c: 24, ra_hum: 'rh', ra_rh: 0.5 }).outputs;
       const x = o.oa_frac_mass;
@@ -47,7 +47,7 @@ export const tests = [
   },
   {
     name: 'Outdoor-air fraction from temperatures: return 75 °F, outdoor 95 °F, mixed 79 °F gives 20 % and 2 000 of 10 000 cfm',
-    source: 'Energy balance x = (t_RA − t_MA)/(t_RA − t_OA) (hand calculation)',
+    source: 'Energy balance x = (t_RA − t_MA)/(t_RA − t_OA) (independent calculation)',
     run: () => {
       const o = calculate({ mode: 'temps', ra_t_c: F(75), oa_t_c: F(95), ma_t_c: F(79), total_flow_m3s: 10000 * CFM }).outputs;
       assertClose(o.oa_frac_mass, 0.2, { rel: 1e-9 }, 'fraction');

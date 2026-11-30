@@ -35,7 +35,7 @@ export const schema = {
     'The rule of thumb DA ≈ PA + 120 ft × (OAT − ISA temperature) is shown for comparison; it ignores humidity and drifts from the exact value at high altitude and large temperature deviations.',
   ],
   notes: [
-    'Verification 2026-11-08: field 5 000 ft, altimeter 30.10 inHg, OAT 30 °C: station 25.04 inHg, pressure altitude 4 841 ft, ISA 5.4 °C, density altitude 7 608 ft dry; with a 15 °C dew point 7 855 ft; rule of thumb 7 792 ft. ICAO 10 000 ft: 696.8 hPa, −4.8 °C, σ 0.7385 reproduced. Checked by hand.',
+    'Verification 2026-11-08: field 5 000 ft, altimeter 30.10 inHg, OAT 30 °C: station 25.04 inHg, pressure altitude 4 841 ft, ISA 5.4 °C, density altitude 7 608 ft dry; with a 15 °C dew point 7 855 ft; rule of thumb 7 792 ft. ICAO 10 000 ft: 696.8 hPa, −4.8 °C, σ 0.7385 reproduced. Recomputed independently.',
   ],
   sources: [
     'ICAO Doc 7488/3, Manual of the ICAO Standard Atmosphere (extended to 80 km), 3rd ed. 1993 (troposphere relations and tables: 10 000 ft = 696.82 hPa, −4.81 °C, σ = 0.73848)',

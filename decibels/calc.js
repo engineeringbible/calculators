@@ -62,7 +62,7 @@ export const schema = {
     'Levels add as uncorrelated (incoherent) sources: their powers add, so two equal levels give 3 dB more. Coherent signals in phase add their voltages instead and can give up to 6 dB more.',
   ],
   notes: [
-    'Verification 2026-11-08: 10 dBm is 10 mW, −20 dBW and 0.707 V in 50 Ω, which is −3.01 dBV, 117.0 dBµV and −0.79 dBu; 85, 82 and 79 dB add to 87.4 dB. Checked by hand.',
+    'Verification 2026-11-08: 10 dBm is 10 mW, −20 dBW and 0.707 V in 50 Ω, which is −3.01 dBV, 117.0 dBµV and −0.79 dBu; 85, 82 and 79 dB add to 87.4 dB. Recomputed independently.',
   ],
   sources: [
     'IEC 60027-3:2002 Letter symbols to be used in electrical technology, Part 3: Logarithmic and related quantities, and their units (power and root-power quantities, the decibel)',

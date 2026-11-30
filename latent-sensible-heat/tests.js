@@ -26,7 +26,7 @@ export const tests = [
   },
   {
     name: 'Exact split for 80/67 °F to 55/54 °F at 1 000 cfm: sensible 26 440, latent 12 040, total 38 480 Btu/h; sensible + latent = total',
-    source: 'ASHRAE Fundamentals Ch. 1 eq. 30, h = 1.006 t + W (2 501 + 1.86 t); hand calculation (ṁ = 0.546 kg/s, Δh = 20.66 kJ/kg)',
+    source: 'ASHRAE Fundamentals Ch. 1 eq. 30, h = 1.006 t + W (2 501 + 1.86 t); independent calculation (ṁ = 0.546 kg/s, Δh = 20.66 kJ/kg)',
     run: () => {
       const o = calculate(coil).outputs;
       assertClose(o.qs_w / BTU_H, 26440, { abs: 5 }, 'sensible');

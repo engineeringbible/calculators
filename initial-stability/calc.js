@@ -30,7 +30,7 @@ export const schema = {
   ],
   notes: [
     'Design decision: KM is held constant for load/discharge operations (stated in the assumptions) so the calculator stays table-independent; the warning asks for re-entry when the weight exceeds 2 % of displacement.',
-    'Verification 2026-10-30: free-surface moments (20 × 10 m tank, 1 666.7 t·m; two compartments 416.7 t·m), list for a 200 t shift (1.65°) and the loading case (KG 11.042 m) checked by hand against the Derrett formulas; rolling period C = 0.369 for B/d = 3.2, L = 180 m.',
+    'Verification 2026-10-30: free-surface moments (20 × 10 m tank, 1 666.7 t·m; two compartments 416.7 t·m), list for a 200 t shift (1.65°) and the loading case (KG 11.042 m) recomputed independently against the Derrett formulas; rolling period C = 0.369 for B/d = 3.2, L = 180 m.',
     'Design decision: a negative fluid GM raises an error rather than a list, because the ship would then take an angle of loll, which is not a list calculation.',
   ],
   sources: [

@@ -1,5 +1,5 @@
 /**
- * trench-volume/tests.js — checks against hand calculations of trapezoidal trench sections and OSHA slopes.
+ * trench-volume/tests.js — checks against independent calculations of trapezoidal trench sections and OSHA slopes.
  * Run: node run-tests.js trench-volume
  */
 import { calculate } from './calc.js';

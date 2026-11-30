@@ -31,7 +31,7 @@ export const tests = [
   },
   {
     name: 'SWL of 20 mm 6×36 IWRC 1770 with a ferrule eye (0.9) and factor 5: 226.8 / 5 = 45.4 kN = 4.63 t',
-    source: 'EN 13414-1 (coefficient 5, ferrule-secured termination 0.9); hand calculation',
+    source: 'EN 13414-1 (coefficient 5, ferrule-secured termination 0.9); independent calculation',
     run: () => {
       const o = calculate({}).outputs;
       assertClose(o.effective_n, 226843.2, { abs: 0.1 }, 'effective');

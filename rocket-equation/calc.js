@@ -23,7 +23,7 @@ export const schema = {
     'In staging, each stage drops its empty (dry) mass at burnout and the next stage starts with everything above it plus the payload; interstage hardware belongs in the dry mass of the stage it leaves with.',
   ],
   notes: [
-    'Verification 2026-11-08: Isp 300 s (v_e 2 942.0 m/s), 1 000 kg initial and 400 kg final mass: mass ratio 2.5, Δv 2 695.7 m/s, propellant 600 kg (60 %); 3 000 m/s from 400 kg final mass needs 709.0 kg of propellant. Two stages (payload 1 000 kg; 20 000 + 2 000 kg at 280 s; 4 000 + 500 kg at 320 s): 3 567.7 + 4 077.3 = 7 645.0 m/s. Checked by hand.',
+    'Verification 2026-11-08: Isp 300 s (v_e 2 942.0 m/s), 1 000 kg initial and 400 kg final mass: mass ratio 2.5, Δv 2 695.7 m/s, propellant 600 kg (60 %); 3 000 m/s from 400 kg final mass needs 709.0 kg of propellant. Two stages (payload 1 000 kg; 20 000 + 2 000 kg at 280 s; 4 000 + 500 kg at 320 s): 3 567.7 + 4 077.3 = 7 645.0 m/s. Recomputed independently.',
   ],
   sources: [
     'G.P. Sutton and O. Biblarz, Rocket Propulsion Elements, 9th ed., Wiley 2017, Chapter 4 Flight performance (ideal Δv = v_e ln(m0/mf), multistage vehicles) and Chapter 2 (Isp = v_e / g0)',

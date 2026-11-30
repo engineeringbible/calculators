@@ -49,7 +49,7 @@ export const schema = {
     'Altitude and high ambient temperature reduce the output of an engine-driven generator; apply the derating in the manufacturer\'s data.',
   ],
   notes: [
-    'Verification 2026-11-07: the default list runs 4 450 W; the furnace fan has the largest surge, 1 550 W, so the peak is 6 000 W and the running rating at 80 % loading is 5 563 W. Checked by hand.',
+    'Verification 2026-11-07: the default list runs 4 450 W; the furnace fan has the largest surge, 1 550 W, so the peak is 6 000 W and the running rating at 80 % loading is 5 563 W. Recomputed independently.',
   ],
   sources: [
     'ISO 8528-1:2018 Reciprocating internal combustion engine driven alternating current generating sets (ratings, power factor 0.8)',

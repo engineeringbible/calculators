@@ -12,7 +12,7 @@ const FT = 0.3048;
 export const tests = [
   {
     name: '5 000 lb runabout with 200 shp, C = 150: 25 lb/hp and 150 / √25 = 30.0 kn',
-    source: 'Crouch\'s formula and constants as given in Gerr, The Propeller Handbook, ch. 2; hand calculation',
+    source: 'Crouch\'s formula and constants as given in Gerr, The Propeller Handbook, ch. 2; independent calculation',
     run: () => {
       const o = calculate({ mode: 'speed', weight_kg: 5000 * LB, power_w: 200 * HP, hull: 'average' }).outputs;
       assertClose(o.lb_per_hp, 25, { rel: 1e-9 }, 'lb/hp');
@@ -21,7 +21,7 @@ export const tests = [
   },
   {
     name: 'Inverse: 35 kn for the same boat needs 5 000 × (35/150)² = 272.2 shp',
-    source: 'P = W (V/C)²; hand calculation',
+    source: 'P = W (V/C)²; independent calculation',
     run: () => {
       const o = calculate({ mode: 'power', weight_kg: 5000 * LB, target_kn: 35, hull: 'average' }).outputs;
       assertClose(o.power_req_w / HP, 272.222, { abs: 1e-3 }, 'power');

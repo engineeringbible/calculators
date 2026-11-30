@@ -86,7 +86,7 @@ export const tests = [
   },
   {
     name: 'Condensing steam at 100 °C heating 0.2 kg/s of water from 30 °C with UA 1 000 W/K: ε = 1 − e^−1.197 = 0.698, water out 78.8 °C, 40.8 kW, 65.1 kg/h of condensate at 2 257 kJ/kg',
-    source: 'Incropera 7th ed., eq. 11.35a (C_r = 0); hand calculation',
+    source: 'Incropera 7th ed., eq. 11.35a (C_r = 0); independent calculation',
     run: () => {
       const o = calculate({ arrangement: 'condensing', ua_mode: 'ua', ua_w_k: 1000, th_in_c: 100, tc_in_c: 30, m_cold_kg_s: 0.2, cp_cold_j_kgk: 4178, hfg_j_kg: 2257000 }).outputs;
       const eps = 1 - Math.exp(-1000 / 835.6);

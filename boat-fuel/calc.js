@@ -32,7 +32,7 @@ export const schema = {
     'Prices are per litre in any single currency; for a price per US gallon divide by 3.785.',
   ],
   notes: [
-    'Verification 2026-11-08: a 200 hp diesel at 70 % power (104.4 kW) burns 104.4 × 225 = 23.5 kg/h, 27.96 L/h or 7.39 US gal/h; 400 L with 20 % reserve lasts 11.4 h, 229 nmi at 20 kn; at 1.80 per litre 50.3 per hour. Checked by hand.',
+    'Verification 2026-11-08: a 200 hp diesel at 70 % power (104.4 kW) burns 104.4 × 225 = 23.5 kg/h, 27.96 L/h or 7.39 US gal/h; 400 L with 20 % reserve lasts 11.4 h, 229 nmi at 20 kn; at 1.80 per litre 50.3 per hour. Recomputed independently.',
     'Design decision: fuel flow is shown in L/h and US gal/h as plain numbers because the unit library has no L/h or gal/h volume-flow units.',
   ],
   sources: [

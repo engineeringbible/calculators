@@ -61,7 +61,7 @@ export const schema = {
     'Self-capacitance, the wire\'s own inductance and the change of current distribution with frequency are ignored; they matter near the coil\'s self-resonant frequency.',
   ],
   notes: [
-    'Verification 2026-11-08: 20 turns, 1 in diameter and 1 in long give 6.90 µH by Wheeler (400 / 58 = 6.897), 10.03 µH as a long solenoid and 6.90 µH with Nagaoka\'s coefficient 0.6884 for d/l = 1; 24.1 turns give 10 µH. Checked by hand.',
+    'Verification 2026-11-08: 20 turns, 1 in diameter and 1 in long give 6.90 µH by Wheeler (400 / 58 = 6.897), 10.03 µH as a long solenoid and 6.90 µH with Nagaoka\'s coefficient 0.6884 for d/l = 1; 24.1 turns give 10 µH. Recomputed independently.',
   ],
   sources: [
     'Wheeler, H. A., Simple Inductance Formulas for Radio Coils, Proceedings of the IRE, vol. 16, no. 10, 1928, pp. 1398–1400 (single-layer and multilayer formulas)',

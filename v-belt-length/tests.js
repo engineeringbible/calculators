@@ -8,7 +8,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: 'Sheaves 100 and 250 mm on 600 mm centres: L_p = 1 200 + 549.779 + 9.375 = 1 759.154 mm; exact 1 759.166 mm',
-    source: "Shigley's Mechanical Engineering Design, 10th ed., eq. 17-16a and eq. 17-1 (hand calculation)",
+    source: "Shigley's Mechanical Engineering Design, 10th ed., eq. 17-16a and eq. 17-1 (independent calculation)",
     run: () => {
       const o = calculate({ mode: 'length', d_small_m: 0.1, d_large_m: 0.25, c_m: 0.6 }).outputs;
       assertClose(o.length_approx_m * 1000, 1759.154, { abs: 1e-3 }, 'approx');
@@ -18,7 +18,7 @@ export const tests = [
   },
   {
     name: 'Centre distance for an 1 800 mm belt: ¼ {1 250.221 + √(1 250.221² − 2 × 150²)} = 620.579 mm; exact 620.573 mm',
-    source: 'Shigley eq. 17-16b; exact inverse of eq. 17-1 by bisection (hand calculation)',
+    source: 'Shigley eq. 17-16b; exact inverse of eq. 17-1 by bisection (independent calculation)',
     run: () => {
       const o = calculate({ mode: 'centre', d_small_m: 0.1, d_large_m: 0.25, belt_m: 1.8 }).outputs;
       assertClose(o.centre_approx_m * 1000, 620.579, { abs: 1e-3 }, 'approx C');

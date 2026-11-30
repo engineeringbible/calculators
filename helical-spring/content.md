@@ -38,12 +38,12 @@ Stability and dynamics:
 
 ## Worked example
 
-Shigley Example 10-1: a music-wire spring, wire 0.037 in (0.94 mm), outside diameter 7/16 in (11.11 mm), 12.5 total coils squared and ground, free length 1.25 in (31.75 mm), G = 11.75 Mpsi (81 GPa).
+Shigley Example 10-1: a music-wire spring, wire 0.037 in (0.94 mm), outside diameter 7/16 in (11.11 mm), 12.5 total coils squared and ground, free length 1.25 in (31.75 mm). Table 10-5 gives G = 11.85 Mpsi (81.7 GPa) for music wire of this size.
 
 1. D = 0.4005 in (10.17 mm), C = 10.8, K_B = 1.124; N_a = 10.5, L_s = 0.4625 in (11.75 mm).
-2. Rate k = d⁴G/(8D³N_a) = 4.08 lbf/in (714 N/m). Deflection to solid 0.7875 in → F_s = 3.21 lbf (14.3 N).
+2. Rate k = d⁴G/(8D³N_a) = 4.12 lbf/in (721 N/m). Deflection to solid 0.7875 in → F_s = 3.24 lbf (14.4 N).
 3. S_ut = 201/0.037^0.145 = 324 kpsi (2 231 MPa); S_sy = 0.45 × 324 = 146 kpsi.
-4. Stress at solid: 1.124 × 8 × 3.21 × 0.4005/(π × 0.037³) = 72.6 kpsi (500 MPa); n_s = 2.0: the spring can be closed solid without setting.
+4. Stress at solid: 1.124 × 8 × 3.24 × 0.4005/(π × 0.037³) = 73.4 kpsi (506 MPa); n_s = 2.0: the spring can be closed solid without setting.
 5. Buckling: 2.63 × 0.4005/0.5 = 2.11 in > 1.25 in: stable between flat plates. Surge frequency about 260 Hz.
 
 At a working force of 2 lbf the deflection is 0.49 in and the safety factor 3.2.

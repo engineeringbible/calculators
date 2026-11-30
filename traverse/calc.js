@@ -117,7 +117,7 @@ export const schema = {
     'The area is that of the adjusted polygon by the coordinate method, in the square of the distance unit. It assumes the legs do not cross.',
   ],
   notes: [
-    'Verification 2026-11-08: the default four-leg traverse (285.43, 582.10, 442.05 and 591.62 ft, total 1 901.20 ft) has latitude misclosure 0.028, departure misclosure 0.078, linear misclosure 0.083 ft, precision 1 : 22 818 and adjusted area 211 322 ft². The compass rule sums of corrections equal the misclosures exactly. Checked by hand.',
+    'Verification 2026-11-08: the default four-leg traverse (285.43, 582.10, 442.05 and 591.62 ft, total 1 901.20 ft) has latitude misclosure 0.028, departure misclosure 0.078, linear misclosure 0.083 ft, precision 1 : 22 818 and adjusted area 211 322 ft². The compass rule sums of corrections equal the misclosures exactly. Recomputed independently.',
   ],
   sources: [
     'Ghilani, C.D. and Wolf, P.R., Elementary Surveying: An Introduction to Geomatics, 13th ed., Pearson, ch. 10 Traverse Computations (latitudes and departures, compass rule, coordinates)',

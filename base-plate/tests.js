@@ -1,5 +1,5 @@
 /**
- * base-plate/tests.js — checks against AISC Design Guide 1 Example 4.1 and the Design Guide formulas by hand.
+ * base-plate/tests.js — checks against AISC Design Guide 1 Example 4.1 and the Design Guide formulas, recomputed independently.
  * Run: node run-tests.js base-plate
  */
 import { calculate, bearingStrength, supportArea, thickness } from './calc.js';

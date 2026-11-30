@@ -12,7 +12,7 @@ It is for superintendents and newbuilding engineers checking an engine's EIAPP a
 
     Tier I   (built 2000–2010):          17.0 (n < 130) · 45 n^−0.2 (130 ≤ n < 2000) · 9.8 (n ≥ 2000)   g/kWh
     Tier II  (built ≥ 2011, global):     14.4 · 44 n^−0.23 · 7.7
-    Tier III (in a NECA, built ≥ 2016 North America / ≥ 2021 Baltic & North Sea):  3.4 · 9 n^−0.2 · 2.0
+    Tier III (in a NECA, built ≥ 2016 North America / ≥ 2021 Baltic & North Sea / ≥ 2025 Canadian Arctic / contract ≥ March 2026 Norwegian Sea):  3.4 · 9 n^−0.2 · 2.0
     margin = (limit − certified)/limit,   annual NOx [t] = P × load factor × hours × (g/kWh) / 10⁶
 
 ## Assumptions and limitations
@@ -42,7 +42,7 @@ Regulation 13 goes by the ship's construction (keel-laying) date; an engine inst
 No, only inside a NECA; outside it the engine may switch the SCR or EGR off and meet Tier II, which is why both values are shown.
 
 **Which areas are NECAs?**
-North American and United States Caribbean Sea (from 2016 for Tier III) and the Baltic Sea and North Sea (from 2021); others may follow.
+North American and United States Caribbean Sea (from 2016 for Tier III), the Baltic Sea and North Sea (from 2021), and, in force since 1 March 2026, the Canadian Arctic (ships built from 1 January 2025) and the Norwegian Sea (building contract from 1 March 2026, keel from 1 September 2026 without a contract, or delivery from 1 March 2030). The Mediterranean ECA of 2025 covers sulphur only, not NOx.
 
 **How is the certified value obtained?**
 From the parent-engine test on the NOx Technical Code cycle (E2, E3, D2 or C1), recorded in the EIAPP certificate and Technical File.

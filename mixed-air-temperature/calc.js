@@ -51,7 +51,7 @@ export const schema = {
     'If the mixed state is beyond saturation, the excess moisture appears as fog; the dry bulb is then slightly higher than calculated.',
   ],
   notes: [
-    'Verification 2026-11-08: ASHRAE Fundamentals Ch. 1 mixing example, 2 m³/s at 4 °C dry bulb and 2 °C wet bulb with 6.25 m³/s at 25 °C and 50 %: mixed 19.6 °C dry bulb (ASHRAE reads 19.5 °C from the chart), 14.6 °C wet bulb as printed, W = 8.25 g/kg, h = 40.7 kJ/kg, 25.8 % outdoor air by mass. Checked by hand.',
+    'Verification 2026-11-08: ASHRAE Fundamentals Ch. 1 mixing example, 2 m³/s at 4 °C dry bulb and 2 °C wet bulb with 6.25 m³/s at 25 °C and 50 %: mixed 19.6 °C dry bulb (ASHRAE reads 19.5 °C from the chart), 14.6 °C wet bulb as printed, W = 8.25 g/kg, h = 40.7 kJ/kg, 25.8 % outdoor air by mass. Recomputed independently.',
   ],
   sources: [
     'ASHRAE Handbook — Fundamentals (2017), Chapter 1 Psychrometrics: eqs. 30, 33, 35 and adiabatic mixing of two moist airstreams (eqs. 46–48) with its worked example',

@@ -31,7 +31,7 @@ export const schema = {
     'The charger\'s own losses and any load running from the battery while it charges are not included.',
   ],
   notes: [
-    'Verification 2026-11-07: a 100 Ah flooded lead-acid battery from 50 % to 100 % at 10 A needs 50 Ah / (10 × 0.85) = 5.88 h at 0.10 C. Checked by hand.',
+    'Verification 2026-11-07: a 100 Ah flooded lead-acid battery from 50 % to 100 % at 10 A needs 50 Ah / (10 × 0.85) = 5.88 h at 0.10 C. Recomputed independently.',
   ],
   sources: [
     'Linden\'s Handbook of Batteries, 4th ed., ch. 16 (lead-acid charging and efficiency), ch. 26 (lithium-ion charging, CC-CV)',

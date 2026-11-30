@@ -21,7 +21,7 @@ export const schema = {
     'The allowable bearing pressure comes from the geotechnical report or the building code\'s presumptive values (for example IBC Table 1806.2); the soil bearing capacity calculator estimates it from soil strength.',
   ],
   notes: [
-    'Verification 2026-11-07: 800 kN on soil allowing 200 kPa, with a 0.5 m footing under 0.5 m of soil: net 179 kPa, 4.47 m², 2.114 m square, rounded to 2.15 m, actual 194.1 kPa. Checked by hand.',
+    'Verification 2026-11-07: 800 kN on soil allowing 200 kPa, with a 0.5 m footing under 0.5 m of soil: net 179 kPa, 4.47 m², 2.114 m square, rounded to 2.15 m, actual 194.1 kPa. Recomputed independently.',
   ],
   sources: [
     'ACI 318-19, Building Code Requirements for Structural Concrete, §13.3.1.1 (base area from unfactored loads and permissible soil pressure)',

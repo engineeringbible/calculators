@@ -75,7 +75,7 @@ export const schema = {
     'UA is the clean or service value the user enters; fouling, fin efficiency and wall resistance must already be in it.',
   ],
   notes: [
-    'Verification 2026-11-08: Incropera Example 11.1 rated with ε-NTU (oil 0.1 kg/s, 2 131 J/(kg·K), 100 °C in; water 0.2 kg/s, 4 178 J/(kg·K), 30 °C in; U = 38.1 W/(m²·K), A = 5.176 m², counterflow) gives NTU 0.925, C_r 0.255, ε 0.571, q = 8 521 W, oil out 60.0 °C and water out 40.2 °C, matching the LMTD solution of the example and the heat-exchanger-lmtd calculator. Checked by hand.',
+    'Verification 2026-11-08: Incropera Example 11.1 rated with ε-NTU (oil 0.1 kg/s, 2 131 J/(kg·K), 100 °C in; water 0.2 kg/s, 4 178 J/(kg·K), 30 °C in; U = 38.1 W/(m²·K), A = 5.176 m², counterflow) gives NTU 0.925, C_r 0.255, ε 0.571, q = 8 521 W, oil out 60.0 °C and water out 40.2 °C, matching the LMTD solution of the example and the heat-exchanger-lmtd calculator. Recomputed independently.',
     'Verification: for one shell pass the duty equals U A F LMTD with the Bowman F factor of the LMTD calculator to 10⁻⁹, and the cross-flow approximation stays within 4 % of the exact series (Kays and London: ε = 0.476 at C_r = 1, NTU = 1) for C_r 0.25 to 1 and NTU 0.25 to 5.',
   ],
   sources: [

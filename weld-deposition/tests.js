@@ -1,5 +1,5 @@
 /**
- * weld-deposition/tests.js — checks against the Kobe Steel consumption formula and hand calculations of weld areas.
+ * weld-deposition/tests.js — checks against the Kobe Steel consumption formula and independent calculations of weld areas.
  * Run: node run-tests.js weld-deposition
  */
 import { calculate, weldArea, EFFICIENCY } from './calc.js';
@@ -22,7 +22,7 @@ export const tests = [
   },
   {
     name: 'Wire and arc time: 0.5176 kg of 1.2 mm wire (8.878 g/m) is 58.3 m; 0.4918 kg at 3 kg/h is 9.84 min of arc',
-    source: 'Wire mass per length ρ π d²/4; arc time = deposit / deposition rate (hand calculation)',
+    source: 'Wire mass per length ρ π d²/4; arc time = deposit / deposition rate (independent calculation)',
     run: () => {
       const o = calculate(V10).outputs;
       assertClose(o.wire_m, 58.306, { abs: 0.001 }, 'wire');
@@ -31,7 +31,7 @@ export const tests = [
   },
   {
     name: 'Fillet: 1/4 in leg is 0.03125 in², 0.106 lb per foot of steel (0.2836 lb/in³); SMAW at 55 % with 0.03 kg rods needs 30 rods for 10 ft',
-    source: 'A = z²/2 (hand calculation); Kobe Steel E = 55 % for covered electrodes',
+    source: 'A = z²/2 (independent calculation); Kobe Steel E = 55 % for covered electrodes',
     run: () => {
       const o = calculate({ joint: 'fillet', leg_m: 0.25 * IN, reinforcement: 0, length_m: 3.048, process: 'smaw', electrode_kg: 0.03 }).outputs;
       assertClose(o.area_m2 / (IN * IN), 0.03125, { rel: 1e-9 }, 'area');

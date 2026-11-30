@@ -41,7 +41,7 @@ export const schema = {
     'ASCE 7-16: C_e from Table 7.3-1 (simplified to fully exposed 0.9, partially exposed 1.0, sheltered 1.2 for surface roughness B and C); C_t from Table 7.3-2; I_s from Table 1.5-2. ASCE 7-22 changed the ground snow maps and removed I_s; use the edition your building code adopts.',
   ],
   notes: [
-    'Verification 2026-11-07: EN with s_k = 1.0 kPa, normal exposure and a 35° roof gives μ1 = 0.667 and 0.667 kPa; ASCE 7-16 with p_g = 30 psf, partially exposed, heated, risk category II, flat roof: p_f = 21 psf, minimum 20 psf, so 21 psf. Checked by hand.',
+    'Verification 2026-11-07: EN with s_k = 1.0 kPa, normal exposure and a 35° roof gives μ1 = 0.667 and 0.667 kPa; ASCE 7-16 with p_g = 30 psf, partially exposed, heated, risk category II, flat roof: p_f = 21 psf, minimum 20 psf, so 21 psf. Recomputed independently.',
   ],
   sources: [
     'EN 1991-1-3:2003 + A1:2015, Actions on structures — Snow loads: eq. (5.1), Tables 5.1 and 5.2',

@@ -38,7 +38,7 @@ export const schema = {
     'The waste allowance on bricks covers cutting and breakage; 5 % is common for plain walls, more with many openings and corners.',
   ],
   notes: [
-    'Verification 2026-11-08: a 20 × 8 ft wall less a 12 ft² window in modular brick with ⅜ in joints is 148 ft² × 6.857 = 1 015 bricks, 1 066 with 5 % waste; mortar 8.18 ft³ (8.06 ft³ per 1 000 bricks, BIA TN 10 Table 4: 8.1); 27 bags of 80 lb. Checked by hand.',
+    'Verification 2026-11-08: a 20 × 8 ft wall less a 12 ft² window in modular brick with ⅜ in joints is 148 ft² × 6.857 = 1 015 bricks, 1 066 with 5 % waste; mortar 8.18 ft³ (8.06 ft³ per 1 000 bricks, BIA TN 10 Table 4: 8.1); 27 bags of 80 lb. Recomputed independently.',
     'BIA TN 10 lists 675 modular bricks per 100 ft² because three modular courses fill 8 in; with joints of exactly ⅜ in the count is 686. Its non-modular mortar column is 1.73 times the geometric volume, apparently in³ per brick; the geometric method is used here.',
   ],
   sources: [

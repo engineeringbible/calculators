@@ -34,7 +34,7 @@ export const schema = {
     'kW and PS (metric horsepower, 75 kgf·m/s = 735.5 W) are the same power in other units; 1 hp (mechanical) = 745.7 W.',
   ],
   notes: [
-    'Verification 2026-11-08: 400 lbf·ft at 5 000 rpm is 380.8 hp, 284.0 kW, 386.1 PS at the crank and 323.7 hp at the wheels with a 15 % loss. A 3 500 lb car trapping 113.6 mph gives 400.5 hp by the Hale constants (3 500 × (113.6 / 234)³). Checked by hand.',
+    'Verification 2026-11-08: 400 lbf·ft at 5 000 rpm is 380.8 hp, 284.0 kW, 386.1 PS at the crank and 323.7 hp at the wheels with a 15 % loss. A 3 500 lb car trapping 113.6 mph gives 400.5 hp by the Hale constants (3 500 × (113.6 / 234)³). Recomputed independently.',
     'The constants are those tabulated by McCaul (2014, Table 2) for Patrick Hale (Quarter Jr.), Geoffrey Fox and Roger Huntington; ET × mph is the same constant for every car with one set of constants (5.825 × 234 = 1 363).',
   ],
   sources: [

@@ -52,7 +52,7 @@ export const schema = {
     'The yearly energy from heating degree-days assumes the same heat loss coefficient all season and ignores solar and internal gains, so it overestimates the bill for well-glazed or busy buildings.',
   ],
   notes: [
-    'Verification 2026-11-07: the default house (walls 100 m² at 0.30, windows 20 m² at 1.4, roof 60 m² at 0.18, floor 60 m² at 0.25, door 2 m² at 1.8, 150 m³ at 0.5 ACH, 21 °C inside and −3 °C outside) loses 2 098 W through the fabric and 606 W by ventilation, 2 703 W in total. Checked by hand.',
+    'Verification 2026-11-07: the default house (walls 100 m² at 0.30, windows 20 m² at 1.4, roof 60 m² at 0.18, floor 60 m² at 0.25, door 2 m² at 1.8, 150 m³ at 0.5 ACH, 21 °C inside and −3 °C outside) loses 2 098 W through the fabric and 606 W by ventilation, 2 703 W in total. Recomputed independently.',
   ],
   sources: [
     'EN 12831-1:2017 Energy performance of buildings — Method for calculation of the design heat load (transmission and ventilation heat loss)',

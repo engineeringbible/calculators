@@ -40,7 +40,7 @@ export const tests = [
   },
   {
     name: 'Multilayer, mean radius 0.5 in, length 0.5 in, depth 0.45 in, 100 turns: 0.8 × 0.25 × 10⁴ / (3 + 4.5 + 4.5) = 166.7 µH',
-    source: 'Wheeler, Proc. IRE 16 (1928) multilayer formula, hand calculation',
+    source: 'Wheeler, Proc. IRE 16 (1928) multilayer formula, independent calculation',
     run: () => {
       const o = calculate({ type: 'multi', diameter_m: IN, length_m: 0.5 * IN, depth_m: 0.45 * IN, turns: 100 }).outputs;
       assertClose(o.l_uh, 2000 / 12, { rel: 1e-12 }, 'L');

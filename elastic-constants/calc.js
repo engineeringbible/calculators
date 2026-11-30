@@ -36,7 +36,7 @@ export const schema = {
     'Measured E, G and ν of real alloys are often not exactly consistent with G = E/(2(1 + ν)), because they come from different tests and textured products; differences of a few per cent are normal.',
   ],
   notes: [
-    'Verification 2026-11-08: steel with E = 210 GPa and ν = 0.3 gives G = 80.77 GPa (EN 1993-1-1 rounds to 81 GPa), K = 175.0 GPa, λ = 121.2 GPa and M = 282.7 GPa. Checked by hand.',
+    'Verification 2026-11-08: steel with E = 210 GPa and ν = 0.3 gives G = 80.77 GPa (EN 1993-1-1 rounds to 81 GPa), K = 175.0 GPa, λ = 121.2 GPa and M = 282.7 GPa. Recomputed independently.',
     'Data check: EN 1999-1-1 gives aluminium E = 70 000 MPa, G = 27 000 MPa and ν = 0.3; the relation gives G = 26 923 MPa, so the code value is rounded. Copper C11000 (National Bronze data sheet, E 17 000 ksi, G 6 400 ksi) implies ν = 0.328.',
   ],
   sources: [

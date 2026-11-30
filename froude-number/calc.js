@@ -32,7 +32,7 @@ export const schema = {
     'Length regimes are indicative: hull speed at Fn 0.40, the main resistance hump near Fn 0.5. For fast craft the volumetric Froude number Fn_∇ separates displacement (below 1), semi-planing (1 to 3) and planing (above 3) after Savitsky.',
   ],
   notes: [
-    'Verification 2026-11-08: a ship 180 m long at 14 kn has Fn = 7.202 / √(9.80665 × 180) = 0.171; in 20 m of water Fn_h = 0.514 and the critical speed √(9.80665 × 20) = 14.00 m/s = 27.2 kn. Checked by hand.',
+    'Verification 2026-11-08: a ship 180 m long at 14 kn has Fn = 7.202 / √(9.80665 × 180) = 0.171; in 20 m of water Fn_h = 0.514 and the critical speed √(9.80665 × 20) = 14.00 m/s = 27.2 kn. Recomputed independently.',
   ],
   sources: [
     'E.V. Lewis (ed.), Principles of Naval Architecture, 2nd rev. (SNAME, 1988), Vol. II ch. 5: Froude number, wave-making resistance, humps and hollows, and shallow-water effects',

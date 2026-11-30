@@ -8,7 +8,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: 'Open belt 100/250 mm on 600 mm centres at 1 450 rpm: ratio 2.5, 580 rpm, 7.592 m/s, wrap 165.64°, L = 1 759.17 mm',
-    source: "Shigley's Mechanical Engineering Design, 10th ed., eq. 17-1 (hand calculation)",
+    source: "Shigley's Mechanical Engineering Design, 10th ed., eq. 17-1 (independent calculation)",
     run: () => {
       const o = calculate({ arrangement: 'open', d1_m: 0.1, d2_m: 0.25, c_m: 0.6, n1_rpm: 1450 }).outputs;
       assertClose(o.ratio, 2.5, { rel: 1e-12 }, 'ratio');
@@ -20,7 +20,7 @@ export const tests = [
   },
   {
     name: 'Crossed belt, same pulleys: wrap 213.92° on both, L = √(1.44 − 0.1225) + 0.175 × 3.7335 = 1 801.19 mm',
-    source: "Shigley eq. 17-1, crossed belt (hand calculation)",
+    source: "Shigley eq. 17-1, crossed belt (independent calculation)",
     run: () => {
       const o = calculate({ arrangement: 'crossed', d1_m: 0.1, d2_m: 0.25, c_m: 0.6 }).outputs;
       assertClose((o.wrap_small_rad * 180) / Math.PI, 213.9155, { abs: 1e-3 }, 'wrap');

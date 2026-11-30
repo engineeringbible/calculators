@@ -20,7 +20,7 @@ export const schema = {
     'For three-phase the load is balanced and the voltage is line-to-line.',
   ],
   notes: [
-    'Verification 2026-11-07: a 22 kW electrical load at 400 V three-phase and 0.85 draws 37.4 A; a 22 kW motor at 93 % efficiency draws 40.2 A. Checked by hand.',
+    'Verification 2026-11-07: a 22 kW electrical load at 400 V three-phase and 0.85 draws 37.4 A; a 22 kW motor at 93 % efficiency draws 40.2 A. Recomputed independently.',
   ],
   sources: [
     'Hughes, Electrical and Electronic Technology, 12th ed., ch. "Three-phase systems" (I = P / (√3 V_L cos φ))',

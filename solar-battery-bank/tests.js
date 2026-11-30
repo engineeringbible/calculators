@@ -1,5 +1,5 @@
 /**
- * solar-battery-bank/tests.js — checks against the IEEE 485 temperature table and hand calculations of the bank.
+ * solar-battery-bank/tests.js — checks against the IEEE 485 temperature table and independent calculations of the bank.
  * Run: node run-tests.js solar-battery-bank
  */
 import { calculate, ieee485Factor } from './calc.js';
@@ -10,7 +10,7 @@ const fToC = (f) => ((f - 32) * 5) / 9;
 export const tests = [
   {
     name: '3 kWh/day, 3 days, 90 % inverter, flooded 50 %, 50 °F: 10 kWh, factor 1.19, 23.8 kWh, 991.7 Ah at 24 V, 2 × 5 of 12 V 200 Ah',
-    source: 'Hand calculation from E = E_day × days / η, C = E k_T / DoD; IEEE 485 Table 1 (50 °F → 1.19)',
+    source: 'Independent calculation from E = E_day × days / η, C = E k_T / DoD; IEEE 485 Table 1 (50 °F → 1.19)',
     run: () => {
       const o = calculate({ daily_wh: 3000, autonomy_days: 3, chemistry: 'flooded', derating: 'table', temp_c: 10, inverter_eff: 0.9, margin: 0, system_v: 24, battery_v: 12, battery_ah: 200 }).outputs;
       assertClose(o.bank_energy_wh, 10000, { rel: 1e-12 }, 'bank energy');
@@ -37,7 +37,7 @@ export const tests = [
   },
   {
     name: 'LiFePO4 at 80 %, 10 kWh for one day through a 95 % inverter at 51.2 V: 13.16 kWh, 257.0 Ah, 4 × 3 of 12.8 V 100 Ah',
-    source: 'Hand calculation: 10 000 / 0.95 / 0.8 = 13 158 Wh; / 51.2 V = 257.0 Ah',
+    source: 'Independent calculation: 10 000 / 0.95 / 0.8 = 13 158 Wh; / 51.2 V = 257.0 Ah',
     run: () => {
       const o = calculate({ daily_wh: 10000, autonomy_days: 1, chemistry: 'lifepo4', derating: 'none', inverter_eff: 0.95, system_v: 51.2, battery_v: 12.8, battery_ah: 100 }).outputs;
       assertClose(o.required_wh, 13157.89, { abs: 0.01 }, 'Wh');

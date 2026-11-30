@@ -12,7 +12,7 @@ const CC = 1e-6;
 export const tests = [
   {
     name: '4.030 × 3.480 in, 64 cc chamber, 0.041 in gasket of 4.100 in, 0.025 in deck, 5 cc reliefs: 727.4 cc swept, 83.1 cc clearance, 9.75:1',
-    source: 'Hand calculation: π/4 b² s = 44.389 in³ = 727.41 cc; gasket π/4 × 4.1² × 0.041 = 0.5413 in³ = 8.870 cc; deck 0.3189 in³ = 5.226 cc',
+    source: 'Independent calculation: π/4 b² s = 44.389 in³ = 727.41 cc; gasket π/4 × 4.1² × 0.041 = 0.5413 in³ = 8.870 cc; deck 0.3189 in³ = 5.226 cc',
     run: () => {
       const o = calculate({ bore_m: 4.03 * IN, stroke_m: 3.48 * IN, chamber_m3: 64 * CC, gasket_bore_m: 4.1 * IN, gasket_t_m: 0.041 * IN, deck_m: 0.025 * IN, piston_m3: 5 * CC, cylinders: 8 }).outputs;
       assertClose(o.swept_m3 / CC, 727.41, { abs: 0.01 }, 'swept');
@@ -45,7 +45,7 @@ export const tests = [
   },
   {
     name: 'A 5 cc dome instead of 5 cc of reliefs removes 10 cc of clearance and raises the ratio to 10.95',
-    source: 'Sign convention of the piston volume (dome negative); hand calculation (810.508 − 10) / 73.096',
+    source: 'Sign convention of the piston volume (dome negative); independent calculation (810.508 − 10) / 73.096',
     run: () => {
       const o = calculate({ piston_m3: -5 * CC }).outputs;
       assertClose(o.clearance_m3 / CC, 73.096, { abs: 0.001 }, 'clearance');

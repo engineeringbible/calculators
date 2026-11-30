@@ -30,7 +30,7 @@ export const schema = {
     'Built-in fluid properties are reference values at the stated temperature; oils and fuels vary widely between grades, so use the custom fluid with the data sheet values when it matters.',
   ],
   notes: [
-    'Verification 2026-11-07: water at 20 °C, 1.5 m/s in a 50 mm bore gives Re = 74 701 by hand; a 300 × 200 mm duct has D_h = 0.24 m; the fluid table (shared/fluids.js) is identical to pipe-flow so the two calculators agree.',
+    'Verification 2026-11-07: water at 20 °C, 1.5 m/s in a 50 mm bore gives Re = 74 701, recomputed independently; a 300 × 200 mm duct has D_h = 0.24 m; the fluid table (shared/fluids.js) is identical to pipe-flow so the two calculators agree.',
     'Design decision: the regime text names the geometry\'s own limits, because the same Reynolds number is turbulent in a pipe and laminar on a plate.',
   ],
   sources: [

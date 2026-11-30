@@ -32,7 +32,7 @@ El resultado es el menor calibre AWG y la menor sección métrica IEC 60228 con 
 
 ## Hipótesis y limitaciones
 
-- El cable se dimensiona solo por caída de tensión. También debe transportar la corriente con seguridad, y eso lo fija el reglamento de instalaciones según el aislamiento y el tipo de instalación: NEC Table 310.16 y 240.4(D) en EE. UU., IEC 60364-5-52 en otros lugares. Usa la mayor de las dos secciones.
+- El cable debe cumplir la caída de tensión y además transportar la corriente con seguridad. La calculadora da los dos calibres AWG y el mayor de ambos: el de corriente sale de la NEC Table 310.16 (columna de 75 °C, hasta tres conductores con carga, 30 °C de ambiente) y de 240.4(D), antes de aplicar correcciones por un local más caliente, más conductores o bornes de 60 °C. En un tendido corto manda la corriente, no la caída. La sección métrica sale solo de la caída; comprueba su intensidad admisible en IEC 60364-5-52 según el método de instalación.
 - Se desprecia la reactancia. Eso queda del lado de la seguridad para cables de hasta unos 1/0 AWG o 50 mm². Para alimentaciones de CA mayores con un factor de potencia bajo, usa la calculadora de sección de cable, que incluye la reactancia.
 - La longitud es de ida, de la alimentación a la carga. La fórmula añade el camino de retorno.
 - La temperatura del conductor por defecto es 75 °C porque la tabla de resistencias del NEC la usa. Un cable poco cargado trabaja más frío, así que la caída real es algo menor.

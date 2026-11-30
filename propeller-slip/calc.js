@@ -85,13 +85,13 @@ export const schema = {
   ],
   // the worked example of content.md: "Load this example" on the page, and checked against the article (shared/example.js)
   example: {
-    inputs: {}, // the defaults are this example
+    inputs: { current_kn: 2, wake_fraction: 0.25 },
     results: {
       vt_kn: '17.49 kn',
       engine_distance_day_nmi: '419.9 nmi',
       apparent_slip_pct: '19.98 %',
-      slip_stw_pct: '19.98 %',
-      real_slip_pct: '19.98 %',
+      slip_stw_pct: '31.4 %',
+      real_slip_pct: '48.6 %',
       observed_distance_day_nmi: '336 nmi',
       revs_per_nmi: '385.7',
     },

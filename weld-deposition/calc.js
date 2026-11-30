@@ -38,7 +38,7 @@ export const schema = {
     'Steel weld metal is taken at 7 850 kg/m³; change the density for stainless steel or aluminium.',
   ],
   notes: [
-    'Verification 2026-11-08: a 10 mm single-V butt weld with a 60° included angle, 2 mm gap, 2 mm root face and 10 % reinforcement has 56.95 mm² of bevel and gap and 62.65 mm² in all; 1 m weighs 0.4918 kg, needs 0.5176 kg of GMAW wire (95 %), 58.3 m of 1.2 mm wire and 9.8 minutes of arc time at 3 kg/h. Checked by hand.',
+    'Verification 2026-11-08: a 10 mm single-V butt weld with a 60° included angle, 2 mm gap, 2 mm root face and 10 % reinforcement has 56.95 mm² of bevel and gap and 62.65 mm² in all; 1 m weighs 0.4918 kg, needs 0.5176 kg of GMAW wire (95 %), 58.3 m of 1.2 mm wire and 9.8 minutes of arc time at 3 kg/h. Recomputed independently.',
   ],
   sources: [
     'Kobe Steel, The ABC\'s of Arc Welding — How to calculate welding consumption: C = (A1 + A2) × L × G / E × 1/10, E = 55 % SMAW, 95 % GMAW, 90 % FCAW, 100 % SAW',

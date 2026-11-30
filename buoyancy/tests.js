@@ -10,7 +10,7 @@ const G = 9.80665;
 export const tests = [
   {
     name: 'A 0.2 m³ body of 150 kg in sea water: buoyancy 1 025 × 9.80665 × 0.2 = 2 010.4 N, net +539.4 N, floats 73.2 % immersed',
-    source: 'Archimedes\' principle (White, Fluid Mechanics §2.8); hand calculation',
+    source: 'Archimedes\' principle (White, Fluid Mechanics §2.8); independent calculation',
     run: () => {
       const o = calculate({ shape: 'volume', volume_m3: 0.2, count: 1, mass_kg: 150, water: 'sea' }).outputs;
       assertClose(o.max_buoyancy_n, 2010.363, { abs: 1e-3 }, 'buoyancy');
@@ -21,7 +21,7 @@ export const tests = [
   },
   {
     name: 'Box 6 × 2 × 1 m carrying 2 000 kg in sea water floats at 2 000 / (1 025 × 12) = 0.163 m',
-    source: 'T = m / (ρ L B) (Derrett & Barrass, box-shaped vessels); hand calculation',
+    source: 'T = m / (ρ L B) (Derrett & Barrass, box-shaped vessels); independent calculation',
     run: () => {
       const o = calculate({ shape: 'box', length_m: 6, width_m: 2, height_m: 1, count: 1, mass_kg: 2000, water: 'sea', freeboard_m: 0.2 }).outputs;
       assertClose(o.draft_m, 2000 / (1025 * 12), { rel: 1e-12 }, 'draught');
@@ -30,7 +30,7 @@ export const tests = [
   },
   {
     name: 'Horizontal cylinder: half immersed carries half its volume; two 0.6 m × 6 m tubes with 1 500 kg float at 0.273 m',
-    source: 'Circular segment area r² acos((r − h)/r) − (r − h)√(2rh − h²); hand calculation',
+    source: 'Circular segment area r² acos((r − h)/r) − (r − h)√(2rh − h²); independent calculation',
     run: () => {
       assertClose(segmentArea(0.3, 0.3), (Math.PI * 0.09) / 2, { rel: 1e-12 }, 'half');
       assertClose(cylinderDraft(0.3, (Math.PI * 0.09) / 2), 0.3, { abs: 1e-9 }, 'inverse');
@@ -42,7 +42,7 @@ export const tests = [
   },
   {
     name: 'Upright drum 0.57 m diameter: 100 kg in fresh water sinks 100 / (1 000 × 0.2552) = 0.392 m',
-    source: 'T = m / (ρ π D²/4); hand calculation',
+    source: 'T = m / (ρ π D²/4); independent calculation',
     run: () => {
       const o = calculate({ shape: 'vcyl', diameter_m: 0.57, height_m: 0.88, count: 1, mass_kg: 100, water: 'fresh', freeboard_m: 0 }).outputs;
       assertClose(o.draft_m, 100 / (1000 * Math.PI * 0.57 ** 2 / 4), { rel: 1e-12 }, 'draught');

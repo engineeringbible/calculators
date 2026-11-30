@@ -33,7 +33,7 @@ export const schema = {
     'Water vapour is not separated out: a humid gas gives a wet standard flow; dry-basis flows need the moisture content removed first.',
   ],
   notes: [
-    'Verification 2026-11-08: 500 Nm³/h of air (28.964 g/mol) is 646.1 kg/h; at 8 bar absolute and 20 °C its density is 9.507 kg/m³, so it flows at 67.97 m³/h, 40.0 ACFM, and 9.62 m/s in a 50 mm bore. Checked by hand.',
+    'Verification 2026-11-08: 500 Nm³/h of air (28.964 g/mol) is 646.1 kg/h; at 8 bar absolute and 20 °C its density is 9.507 kg/m³, so it flows at 67.97 m³/h, 40.0 ACFM, and 9.62 m/s in a 50 mm bore. Recomputed independently.',
   ],
   sources: [
     'ISO 13443:1996 Natural gas — Standard reference conditions (15 °C, 101.325 kPa); DIN 1343:1990 Reference conditions, normal conditions (0 °C, 101.325 kPa)',

@@ -44,7 +44,7 @@ export const schema = {
     'The preheat is the minimum to avoid hydrogen cold cracking in the heat-affected zone of a butt weld; restraint, hardness limits, the welding procedure and the governing code may require more. Heat input Q here is the effective value (arc energy × thermal efficiency).',
   ],
   notes: [
-    'Verification 2026-11-08: C 0.18, Mn 1.40, Si 0.30, Cr 0.05, Mo 0.02, V 0.01, Ni 0.05, Cu 0.10: CE(IIW) 0.439, CE(AWS) 0.489, Pcm 0.271, CET 0.331; EN 1011-2 preheat for 30 mm, HD 5 ml/100 g, Q 1.0 kJ/mm = 108 °C. Checked by hand.',
+    'Verification 2026-11-08: C 0.18, Mn 1.40, Si 0.30, Cr 0.05, Mo 0.02, V 0.01, Ni 0.05, Cu 0.10: CE(IIW) 0.439, CE(AWS) 0.489, Pcm 0.271, CET 0.331; EN 1011-2 preheat for 30 mm, HD 5 ml/100 g, Q 1.0 kJ/mm = 108 °C. Recomputed independently.',
     'Formula provenance: the CET, Pcm and IIW expressions, the preheat equation and its validity ranges were checked against the Dillinger welding tool documentation of EN 1011-2 method B; the Si/6 term of AWS D1.1 against the TWI FAQ on carbon equivalent formulae.',
   ],
   sources: [

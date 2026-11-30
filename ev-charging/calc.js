@@ -34,7 +34,7 @@ export const schema = {
     'The price is per kWh drawn from the grid or billed by the station; standing charges, session fees and time-of-use rates are not included.',
   ],
   notes: [
-    'Verification 2026-11-08: a 75 kWh battery from 20 to 80 % takes 45.0 kWh; at 90 % efficiency 50.0 kWh from a 7.2 kW Level 2 charger, 6.94 h (6 h 57 min), 7.50 at 0.15 per kWh; at 3.4 mi/kWh the range added is 153 mi, 22.0 mi per hour of charging. Checked by hand.',
+    'Verification 2026-11-08: a 75 kWh battery from 20 to 80 % takes 45.0 kWh; at 90 % efficiency 50.0 kWh from a 7.2 kW Level 2 charger, 6.94 h (6 h 57 min), 7.50 at 0.15 per kWh; at 3.4 mi/kWh the range added is 153 mi, 22.0 mi per hour of charging. Recomputed independently.',
   ],
   sources: [
     'SAE J1772, SAE Electric Vehicle and Plug-in Hybrid Electric Vehicle Conductive Charge Coupler (AC Level 1 at 120 V up to 16 A; AC Level 2 at 208–240 V up to 80 A)',

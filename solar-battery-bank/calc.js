@@ -57,7 +57,7 @@ export const schema = {
     'Capacity is the battery rating at its standard discharge rate (often C/20 for lead-acid); high discharge currents give less (Peukert effect), which the battery runtime calculator handles.',
   ],
   notes: [
-    'Verification 2026-11-08: 3 kWh a day for 3 days through a 90 % inverter is 10.0 kWh from the bank; flooded lead-acid at 50 % and 10 °C (50 °F, factor 1.19) needs 23.8 kWh, 992 Ah at 24 V, so 2 × 5 = 10 batteries of 12 V 200 Ah, 1 000 Ah and 24.0 kWh, of which 10.1 kWh is usable at 10 °C. Checked by hand.',
+    'Verification 2026-11-08: 3 kWh a day for 3 days through a 90 % inverter is 10.0 kWh from the bank; flooded lead-acid at 50 % and 10 °C (50 °F, factor 1.19) needs 23.8 kWh, 992 Ah at 24 V, so 2 × 5 = 10 batteries of 12 V 200 Ah, 1 000 Ah and 24.0 kWh, of which 10.1 kWh is usable at 10 °C. Recomputed independently.',
     'The IEEE 485 table was checked row by row against its reproduction in TSEWG TP-4 (2008); values between rows are interpolated linearly in °F.',
   ],
   sources: [

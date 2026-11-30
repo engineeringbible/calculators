@@ -24,7 +24,7 @@ export const schema = {
     'Salt water is taken as 1.025 t/m³ and fresh water as 1.000 t/m³, the values of the load line rules; other densities can be entered.',
   ],
   notes: [
-    'Verification 2026-11-08: a hull 100 m × 16 m × 6 m with ∇ = 7 200 m³, A_M = 92 m² and A_WP = 1 300 m² has C_B = 0.750, C_M = 0.958, C_P = 0.783, C_WP = 0.813, C_VP = 0.923 and displaces 7 380 t in salt water and 7 200 t in fresh water. Checked by hand.',
+    'Verification 2026-11-08: a hull 100 m × 16 m × 6 m with ∇ = 7 200 m³, A_M = 92 m² and A_WP = 1 300 m² has C_B = 0.750, C_M = 0.958, C_P = 0.783, C_WP = 0.813, C_VP = 0.923 and displaces 7 380 t in salt water and 7 200 t in fresh water. Recomputed independently.',
   ],
   sources: [
     'Derrett, D.R. and Barrass, C.B., Ship Stability for Masters and Mates, 7th ed. (Butterworth-Heinemann, 2012), ch. 2: form coefficients C_B, C_M, C_P, C_W',

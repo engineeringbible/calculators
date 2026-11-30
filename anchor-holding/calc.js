@@ -37,7 +37,7 @@ export const schema = {
     'The safety factor divides the holding capacity. API RP 2SK uses 1.5 for drag anchors of permanent moorings in the intact condition with a dynamic analysis; ship anchoring relies on paying out cable and on the engine instead.',
   ],
   notes: [
-    'Verification 2026-11-08: a 6 t stockless anchor (Class F, η 4) holds 4 × 6 t = 24 t, 235 kN, and 157 kN with a safety factor of 1.5; holding 300 kN with that factor needs 300 × 1.5 / (4 × 9.81) = 11.5 t of stockless anchor, or 5.7 t of a Class D anchor at η 8 (3.1 t at η 15). Checked by hand.',
+    'Verification 2026-11-08: a 6 t stockless anchor (Class F, η 4) holds 4 × 6 t = 24 t, 235 kN, and 157 kN with a safety factor of 1.5; holding 300 kN with that factor needs 300 × 1.5 / (4 × 9.81) = 11.5 t of stockless anchor, or 5.7 t of a Class D anchor at η 8 (3.1 t at η 15). Recomputed independently.',
   ],
   sources: [
     'Vryhof Anchors, Anchor Manual 2000 (Krimpen a/d IJssel), "Characteristics of anchor types" (classes A–G, efficiency for a 10 t anchor) and the UHC = A W^0.92 holding-capacity charts',

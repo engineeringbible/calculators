@@ -22,7 +22,7 @@ export const schema = {
     'Corrosion additions, net thickness rules, fillet radii of built-up sections and weld material are not included.',
   ],
   notes: [
-    'Verification 2026-10-31: a 600 × 12 mm plate with a 300 × 10 mm web and a 100 × 15 mm flange gives A = 117 cm², a neutral axis 86.19 mm above the plate surface, I = 16 781 cm⁴ and Z = 1947 cm³ at the plate and 697 cm³ at the flange, the same as a separate hand calculation with the parallel-axis theorem.',
+    'Verification 2026-10-31: a 600 × 12 mm plate with a 300 × 10 mm web and a 100 × 15 mm flange gives A = 117 cm², a neutral axis 86.19 mm above the plate surface, I = 16 781 cm⁴ and Z = 1947 cm³ at the plate and 697 cm³ at the flange, the same as a separate independent calculation with the parallel-axis theorem.',
     'Design decision: the profile alone (without the plate) is also reported, because rules often state the required section modulus of the stiffener with or without its plating.',
   ],
   sources: [

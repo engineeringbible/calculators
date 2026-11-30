@@ -10,7 +10,7 @@ const IN = 0.0254;
 export const tests = [
   {
     name: '19 in pitch at 5 500 engine rpm through 2.0:1: 2 750 propeller rpm, 43.0 kn theoretical, 37.8 kn at 12 % slip',
-    source: 'Gerr, The Propeller Handbook: V = pitch × rpm; US rule V[kn] = pitch[in] × rpm / 1 215.2; hand calculation',
+    source: 'Gerr, The Propeller Handbook: V = pitch × rpm; US rule V[kn] = pitch[in] × rpm / 1 215.2; independent calculation',
     run: () => {
       const o = calculate({ mode: 'speed', pitch_m: 19 * IN, engine_rpm: 5500, gear_ratio: 2, slip_frac: 0.12 }).outputs;
       assertClose(o.prop_rpm, 2750, { rel: 1e-12 }, 'prop rpm');
@@ -28,7 +28,7 @@ export const tests = [
   },
   {
     name: 'Slip from GPS: 37 kn against 43.0 kn theoretical is 13.9 % apparent slip',
-    source: 'Slip = 1 − V / (pitch × rpm); hand calculation',
+    source: 'Slip = 1 − V / (pitch × rpm); independent calculation',
     run: () => {
       const o = calculate({ mode: 'slip', pitch_m: 19 * IN, engine_rpm: 5500, gear_ratio: 2, measured_kn: 37 }).outputs;
       assertClose(o.slip_out, 0.13946, { abs: 1e-4 }, 'slip');

@@ -1,5 +1,5 @@
 /**
- * drain-pipe-size/tests.js — checks against Manning's equation by hand, the Ten States Standards minimum slopes and the
+ * drain-pipe-size/tests.js — checks against Manning's equation, recomputed independently, the Ten States Standards minimum slopes and the
  * partially full circular section.
  * Run: node run-tests.js drain-pipe-size
  */

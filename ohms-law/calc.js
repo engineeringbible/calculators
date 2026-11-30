@@ -22,7 +22,7 @@ export const schema = {
     'All four quantities refer to the same element: the voltage across it, the current through it, its resistance and the power it dissipates.',
   ],
   notes: [
-    'Verification 2026-11-07: every pair mode reproduces the same four values for the worked example (24 V, 0.5 A, 48 Ω, 12 W), and the 1 kW, 230 V heater and 100 W, 4 Ω loudspeaker cases were checked by hand.',
+    'Verification 2026-11-07: every pair mode reproduces the same four values for the worked example (24 V, 0.5 A, 48 Ω, 12 W), and the 1 kW, 230 V heater and 100 W, 4 Ω loudspeaker cases were recomputed independently.',
     'Design decision: one page for all six pairs, because people search for "Ohm\'s law calculator" whichever two values they know; the pair selector keeps only the two inputs that matter visible.',
   ],
   sources: [

@@ -88,13 +88,14 @@ export const schema = {
   ],
   // the worked example of content.md: "Load this example" on the page, and checked against the article (shared/example.js)
   example: {
-    inputs: {}, // the defaults are this example
+    inputs: { bdn_mass_t: 490 },
     results: {
       vcf: '0.9793',
       density_at_temp_kg_m3: '964.6 kg/m³',
       mass_vacuo_t: '482.3 t',
       mass_air_t: '481.8 t',
       cost: '265 000 $',
+      bdn_difference_t: '−8.2 t',
     },
   },
 };

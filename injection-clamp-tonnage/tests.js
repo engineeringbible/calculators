@@ -42,7 +42,7 @@ export const tests = [
   },
   {
     name: 'A cold runner adds its own area: 8 × 21.16 + 20 in² = 189.28 in²; one cavity of 10 in² at 3 tons/in² needs 30 tons',
-    source: 'RJG method: add the projected area of a cold runner (hand calculation)',
+    source: 'RJG method: add the projected area of a cold runner (independent calculation)',
     run: () => {
       assertClose(calculate({ runner_m2: 20 * IN2 }).outputs.total_area_m2 / IN2, 189.28, { rel: 1e-12 }, 'runner');
       assertClose(calculate({ area_m2: 10 * IN2, cavities: 1 }).outputs.clamp_us_tons, 30, { rel: 1e-12 }, 'single');

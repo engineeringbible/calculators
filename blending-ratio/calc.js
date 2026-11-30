@@ -30,7 +30,7 @@ export const schema = {
     'Compatibility and stability are not predicted: some residual and distillate fuels precipitate asphaltenes when blended; test before blending fuels of different types.',
   ],
   notes: [
-    'Verification 2026-11-08: ISO VG 100 (VBN 33.196) and ISO VG 32 (VBN 29.143) blend to VG 68 (VBN 31.940) at 69.0 % VG 100 by mass; with densities 880 and 860 kg/m³ that is 68.5 % by volume, 685 L and 315 L of 1 000 L. Checked by hand.',
+    'Verification 2026-11-08: ISO VG 100 (VBN 33.196) and ISO VG 32 (VBN 29.143) blend to VG 68 (VBN 31.940) at 69.0 % VG 100 by mass; with densities 880 and 860 kg/m³ that is 68.5 % by volume, 685 L and 315 L of 1 000 L. Recomputed independently.',
     'Refutas check: 10 cSt and 100 cSt blend 50/50 by mass to 26.7 cSt, as in the fuel-blend-heating calculator.',
   ],
   sources: [

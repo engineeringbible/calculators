@@ -29,7 +29,7 @@ export const schema = {
     'A cylinder includes both ends in its surface area; for a long rod or wire whose ends are insulated, use the custom shape.',
   ],
   notes: [
-    'Verification 2026-11-08: Incropera Example 5.1, thermocouple bead D = 0.706 mm, h = 400 W/(m²·K), k = 20 W/(m·K), c = 400 J/(kg·K), ρ = 8 500 kg/m³: τ = 1.00 s, Bi = 2.35 × 10⁻³, 25 → 199 °C in a 200 °C gas stream in 5.2 s. Checked by hand.',
+    'Verification 2026-11-08: Incropera Example 5.1, thermocouple bead D = 0.706 mm, h = 400 W/(m²·K), k = 20 W/(m·K), c = 400 J/(kg·K), ρ = 8 500 kg/m³: τ = 1.00 s, Bi = 2.35 × 10⁻³, 25 → 199 °C in a 200 °C gas stream in 5.2 s. Recomputed independently.',
   ],
   sources: [
     'F. P. Incropera, D. P. DeWitt, T. L. Bergman & A. S. Lavine, Fundamentals of Heat and Mass Transfer, 7th ed., Sections 5.1–5.2 (lumped capacitance, eqs. 5.6 and 5.10, Biot number criterion) and Example 5.1',

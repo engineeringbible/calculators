@@ -34,7 +34,7 @@ export const schema = {
     'The twist limit is the allowable angle over the length entered, so a limit per metre is entered with a length of 1 m.',
   ],
   notes: [
-    'Verification 2026-11-08: data of Gere and Goodno Example 3-1 (solid steel bar d = 40 mm, L = 1.3 m, G = 80 GPa): T = 340 N·m gives τmax = 27.1 MPa and θ = 0.0220 rad (1.26°); with τ_allow = 42 MPa and θ_allow = 2.5° the permissible torque is 528 N·m, set by the stress (675 N·m by twist). 15 kW at 1 450 rpm is 98.8 N·m and needs 23.3 mm at 40 MPa. Checked by hand.',
+    'Verification 2026-11-08: data of Gere and Goodno Example 3-1 (solid steel bar d = 40 mm, L = 1.3 m, G = 80 GPa): T = 340 N·m gives τmax = 27.1 MPa and θ = 0.0220 rad (1.26°); with τ_allow = 42 MPa and θ_allow = 2.5° the permissible torque is 528 N·m, set by the stress (675 N·m by twist). 15 kW at 1 450 rpm is 98.8 N·m and needs 23.3 mm at 40 MPa. Recomputed independently.',
   ],
   sources: [
     'Gere and Goodno, Mechanics of Materials, 9th ed., §3.3 to §3.8 (torsion of circular bars, eqs. 3-13, 3-17, 3-24, power transmission) and Example 3-1',

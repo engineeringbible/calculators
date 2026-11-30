@@ -19,7 +19,7 @@ export const schema = {
     'For a transformer, the current is the rated current of the winding at the voltage entered; enter the secondary voltage for the secondary current.',
   ],
   notes: [
-    'Verification 2026-11-07: 1000 kVA at 400 V three-phase gives 1 443 A; at 0.8 power factor that is 800 kW. 10 kVA at 230 V single-phase is 43.5 A. Checked by hand.',
+    'Verification 2026-11-07: 1000 kVA at 400 V three-phase gives 1 443 A; at 0.8 power factor that is 800 kW. 10 kVA at 230 V single-phase is 43.5 A. Recomputed independently.',
   ],
   sources: [
     'Hughes, Electrical and Electronic Technology, 12th ed., ch. "Three-phase systems" (S = √3 V_L I_L)',

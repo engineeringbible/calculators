@@ -29,7 +29,7 @@ export const schema = {
     'Raising the feed by the thinning factor restores the chip thickness, not the cutting force per tooth; check the machine, the holder and the tool maker\'s maximum feed.',
   ],
   notes: [
-    'Verification 2026-11-08: a 1/2 in four-flute end mill at 5 000 rpm and 0.05 in radial engagement (10 %) has RCTF = 1/√(1 − 0.8²) = 1.667; for a 0.002 in chip it needs 0.00333 in per tooth and 66.67 in/min instead of 40 in/min. Checked by hand.',
+    'Verification 2026-11-08: a 1/2 in four-flute end mill at 5 000 rpm and 0.05 in radial engagement (10 %) has RCTF = 1/√(1 − 0.8²) = 1.667; for a 0.002 in chip it needs 0.00333 in per tooth and 66.67 in/min instead of 40 in/min. Recomputed independently.',
     'Dapra published adjustments: 35 % engagement 1.05 and 5 % engagement +130 % (2.29), both reproduced by the formula.',
   ],
   sources: [

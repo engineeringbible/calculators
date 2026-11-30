@@ -1,5 +1,5 @@
 /**
- * heat-transfer/tests.js — checks against Fourier, Newton and Stefan–Boltzmann by hand.
+ * heat-transfer/tests.js — checks against Fourier, Newton and Stefan–Boltzmann, recomputed independently.
  * Run: node run-tests.js heat-transfer
  */
 import { calculate, SIGMA } from './calc.js';

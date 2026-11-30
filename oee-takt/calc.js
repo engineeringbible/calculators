@@ -21,7 +21,7 @@ export const schema = {
     'Takt time is the planned production time divided by the customer demand for the same period; a line meets demand when its planned time per good part is at or below takt.',
   ],
   notes: [
-    'Verification 2026-11-08: the oee.com example (480 min shift, 60 min of breaks, 47 min downtime, 1.0 s ideal cycle, 19 271 parts, 423 rejects) gives availability 88.81 %, performance 86.11 %, quality 97.80 % and OEE 74.79 %; for a demand of 18 000 parts takt is 1.40 s. Checked by hand.',
+    'Verification 2026-11-08: the oee.com example (480 min shift, 60 min of breaks, 47 min downtime, 1.0 s ideal cycle, 19 271 parts, 423 rejects) gives availability 88.81 %, performance 86.11 %, quality 97.80 % and OEE 74.79 %; for a demand of 18 000 parts takt is 1.40 s. Recomputed independently.',
   ],
   sources: [
     'Vorne Industries, OEE.com, Calculate OEE: definitions and worked example (availability 88.81 %, performance 86.11 %, quality 97.80 %, OEE 74.79 %)',

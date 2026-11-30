@@ -27,7 +27,7 @@ export const schema = {
     'Oversize particles removed from the laboratory sample need the rock correction of ASTM D4718 before the relative compaction is meaningful.',
   ],
   notes: [
-    'Verification 2026-11-08: a wet density of 124.0 lb/ft³ at 12.0 % moisture gives a dry density of 110.7 lb/ft³, 96.3 % of a 115.0 lb/ft³ maximum; with G_s = 2.70 the void ratio is 0.522, saturation 62.0 % and the zero-air-voids density 127.3 lb/ft³. Checked by hand.',
+    'Verification 2026-11-08: a wet density of 124.0 lb/ft³ at 12.0 % moisture gives a dry density of 110.7 lb/ft³, 96.3 % of a 115.0 lb/ft³ maximum; with G_s = 2.70 the void ratio is 0.522, saturation 62.0 % and the zero-air-voids density 127.3 lb/ft³. Recomputed independently.',
   ],
   sources: [
     'ASTM D698-12(2021), Standard Test Methods for Laboratory Compaction Characteristics of Soil Using Standard Effort (12 400 ft-lbf/ft³ (600 kN-m/m³)), and ASTM D1557-12(2021) for modified effort (56 000 ft-lbf/ft³ (2 700 kN-m/m³))',

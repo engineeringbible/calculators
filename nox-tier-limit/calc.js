@@ -22,6 +22,17 @@ export function noxLimit(tier, rpm) {
   return t.coef * rpm ** t.exp;
 }
 
+/** NOx Tier III dates by Emission Control Area (MARPOL Annex VI Reg. 13.5.1; MEPC.392(82) for the two 2026 areas). The
+ * Norwegian Sea test is by building contract (1 March 2026), keel (1 September 2026) or delivery (1 March 2030); with
+ * only a construction year, ships from 2027 count as Tier III and 2026 gets a warning. */
+export const AREAS = {
+  global: { from: null, name: 'no' },
+  neca_north_america: { from: 2016, name: 'North American / US Caribbean' },
+  neca_north_sea_baltic: { from: 2021, name: 'Baltic / North Sea' },
+  neca_canadian_arctic: { from: 2025, name: 'Canadian Arctic' },
+  neca_norwegian_sea: { from: 2027, name: 'Norwegian Sea' },
+};
+
 export const schema = {
   id: 'nox-tier-limit',
   name: 'NOx tier limit by engine speed',
@@ -30,7 +41,7 @@ export const schema = {
   related: ['eu-ets-fueleu', 'cii-rating', 'engine-bmep', 'generator-load', 'sfoc-iso3046-correction'],
   assumptions: [
     'Limits per MARPOL Annex VI Regulation 13 as a function of the rated engine speed n (rpm): Tier I 17.0 g/kWh below 130 rpm, 45 n^−0.2 from 130 to below 2 000 rpm, 9.8 at 2 000 rpm and above; Tier II 14.4 / 44 n^−0.23 / 7.7; Tier III 3.4 / 9 n^−0.2 / 2.0; the value is the weighted average over the NOx Technical Code test cycle (E2/E3/D2/C1), not an instantaneous limit.',
-    'Applicability: Regulation 13 covers marine diesel engines above 130 kW installed on ships; Tier I applies to ships constructed (keel laid) from 1 January 2000, Tier II from 1 January 2011 worldwide, Tier III only when operating inside a NOx Emission Control Area for ships constructed on or after 1 January 2016 (North American and US Caribbean Sea ECAs) or 1 January 2021 (Baltic and North Sea ECAs); outside an ECA a Tier III ship meets Tier II; emines for emergency use, lifeboats and engines solely on ships in national waters with alternative measures are exempt (Reg. 13.1.2).',
+    'Applicability: Regulation 13 covers marine diesel engines above 130 kW installed on ships; Tier I applies to ships constructed (keel laid) from 1 January 2000, Tier II from 1 January 2011 worldwide, Tier III only when operating inside a NOx Emission Control Area for ships constructed on or after 1 January 2016 (North American and US Caribbean Sea ECAs) or 1 January 2021 (Baltic and North Sea ECAs), and, since the Canadian Arctic and Norwegian Sea ECAs entered into force on 1 March 2026 (MEPC.392(82)), for ships constructed on or after 1 January 2025 in the Canadian Arctic, and in the Norwegian Sea for ships whose building contract is placed on or after 1 March 2026 (without a contract, keel laid on or after 1 September 2026) or that are delivered on or after 1 March 2030; outside an ECA a Tier III ship meets Tier II; emines for emergency use, lifeboats and engines solely on ships in national waters with alternative measures are exempt (Reg. 13.1.2).',
     'Engines of pre-2000 ships (built 1990–1999, over 5 000 kW and over 90 L/cylinder) must meet Tier I where an approved method exists (Reg. 13.7); "major conversions" bring an engine to the tier of the conversion date; a certified value is the parent-engine value on the EIAPP certificate and applies at the test-cycle weighting.',
     'Annual NOx mass = power × load factor × hours × (g/kWh)/10⁶ in tonnes, a planning figure at the certified (or limit) value; actual emissions vary with load, ambient conditions and fuel, and the EIAPP value is a certification figure, not a measurement of in-service emissions.',
   ],
@@ -39,7 +50,7 @@ export const schema = {
     'Design decision: the applicable tier is derived from the construction date and the ECA switch, with the three limits always shown so a Tier III ship\'s Tier II value outside the ECA is visible.',
   ],
   sources: [
-    'IMO MARPOL Annex VI, Regulation 13 — Nitrogen Oxides (NOx), as amended by MEPC.176(58), MEPC.251(66), MEPC.286(71) (Baltic/North Sea NECA)',
+    'IMO MARPOL Annex VI, Regulation 13 — Nitrogen Oxides (NOx), as amended by MEPC.176(58), MEPC.251(66), MEPC.286(71) (Baltic/North Sea NECA) and MEPC.392(82) (Canadian Arctic and Norwegian Sea ECAs, in force 1 March 2026)',
     'IMO NOx Technical Code 2008 (resolution MEPC.177(58) as amended) — test cycles and weighting factors',
     'IMO, "Nitrogen Oxides (NOx) — Regulation 13" guidance page (tier applicability dates)',
     'EIAPP certificate / Technical File requirements (NOx Technical Code chapter 2)',
@@ -48,7 +59,7 @@ export const schema = {
     { id: 'rated_rpm', label: 'Rated engine speed n', group: 'rotational_speed', unit: 'rpm', default: 500, min: 50, max: 4000 },
     { id: 'rated_power_kw', label: 'Rated power', group: 'power', unit: 'kW', default: 4000, min: 1, max: 100000 },
     { id: 'construction_year', label: 'Ship construction (keel-laying) year', group: 'dimensionless', unit: 'none', default: 2018, min: 1980, max: 2040, integer: true },
-    { id: 'area', label: 'Operating area', type: 'select', default: 'neca_north_sea_baltic', options: [{ value: 'global', label: 'Outside any NOx ECA (Tier II at most)' }, { value: 'neca_north_america', label: 'North American / US Caribbean NECA (Tier III for ships built from 2016)' }, { value: 'neca_north_sea_baltic', label: 'Baltic Sea / North Sea NECA (Tier III for ships built from 2021)' }] },
+    { id: 'area', label: 'Operating area', type: 'select', default: 'neca_north_sea_baltic', options: [{ value: 'global', label: 'Outside any NOx ECA (Tier II at most)' }, { value: 'neca_north_america', label: 'North American / US Caribbean NECA (Tier III for ships built from 2016)' }, { value: 'neca_north_sea_baltic', label: 'Baltic Sea / North Sea NECA (Tier III for ships built from 2021)' }, { value: 'neca_canadian_arctic', label: 'Canadian Arctic NECA (Tier III for ships built from 2025)' }, { value: 'neca_norwegian_sea', label: 'Norwegian Sea NECA (Tier III for contracts from March 2026)' }] },
     { id: 'certified_g_kwh', label: 'Certified (EIAPP) or measured NOx value', group: 'dimensionless', unit: 'none', default: 2.2, min: 0, max: 30, help: 'g/kWh, test-cycle weighted' },
     { id: 'load_factor', label: 'Average load factor', group: 'ratio', unit: 'frac', display: 'pct', default: 0.75, min: 0.05, max: 1 },
     { id: 'hours_per_year', label: 'Running hours per year', group: 'dimensionless', unit: 'none', default: 6000, min: 0, max: 8760 },
@@ -89,7 +100,7 @@ export function calculate(rawInputs) {
   assertPositive(i.rated_power_kw, 'rated_power_kw', 'Rated power');
   assertInteger(i.construction_year, 'construction_year', 'Construction year');
   assertRange(i.construction_year, 1900, 2100, 'construction_year', 'Construction year');
-  assertOneOf(i.area, ['global', 'neca_north_america', 'neca_north_sea_baltic'], 'area', 'Area');
+  assertOneOf(i.area, Object.keys(AREAS), 'area', 'Area');
   assertNonNegative(i.certified_g_kwh, 'certified_g_kwh', 'Certified value');
   assertRange(i.load_factor, 0, 1, 'load_factor', 'Load factor');
   assertRange(i.hours_per_year, 0, 8784, 'hours_per_year', 'Hours');
@@ -102,8 +113,8 @@ export function calculate(rawInputs) {
   if (i.construction_year < 2000) { tier = null; reason = 'Ship constructed before 2000: Regulation 13 applies only through Reg. 13.7 (pre-2000 engines > 5 000 kW and > 90 L/cyl with an approved method, Tier I) or after a major conversion'; }
   else if (i.construction_year < 2011) { tier = 'I'; reason = 'constructed 2000–2010'; }
   else {
-    const tier3From = i.area === 'neca_north_america' ? 2016 : i.area === 'neca_north_sea_baltic' ? 2021 : null;
-    if (tier3From !== null && i.construction_year >= tier3From) { tier = 'III'; reason = `constructed ${i.construction_year} ≥ ${tier3From}, operating in the ${i.area === 'neca_north_america' ? 'North American / US Caribbean' : 'Baltic / North Sea'} NECA`; }
+    const { from: tier3From, name: areaName } = AREAS[i.area];
+    if (tier3From !== null && i.construction_year >= tier3From) { tier = 'III'; reason = `constructed ${i.construction_year} ≥ ${tier3From}, operating in the ${areaName} NECA`; }
     else { tier = 'II'; reason = tier3From === null ? 'constructed from 2011, outside a NECA' : `constructed ${i.construction_year} before the ${tier3From} NECA date — Tier II applies even inside the ECA`; }
   }
   const limit = tier === null ? null : noxLimit(tier, i.rated_rpm);
@@ -114,6 +125,8 @@ export function calculate(rawInputs) {
 
   const warnings = [];
   if (i.rated_power_kw <= 130) warnings.push('Regulation 13 applies to engines above 130 kW: this engine is below the threshold.');
+  if (i.area === 'neca_norwegian_sea' && i.construction_year === 2026) warnings.push('Norwegian Sea ECA, 2026: Tier III applies if the building contract was placed on or after 1 March 2026 or, without a contract, the keel was laid on or after 1 September 2026; the year alone cannot tell, so Tier II is shown.');
+  if (i.area === 'neca_norwegian_sea' && i.construction_year < 2026 && i.construction_year >= 2011) warnings.push('Norwegian Sea ECA: a ship delivered on or after 1 March 2030 needs Tier III whatever its contract date.');
   if (tier === 'III') warnings.push('Tier III applies only while operating inside the NECA; outside it the same engine must meet Tier II (both limits are shown). Tier III needs SCR, EGR or LNG/dual-fuel operation.');
   if (tier !== null && i.certified_g_kwh > limit) warnings.push('Certified value exceeds the applicable limit: the engine cannot be certified for this tier without a NOx-reducing method.');
   if (i.rated_rpm >= 130 && i.rated_rpm < 2000) warnings.push('Within the speed-dependent band: the limit falls with rpm because slow engines have longer residence times and higher NOx formation.');

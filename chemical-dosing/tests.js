@@ -1,5 +1,5 @@
 /**
- * chemical-dosing/tests.js — checks against the water-treatment pounds formula and hand calculations.
+ * chemical-dosing/tests.js — checks against the water-treatment pounds formula and independent calculations.
  * Run: node run-tests.js chemical-dosing
  */
 import { calculate } from './calc.js';
@@ -11,7 +11,7 @@ const LB = 0.45359237;
 export const tests = [
   {
     name: '100 m³/h at 5 mg/L with 12.5 % w/v hypochlorite (1 200 kg/m³): 12.0 kg/day active, 4.00 L/h, 25.36 US gal/day, 115.2 kg/day',
-    source: 'Hand calculation: active = Q × dose; product volume = active / (125 g/L)',
+    source: 'Independent calculation: active = Q × dose; product volume = active / (125 g/L)',
     run: () => {
       const o = calculate({ flow_m3_s: 100 / 3600, dose_mg_l: 5, basis: 'wv', strength: 0.125, product_density_kg_m3: 1200, hours: 24 }).outputs;
       assertClose(o.active_day_kg, 12, { rel: 1e-12 }, 'active');
@@ -52,7 +52,7 @@ export const tests = [
   },
   {
     name: 'Fewer dosing hours scale the daily use but not the pump rate; 1 L/h is 6.34 US gal/day',
-    source: 'Hand calculation (24 h / 3.785 L per gal)',
+    source: 'Independent calculation (24 h / 3.785 L per gal)',
     run: () => {
       const full = calculate({ hours: 24 }).outputs;
       const half = calculate({ hours: 12 }).outputs;

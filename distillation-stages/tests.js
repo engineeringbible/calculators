@@ -1,6 +1,6 @@
 /**
  * distillation-stages/tests.js — checks of the Fenske, Underwood, Gilliland (Molokanov) and Kirkbride equations
- * against a published Fenske example, the McCabe–Thiele pinch for constant α, and hand calculations.
+ * against a published Fenske example, the McCabe–Thiele pinch for constant α, and independent calculations.
  * Run: node run-tests.js distillation-stages
  */
 import { calculate, fenske, underwoodTheta, molokanov } from './calc.js';
@@ -28,7 +28,7 @@ export const tests = [
   },
   {
     name: 'Saturated vapour feed (q = 0): the pinch is at y = z, x = z/(α − (α − 1) z), so R_min = 2.10 for α = 2.5, z = 0.5, x_D = 0.95',
-    source: 'McCabe–Thiele construction with constant α (q-line horizontal through y = z); hand calculation',
+    source: 'McCabe–Thiele construction with constant α (q-line horizontal through y = z); independent calculation',
     run: () => {
       const o = calculate({ alpha: 2.5, zf: 0.5, xd: 0.95, xb: 0.05, q: 0 }).outputs;
       const xp = 0.5 / (2.5 - 1.5 * 0.5);
@@ -39,7 +39,7 @@ export const tests = [
   },
   {
     name: 'Molokanov: Y = 0 at X = 1 (infinite reflux gives N = N_min), Y → 1 as X → 0; X = 0.1358 gives Y = 0.5185, N = 14.42',
-    source: 'Molokanov et al. (1972), Int. Chem. Eng. 12, 209; Seader, Henley & Roper Ch. 9; hand calculation',
+    source: 'Molokanov et al. (1972), Int. Chem. Eng. 12, 209; Seader, Henley & Roper Ch. 9; independent calculation',
     run: () => {
       assertClose(molokanov(1), 0, { abs: 1e-12 }, 'X = 1');
       assertClose(molokanov(1e-8), 1, { abs: 1e-6 }, 'X → 0');
@@ -51,7 +51,7 @@ export const tests = [
   },
   {
     name: 'Kirkbride: z = 0.4, x_D = 0.98, x_B = 0.02 gives B/D = 1.526 and N_R/N_S = (1.5 × 1 × 1.526)^0.206 = 1.186',
-    source: 'Kirkbride equation (Seader, Henley & Roper Ch. 9); hand calculation',
+    source: 'Kirkbride equation (Seader, Henley & Roper Ch. 9); independent calculation',
     run: () => {
       const o = calculate({ alpha: 2.5, zf: 0.4, xd: 0.98, xb: 0.02, q: 1, feed_rate: 100 }).outputs;
       assertClose(o.nr / o.ns, (1.5 * ((0.98 - 0.4) / (0.4 - 0.02))) ** 0.206, { rel: 1e-9 }, 'ratio');

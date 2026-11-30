@@ -51,7 +51,7 @@ export const schema = {
     'Stepped shafts, overhung masses, flexible bearings and supports, and fixed ends change the critical speed and are not covered. Bearing and housing flexibility lowers it.',
   ],
   notes: [
-    'Verification 2026-11-08: Shigley Example 7-5 data (1 in steel shaft, 31 in span, E 30 Mpsi, γ 0.282 lbf/in³, 35 lbf at 7 in and 55 lbf at 23 in): influence coefficients 2.061, 1.734 and 2.472 × 10⁻⁴ in/lbf; Σ W y = 1.668 lbf·in, Σ W y² = 0.03109 lbf·in²; Rayleigh 143.9 rad/s (1 374 rpm); Dunkerley 136.2 rad/s (1 301 rpm); shaft alone 520.4 rad/s (4 969 rpm); combined 138.7 rad/s (1 325 rpm). Checked by hand.',
+    'Verification 2026-11-08: Shigley Example 7-5 data (1 in steel shaft, 31 in span, E 30 Mpsi, γ 0.282 lbf/in³, 35 lbf at 7 in and 55 lbf at 20 in): influence coefficients 2.061, 2.224 and 3.534 × 10⁻⁴ in/lbf; Σ W y = 2.178 lbf·in, Σ W y² = 0.05399 lbf·in²; Rayleigh 124.8 rad/s (1 192 rpm) and Dunkerley 120.4 rad/s (1 149 rpm), as published in the example; shaft alone 520.4 rad/s (4 969 rpm); combined 121.4 rad/s (1 159 rpm). Until 29 Nov 2026 the example placed the second gear at 23 in and did not match the book.',
   ],
   sources: [
     "Budynas and Nisbett, Shigley's Mechanical Engineering Design, 10th ed., §7-6 Critical speeds for shafts: eqs. 7-22 (uniform shaft), 7-23 (Rayleigh), 7-32 (Dunkerley), Table A-9 (beam deflections) and Example 7-5",
@@ -64,7 +64,7 @@ export const schema = {
     { id: 'e_pa', label: 'Young\'s modulus E', group: 'pressure', unit: 'Pa', display: 'GPa', default: 30e6 * 6894.757293168, min: 1e9, max: 1e12 },
     { id: 'density', label: 'Shaft density ρ', group: 'density', unit: 'kg_m3', default: 0.282 * 27679.9047, min: 500, max: 25000 },
     { id: 'shaft_mass', label: 'Shaft\'s own mass', type: 'select', default: 'include', options: [{ value: 'include', label: 'Include (Dunkerley combination)' }, { value: 'ignore', label: 'Ignore (point masses only)' }] },
-    ...massInput(1, 35 * 0.45359237, 0.1778), ...massInput(2, 55 * 0.45359237, 0.5842), ...massInput(3, 0, 0.3),
+    ...massInput(1, 35 * 0.45359237, 0.1778), ...massInput(2, 55 * 0.45359237, 0.508), ...massInput(3, 0, 0.3),
     { id: 'n_op_rpm', label: 'Operating speed (optional)', group: 'rotational_speed', unit: 'rpm', default: 0, min: 0, max: 1e6 },
   ],
   outputs: [
@@ -80,9 +80,9 @@ export const schema = {
   example: {
     inputs: {
       span_m: [31, 'in'], d_m: [1, 'in'], di_m: [0, 'in'], e_pa: [30000, 'ksi'], density: [7806, 'kg_m3'], shaft_mass: 'include',
-      m1_kg: [35, 'lb'], a1_m: [7, 'in'], m2_kg: [55, 'lb'], a2_m: [23, 'in'], m3_kg: [0, 'kg'], n_op_rpm: [0, 'rpm'],
+      m1_kg: [35, 'lb'], a1_m: [7, 'in'], m2_kg: [55, 'lb'], a2_m: [20, 'in'], m3_kg: [0, 'kg'], n_op_rpm: [0, 'rpm'],
     },
-    results: { n_rayleigh_rpm: '1 374 rpm', n_dunkerley_rpm: '1 301 rpm', n_shaft_rpm: '4 969 rpm', n_crit_rpm: '1 325 rpm' },
+    results: { n_rayleigh_rpm: '1 192 rpm', n_dunkerley_rpm: '1 149 rpm', n_shaft_rpm: '4 969 rpm', n_crit_rpm: '1 159 rpm' },
   },
 };
 

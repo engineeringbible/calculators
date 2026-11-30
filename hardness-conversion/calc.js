@@ -80,7 +80,7 @@ export const schema = {
     'Values outside a table are refused or shown as "—", never extrapolated. A converted hardness never replaces a test in the scale a specification requires.',
   ],
   notes: [
-    'Verification 2026-11-08: 45 HRC converts to 446 HV and 421 HBW (E140 Table 1 row) and to 1 441 MPa tensile strength (ISO 18265: 1 420 + 0.6 × 35); 85 HRB converts to 165 HV and 165 HB and 530 MPa. Checked by hand.',
+    'Verification 2026-11-08: 45 HRC converts to 446 HV and 421 HBW (E140 Table 1 row) and to 1 441 MPa tensile strength (ISO 18265: 1 420 + 0.6 × 35); 85 HRB converts to 165 HV and 165 HB and 530 MPa. Recomputed independently.',
     'Table provenance: the E140 HRC, HV and HBW columns were taken from two independent reproductions of E140 (Miki Pulley technical data, Rockwell C hardness conversion; Thread Check Inc., ASTM hardness conversion chart), which agree row by row except HRC 62 (746 against 745 HV; 746 kept). The HRB column comes from the LabTesting.com Rockwell B chart and Thread Check, which agree except HRB 90 (185 against 186 HV; 185 kept, as in a third table by Kemet). The ISO 18265 Rm–HV pairs come from the ws-stahl and Studer-Biennaform reproductions of Table A.1, which agree.',
     'Spot-check of the tensile estimate against the approximate tensile column of the SAE/ASTM-based table published by Miki Pulley: 1 480 MPa at 45 HRC (ISO 18265 gives 1 441 MPa), 950 MPa at 30 HRC (971 MPa), 760 MPa at 20 HRC (764 MPa); the two methods differ by less than 3 %.',
   ],

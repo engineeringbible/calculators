@@ -36,7 +36,7 @@ export const schema = {
     'Air density is the ICAO standard atmosphere value at the altitude entered; use the density altitude for a hot or high day.',
   ],
   notes: [
-    'Verification 2026-11-08: 2 550 lb, 174 ft² of wing, 180 hp, CL_max 1.5 at sea level: wing loading 14.66 lb/ft² (71.6 kg/m²), power loading 14.17 lb/hp, stall 53.7 kn; at 5 000 ft 57.9 kn true. Checked by hand.',
+    'Verification 2026-11-08: 2 550 lb, 174 ft² of wing, 180 hp, CL_max 1.5 at sea level: wing loading 14.66 lb/ft² (71.6 kg/m²), power loading 14.17 lb/hp, stall 53.7 kn; at 5 000 ft 57.9 kn true. Recomputed independently.',
   ],
   sources: [
     'J.D. Anderson, Aircraft Performance and Design, McGraw-Hill 1999, Chapter 5 (stall speed V_stall = √(2W / (ρ S C_L,max)), thrust-to-weight ratio and wing loading)',

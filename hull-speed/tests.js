@@ -10,7 +10,7 @@ const FT = 0.3048;
 export const tests = [
   {
     name: 'LWL 30 ft: hull speed 1.34 × √30 = 7.34 kn; the metric form 2.43 × √9.144 m agrees within 0.2 %',
-    source: 'Gerr, The Propeller Handbook, ch. 2 (V = 1.34 √LWL); hand calculation',
+    source: 'Gerr, The Propeller Handbook, ch. 2 (V = 1.34 √LWL); independent calculation',
     run: () => {
       const o = calculate({ lwl_m: 30 * FT }).outputs;
       assertClose(o.hull_speed_kn, 7.3395, { abs: 1e-4 }, 'hull speed');
@@ -31,7 +31,7 @@ export const tests = [
   },
   {
     name: 'Gerr: 10 000 lb on 30 ft LWL is D/L 165, maximum S/L 1.69 and about 9.24 kn',
-    source: 'Gerr, The Propeller Handbook, ch. 2 (D/L = long tons / (0.01 LWL)³, S/L = 8.26 / (D/L)^0.311); hand calculation',
+    source: 'Gerr, The Propeller Handbook, ch. 2 (D/L = long tons / (0.01 LWL)³, S/L = 8.26 / (D/L)^0.311); independent calculation',
     run: () => {
       const o = calculate({ lwl_m: 30 * FT, displacement_kg: 10000 * 0.45359237 }).outputs;
       assertClose(o.dl_ratio, 165.344, { abs: 0.01 }, 'D/L');

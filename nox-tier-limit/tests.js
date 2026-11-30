@@ -79,4 +79,15 @@ export const tests = [
       assertThrows(() => calculate({ ...ENGINE, area: 'mediterranean' }), 'must be one of', 'area');
     },
   },
+  {
+    name: 'The 2026 ECAs: Canadian Arctic Tier III for ships built from 2025 (2024: Tier II); Norwegian Sea Tier III from 2027, a warning for 2026 and for the 2030 delivery rule',
+    source: 'MARPOL Annex VI Reg. 13.5.1 as amended by MEPC.392(82), in force 1 March 2026',
+    run: () => {
+      assertEqual(calculate({ ...ENGINE, area: 'neca_canadian_arctic', construction_year: 2025 }).outputs.applicable_tier.startsWith('Tier III'), true, 'Arctic 2025');
+      assertEqual(calculate({ ...ENGINE, area: 'neca_canadian_arctic', construction_year: 2024 }).outputs.applicable_tier.startsWith('Tier III'), false, 'Arctic 2024');
+      assertEqual(calculate({ ...ENGINE, area: 'neca_norwegian_sea', construction_year: 2027 }).outputs.applicable_tier.startsWith('Tier III'), true, 'Norwegian Sea 2027');
+      assertEqual(calculate({ ...ENGINE, area: 'neca_norwegian_sea', construction_year: 2026 }).warnings.some((w) => w.includes('1 September 2026')), true, 'Norwegian Sea 2026 warning');
+      assertEqual(calculate({ ...ENGINE, area: 'neca_norwegian_sea', construction_year: 2018 }).warnings.some((w) => w.includes('1 March 2030')), true, 'delivery rule');
+    },
+  },
 ];

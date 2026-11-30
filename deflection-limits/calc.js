@@ -58,7 +58,7 @@ export const schema = {
     'These are code serviceability limits. Vibration of floors, ponding of flat roofs and limits for glass or crane runways need separate checks.',
   ],
   notes: [
-    'Verification 2026-11-08: a 14 ft floor joist (IBC) may deflect 168/360 = 0.47 in under live load and 168/240 = 0.70 in under dead plus live; actual 0.35 in and 0.55 in use 75 % and 79 %. A 6 ft cantilever is checked over 12 ft. Checked by hand.',
+    'Verification 2026-11-08: a 14 ft floor joist (IBC) may deflect 168/360 = 0.47 in under live load and 168/240 = 0.70 in under dead plus live; actual 0.35 in and 0.55 in use 75 % and 79 %. A 6 ft cantilever is checked over 12 ft. Recomputed independently.',
   ],
   sources: [
     'International Building Code 2021, Table 1604.3 Deflection Limits and footnotes a to i (same values in IBC 2018)',

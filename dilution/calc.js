@@ -24,7 +24,7 @@ export const schema = {
     'Serial dilution uses equal steps: each tube receives the transfer volume from the previous one and (f − 1) times that volume of diluent, mixed before the next transfer.',
   ],
   notes: [
-    'Verification 2026-11-08: 500 mL of 1 M HCl from a 12 M stock needs 1 × 500 / 12 = 41.67 mL of stock and 458.3 mL of water, a dilution factor of 12 (1 : 11 stock to diluent). Checked by hand.',
+    'Verification 2026-11-08: 500 mL of 1 M HCl from a 12 M stock needs 1 × 500 / 12 = 41.67 mL of stock and 458.3 mL of water, a dilution factor of 12 (1 : 11 stock to diluent). Recomputed independently.',
     'Serial check: six 1 : 10 steps give a total factor of 10⁶; with 1 mL transfers each tube holds 1 mL of the previous one and 9 mL of diluent.',
   ],
   sources: [

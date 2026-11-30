@@ -39,7 +39,7 @@ export const schema = {
     'All LEDs in a string carry the same current; parallel strings each need their own resistor.',
   ],
   notes: [
-    'Verification 2026-11-07: 5 V and one white LED at 20 mA need 90 Ω exactly; the E24 value 91 Ω gives 19.8 mA and 36 mW, so a 1/8 W resistor is enough. Checked by hand.',
+    'Verification 2026-11-07: 5 V and one white LED at 20 mA need 90 Ω exactly; the E24 value 91 Ω gives 19.8 mA and 36 mW, so a 1/8 W resistor is enough. Recomputed independently.',
     'Design decision: the next value above, not the nearest, is chosen, because rounding down would push the LED above its rated current.',
   ],
   sources: [

@@ -28,7 +28,7 @@ export const schema = {
   related: ['pipe-flow', 'shaft-torque', 'three-phase-power', 'heat-exchanger-lmtd'],
   notes: [
     'Design decision: two diameter laws are offered because impeller trimming (Q ∝ D) and geometric scaling (Q ∝ D³) are routinely confused; trimming is the default since that is what happens to an existing pump.',
-    'Verification 2026-10-30: the 1 450 → 1 750 rpm case was checked by hand (×1.2069, ×1.4566, ×1.7580) and the specific speed against the radial-flow range in Gülich.',
+    'Verification 2026-10-30: the 1 450 → 1 750 rpm case was recomputed independently (×1.2069, ×1.4566, ×1.7580) and the specific speed against the radial-flow range in Gülich.',
     'Design decision: efficiency at the known point is reported so an inconsistent input set (hydraulic power above shaft power) is flagged before the laws are applied.',
   ],
   assumptions: [

@@ -27,7 +27,7 @@ export const schema = {
     'The thickness is the compacted thickness; the loose mat behind the paver is thicker and the rollers compact it down.',
   ],
   notes: [
-    'Verification 2026-11-08: a 12 × 50 ft driveway with 3 in compacted is 150 ft³ = 5.56 yd³; at 145 lb/ft³ that is 21 750 lb = 10.88 short ton, 11.42 short ton with 5 % waste, $1 142 at $100 per ton. Checked by hand.',
+    'Verification 2026-11-08: a 12 × 50 ft driveway with 3 in compacted is 150 ft³ = 5.56 yd³; at 145 lb/ft³ that is 21 750 lb = 10.88 short ton, 11.42 short ton with 5 % waste, $1 142 at $100 per ton. Recomputed independently.',
   ],
   sources: [
     'NAPA and Penn State, Constructing Quality Asphalt Pavements: Checklist Booklet (2025): compacted mix weighs 108 to 120 lb per yd² per inch, 144 to 160 lb/ft³',

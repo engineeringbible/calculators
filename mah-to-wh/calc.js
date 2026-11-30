@@ -25,7 +25,7 @@ export const schema = {
     'The airline status follows the IATA limits for lithium-ion batteries carried by passengers; the airline and the country of departure can be stricter, and spare batteries must go in the cabin.',
   ],
   notes: [
-    'Verification 2026-11-07: 3000 mAh at 3.7 V is 11.1 Wh; a 20 000 mAh power bank at 3.7 V is 74 Wh, under the 100 Wh limit. Checked by hand.',
+    'Verification 2026-11-07: 3000 mAh at 3.7 V is 11.1 Wh; a 20 000 mAh power bank at 3.7 V is 74 Wh, under the 100 Wh limit. Recomputed independently.',
   ],
   sources: [
     'IEC 61960-3:2017 Secondary lithium cells and batteries for portable applications (rated capacity, nominal voltage)',

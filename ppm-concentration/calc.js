@@ -65,7 +65,7 @@ export const schema = {
     'Molarity uses the molar mass of the dissolved species as entered: for a salt that dissociates, the molar mass of the formula unit, not of one ion.',
   ],
   notes: [
-    'Verification 2026-11-08: 35 g/L of sodium chloride (58.44 g/mol) in a solution of 1 025 kg/m³ is 34 146 ppm by mass, 3.415 % w/w and 0.599 mol/L. Checked by hand.',
+    'Verification 2026-11-08: 35 g/L of sodium chloride (58.44 g/mol) in a solution of 1 025 kg/m³ is 34 146 ppm by mass, 3.415 % w/w and 0.599 mol/L. Recomputed independently.',
     'Gas conversions reproduce the NIOSH Pocket Guide factors at 25 °C and 1 atm: 1 ppm of carbon monoxide is 1.15 mg/m³, of hydrogen sulfide 1.39 mg/m³ and of benzene 3.19 mg/m³.',
   ],
   sources: [

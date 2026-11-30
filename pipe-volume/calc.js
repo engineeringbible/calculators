@@ -21,7 +21,7 @@ export const schema = {
     'Fill time assumes a steady flow that fills the whole bore from the start; venting trapped air and filling uphill take longer in practice.',
   ],
   notes: [
-    'Verification 2026-11-07: a 150 mm bore 120 m long holds 2.121 m³ (17.67 L per metre) and 2 117 kg of water; at 30 m³/h it fills in 4.24 min. Checked by hand.',
+    'Verification 2026-11-07: a 150 mm bore 120 m long holds 2.121 m³ (17.67 L per metre) and 2 117 kg of water; at 30 m³/h it fills in 4.24 min. Recomputed independently.',
   ],
   sources: [
     'Geometry of a cylinder: V = π r² L (any engineering handbook, for example Oberg et al., Machinery\'s Handbook, 31st ed., "Areas and volumes")',

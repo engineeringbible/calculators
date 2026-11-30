@@ -31,7 +31,7 @@ export const schema = {
     'The gravity-wall check treats the wall as a rectangular block founded on soil, with no passive resistance at the toe; cantilever walls with a heel and toe need the full design. Typical minimum factors of safety are 1.5 for sliding and 2.0 for overturning.',
   ],
   notes: [
-    'Verification 2026-11-07: a 3 m wall retaining sand with φ = 30°, γ = 18 kN/m³ and 10 kPa surcharge has K_a = 1/3, thrust 27 + 10 = 37 kN/m acting 1.135 m above the base; a 1.8 m wide concrete block gives FS 1.75 on sliding (μ = 0.5) and 2.78 on overturning. Checked by hand.',
+    'Verification 2026-11-07: a 3 m wall retaining sand with φ = 30°, γ = 18 kN/m³ and 10 kPa surcharge has K_a = 1/3, thrust 27 + 10 = 37 kN/m acting 1.135 m above the base; a 1.8 m wide concrete block gives FS 1.75 on sliding (μ = 0.5) and 2.78 on overturning. Recomputed independently.',
   ],
   sources: [
     'Rankine, W.J.M. (1857), On the stability of loose earth; Das, B.M., Principles of Foundation Engineering, ch. 7 (Rankine coefficients, sloping backfill)',

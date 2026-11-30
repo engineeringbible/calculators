@@ -33,7 +33,7 @@ export const schema = {
     'Too much clamp force can damage the mould: RJG reports a cavity block that failed when clamped at four times the required tonnage, so size to the need.',
   ],
   notes: [
-    'Verification 2026-11-08: RJG example, a 4.6 × 4.6 in part (21.16 in²) in 8 cavities at 3 tons/in² needs 169.28 × 3 = 507.84 US tons; at an 80 % limit the machine should be rated at least 634.8 tons. Checked by hand.',
+    'Verification 2026-11-08: RJG example, a 4.6 × 4.6 in part (21.16 in²) in 8 cavities at 3 tons/in² needs 169.28 × 3 = 507.84 US tons; at an 80 % limit the machine should be rated at least 634.8 tons. Recomputed independently.',
   ],
   sources: [
     'RJG Inc., Clamp Tonnage: More is Better, Right? (2017): projected area × cavities + cold runner × tonnage factor; 2–10 tons/in², 3 as a start; example 507.84 tons',

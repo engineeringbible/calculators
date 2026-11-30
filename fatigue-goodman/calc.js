@@ -71,7 +71,7 @@ export const schema = {
     'A compressive mean stress is treated conservatively: the fatigue factor is S_e/σ_a for every criterion and the yield factor uses |σ_m|. The temperature factor is valid up to 538 °C (1 000 °F).',
   ],
   notes: [
-    'Verification 2026-11-08: Shigley Example 6-10 (1.5 in AISI 1050 CD bar, axial 0 to 16 kip, K_f 1.85, S_ut 100 kpsi, S_y 84 kpsi): k_a = 0.798 (SI constants; 0.797 with kpsi constants), k_c = 0.85, S_e = 33.9 kpsi, σ_a = σ_m = 8.38 kpsi; Gerber n_f = 3.66 (3.67 without rounding the intermediate values), ASME-elliptic 3.75, Langer n_y = 5.01, as printed in the example; Goodman 3.02 and Soderberg 2.88 by hand.',
+    'Verification 2026-11-08: Shigley Example 6-10 (1.5 in AISI 1050 CD bar, axial 0 to 16 kip, K_f 1.85, S_ut 100 kpsi, S_y 84 kpsi): k_a = 0.798 (SI constants; 0.797 with kpsi constants), k_c = 0.85, S_e = 33.9 kpsi, σ_a = σ_m = 8.38 kpsi; Gerber n_f = 3.66 (3.67 without rounding the intermediate values), ASME-elliptic 3.75, Langer n_y = 5.01, as printed in the example; Goodman 3.02 and Soderberg 2.88, recomputed independently.',
   ],
   sources: [
     "Budynas and Nisbett, Shigley's Mechanical Engineering Design, 10th ed., §6-7 to §6-9: eq. 6-8 (S_e'), eq. 6-18 (Marin equation), Table 6-2 (k_a), eqs. 6-20 and 6-23 (k_b), eq. 6-26 (k_c), eq. 6-27 (k_d), Table 6-5 (k_e)",

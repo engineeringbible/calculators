@@ -19,7 +19,7 @@ export const tests = [
   },
   {
     name: 'Barrass general formula in open water: F_B = 7.7 + 20 (1 − 0.8)² = 8.5, S = T / (F_B h) = 0.0980, S_max = 0.8 × S^0.81 × 10^2.08 / 20 = 0.733 m (within 10 % of the rule of thumb)',
-    source: 'Barrass, Ship Squat and Interaction (2004): width of influence and S_max = C_B S^0.81 V^2.08 / 20; value computed by hand',
+    source: 'Barrass, Ship Squat and Interaction (2004): width of influence and S_max = C_B S^0.81 V^2.08 / 20; value computed independently',
     run: () => {
       assertClose(widthOfInfluenceFactor(0.8), 8.5, { rel: 1e-12 }, 'F_B');
       const { outputs } = calculate(OPEN_CASE);
@@ -31,7 +31,7 @@ export const tests = [
   },
   {
     name: 'Confined channel 150 m wide: S = 32 × 10 / (150 × 12) = 0.178; general formula 1.187 m, simplified confined rule C_B S^(2/3) V^2.08 / 20 = 1.520 m',
-    source: 'Barrass & Derrett ch. 43 confined-channel formula; Barrass (2004) general formula; values computed by hand',
+    source: 'Barrass & Derrett ch. 43 confined-channel formula; Barrass (2004) general formula; values computed independently',
     run: () => {
       const { outputs } = calculate({ ...OPEN_CASE, waterway: 'confined', channel_width_m: 150 });
       assertClose(outputs.blockage_factor, 320 / 1800, { rel: 1e-12 }, 'S');

@@ -9,7 +9,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: 'Ethanol at 50 °C: log10 P = 5.24677 − 1598.673 / 276.726 → 29.49 kPa; normal boiling point 351.45 K (NIST 351.44 K)',
-    source: 'NIST WebBook Antoine parameters (Ambrose and Sprake 1970), hand calculation; NIST Tboil of ethanol',
+    source: 'NIST WebBook Antoine parameters (Ambrose and Sprake 1970), independent calculation; NIST Tboil of ethanol',
     run: () => {
       const o = calculate({ fluid: 'ethanol', mode: 'pressure', temp_k: 323.15 }).outputs;
       assertClose(o.psat_pa, 29489.9, { abs: 0.1 }, 'P');

@@ -39,7 +39,7 @@ export const tests = [
   },
   {
     name: 'Subsonic leak at 5 psig follows the isentropic nozzle equation and is below the choked value',
-    source: 'F. M. White, Fluid Mechanics, Ch. 9 (isentropic flow through a nozzle); hand calculation',
+    source: 'F. M. White, Fluid Mechanics, Ch. 9 (isentropic flow through a nozzle); independent calculation',
     run: () => {
       const o = leak(1 / 8, 5);
       const p0 = 5 * PSI + 101325;
@@ -54,7 +54,7 @@ export const tests = [
   },
   {
     name: 'Receiver: 100 cfm for 1 min, 100 to 90 psig at 14.7 psia needs 147 ft³ = 1 099 US gal; with a 40 cfm metered supply 660 gal',
-    source: 'US DOE / ORNL MEASUR Receiver Tank Calculator, dedicated and metered storage methods; hand calculation',
+    source: 'US DOE / ORNL MEASUR Receiver Tank Calculator, dedicated and metered storage methods; independent calculation',
     run: () => {
       const base = { task: 'receiver', flow_m3s: 100 * CFM, event_s: 60, p_line_pa: 100 * PSI, p_min_pa: 90 * PSI, p_atm_pa: 14.696 * PSI };
       const a = calculate(base).outputs;
@@ -76,7 +76,7 @@ export const tests = [
   },
   {
     name: 'Compressor work for 100 cfm free air to 100 psig: isothermal 9.83 kW, one-stage adiabatic 13.37 kW, two stages 11.42 kW',
-    source: 'Çengel & Boles, Thermodynamics, Ch. 7: W = p1V1 ln r and n γ/(γ−1) p1V1 (r^((γ−1)/nγ) − 1); hand calculation',
+    source: 'Çengel & Boles, Thermodynamics, Ch. 7: W = p1V1 ln r and n γ/(γ−1) p1V1 (r^((γ−1)/nγ) − 1); independent calculation',
     run: () => {
       const base = { task: 'power', flow_m3s: 100 * CFM, p_line_pa: 100 * PSI, p_atm_pa: 101325, t_air_c: 20, eta_isen: 0.75, eta_motor: 0.93 };
       const a = calculate({ ...base, stages: 1 }).outputs;

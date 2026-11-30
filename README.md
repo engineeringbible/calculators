@@ -1,6 +1,6 @@
 # Engineering Bible calculators
 
-The calculation library behind [engineeringbible.com](https://engineeringbible.com): 283 engineering calculators for maritime, mechanical, electrical, energy, HVAC, fluids, process, manufacturing, automotive, structural, civil and thermal work. Every calculator ships with its sources, its assumptions and limits, a worked example and recorded checks, 2,065 checks in all.
+The calculation library behind [engineeringbible.com](https://engineeringbible.com): engineering calculators for maritime, mechanical, electrical, energy, HVAC, fluids, process, manufacturing, automotive, structural, civil and thermal work. Every calculator ships with its sources, its assumptions and limits, a worked example and recorded checks, 2,065 checks in all.
 
 Plain HTML, CSS and vanilla JavaScript (ES modules). No framework, no bundler, no dependencies, no network access. Everything runs from this folder, in Node 18+ or a browser.
 

@@ -28,7 +28,7 @@ export const schema = {
     'Results are shown to the nearest whole number; the tonnage certificate states whole numbers as the Administration determines them.',
   ],
   notes: [
-    'Verification 2026-11-08: V = 30 000 m³ gives K1 = 0.28954 and GT = 8 686.3; Vc = 16 000 m³ with d = 8.5 m and D = 12 m gives K2 = 0.28408, (4d/3D)² = 0.8920 and NT = 4 054.3. Appendix 2 values K1 = 0.22 at 10 m³ and 0.32 at 1 000 000 m³ are reproduced. Checked by hand.',
+    'Verification 2026-11-08: V = 30 000 m³ gives K1 = 0.28954 and GT = 8 686.3; Vc = 16 000 m³ with d = 8.5 m and D = 12 m gives K2 = 0.28408, (4d/3D)² = 0.8920 and NT = 4 054.3. Appendix 2 values K1 = 0.22 at 10 m³ and 0.32 at 1 000 000 m³ are reproduced. Recomputed independently.',
   ],
   sources: [
     'International Convention on Tonnage Measurement of Ships, 1969 (IMO), Annex I, regulation 3 (gross tonnage) and regulation 4 (net tonnage)',

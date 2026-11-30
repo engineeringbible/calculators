@@ -1,5 +1,5 @@
 /**
- * snow-load/tests.js — checks against EN 1991-1-3 and ASCE 7-16 by hand.
+ * snow-load/tests.js — checks against EN 1991-1-3 and ASCE 7-16, recomputed independently.
  * Run: node run-tests.js snow-load
  */
 import { calculate, mu1, slopeFactor } from './calc.js';

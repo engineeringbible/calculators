@@ -40,7 +40,7 @@ export const schema = {
     'Turbine types are suggested from the net head ranges of ESHA Table 6.3 only; flow, speed, cavitation and cost narrow the choice, and manufacturers\' selection charts use head and flow together.',
   ],
   notes: [
-    'Verification 2026-11-08: 50 L/s through 200 m of 200 mm plastic pipe (0.0015 mm) at 1.59 m/s, Re 243 500, f 0.0151, loses 1.95 m of a 40 m gross head; net head 38.05 m gives 18.66 kW hydraulic and 11.19 kW at 60 % water to wire, 78 400 kWh a year at 80 % running. Checked by hand.',
+    'Verification 2026-11-08: 50 L/s through 200 m of 200 mm plastic pipe (0.0015 mm) at 1.59 m/s, Re 243 500, f 0.0151, loses 1.95 m of a 40 m gross head; net head 38.05 m gives 18.66 kW hydraulic and 11.19 kW at 60 % water to wire, 78 400 kWh a year at 80 % running. Recomputed independently.',
   ],
   sources: [
     'ESHA (European Small Hydropower Association), Guide on How to Develop a Small Hydropower Plant, 2004: ch. 6, eq. 6.1 (P = ρ Q g H η), Table 6.3 (range of heads) and Table 6.7 (typical turbine efficiencies)',

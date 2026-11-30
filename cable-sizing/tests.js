@@ -43,7 +43,7 @@ export const tests = [
   },
   {
     name: 'Three-phase 400 V, 50 A, 50 m, 16 mm² Cu at 70 °C, pf 0.85, X 0.08 Ω/km: ΔU = √3 I (R cos φ + X sin φ) = 5.25 V = 1.31 %; loss 516 W',
-    source: 'IEC 60364-5-52:2009 Annex G voltage-drop method; hand calculation',
+    source: 'IEC 60364-5-52:2009 Annex G voltage-drop method; independent calculation',
     run: () => {
       const { outputs } = calculate({ system: 'ac3', voltage_v: 400, current_a: 50, length_m: 50, material: 'copper', insulation: 'pvc_70', size: '16', reactance_ohm_km: 0.08, power_factor: 0.85 });
       assertClose(outputs.resistance_ohm, 0.0687988, { abs: 1e-6 }, 'R one conductor');
@@ -56,7 +56,7 @@ export const tests = [
   },
   {
     name: 'Single-phase 230 V, 20 A, 30 m, 2.5 mm² Cu at 70 °C, pf 1: ΔU = 2 I R = 10.64 V = 4.63 % (within 5 %)',
-    source: 'IEC 60364-5-52 Annex G (b = 2 for single-phase); hand calculation 7.41 × 1.1965 × 0.03 × 2 × 20',
+    source: 'IEC 60364-5-52 Annex G (b = 2 for single-phase); independent calculation 7.41 × 1.1965 × 0.03 × 2 × 20',
     run: () => {
       const { outputs } = calculate({ system: 'ac1', voltage_v: 230, current_a: 20, length_m: 30, size: '2.5', insulation: 'pvc_70', power_factor: 1, allowed_drop_pct: 5 });
       assertClose(outputs.voltage_drop_v, 10.639, { abs: 2e-3 }, 'ΔU');

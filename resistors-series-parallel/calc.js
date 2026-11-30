@@ -20,7 +20,7 @@ export const schema = {
     'With a voltage entered, it is applied across the whole series chain or across the parallel group.',
   ],
   notes: [
-    'Verification 2026-11-07: 100, 220 and 470 Ω give 790 Ω in series and 59.98 Ω in parallel; two equal resistors in parallel give half their value. Checked by hand.',
+    'Verification 2026-11-07: 100, 220 and 470 Ω give 790 Ω in series and 59.98 Ω in parallel; two equal resistors in parallel give half their value. Recomputed independently.',
     'Design decision: values are typed the way parts are marked (4k7, 2R2, 1M) so a list can be copied from a bill of materials.',
   ],
   sources: [

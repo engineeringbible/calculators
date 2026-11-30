@@ -26,7 +26,7 @@ export const tests = [
   },
   {
     name: 'Same temperatures in parallel flow: ΔT₁ = 70, ΔT₂ = 19.8, LMTD = 39.75 K (lower than counterflow)',
-    source: 'Parallel-flow LMTD definition, Incropera §11.3; value computed by hand: (70 − 19.8)/ln(70/19.8)',
+    source: 'Parallel-flow LMTD definition, Incropera §11.3; value computed independently: (70 − 19.8)/ln(70/19.8)',
     run: () => {
       const { outputs } = calculate({ ...INCROPERA_11_1, arrangement: 'parallel' });
       assertClose(outputs.dt1_k, 70, { rel: 1e-9 }, 'ΔT₁');

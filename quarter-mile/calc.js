@@ -32,7 +32,7 @@ export const schema = {
     'Wheel horsepower is converted to flywheel horsepower with hp_crank = hp_wheel / (1 − loss) before the formulas are applied.',
   ],
   notes: [
-    'Verification 2026-11-08: 3 500 lb and 400 hp with the Hale constants: 8.75 lb/hp, ET 12.00 s, 113.6 mph; eighth mile 7.56 s and 90.1 mph. Checked by hand.',
+    'Verification 2026-11-08: 3 500 lb and 400 hp with the Hale constants: 8.75 lb/hp, ET 12.00 s, 113.6 mph; eighth mile 7.56 s and 90.1 mph. Recomputed independently.',
     'The ideal constant-power quarter mile (no drag, no wheelspin) has K_t = 4.803 (McCaul 2014, from 1 320 ft, g and 550 ft·lbf/s); the empirical constants are higher because real cars lose time at the launch.',
   ],
   sources: [

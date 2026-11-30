@@ -48,7 +48,7 @@ export const schema = {
     'The payload is what the floats can support down to the required freeboard; a working margin is still needed for people moving about, waves and water shipped on deck.',
   ],
   notes: [
-    'Verification 2026-11-08: two horizontal pontoon tubes 0.6 m in diameter and 6 m long (3.39 m³) carrying 1 500 kg in fresh water need 0.125 m² of submerged section each and float at 0.273 m draught; at 0.15 m freeboard (0.45 m immersion, segment 0.2275 m²) they carry 2 730 kg, 1 230 kg more. Checked by hand.',
+    'Verification 2026-11-08: two horizontal pontoon tubes 0.6 m in diameter and 6 m long (3.39 m³) carrying 1 500 kg in fresh water need 0.125 m² of submerged section each and float at 0.273 m draught; at 0.15 m freeboard (0.45 m immersion, segment 0.2275 m²) they carry 2 730 kg, 1 230 kg more. Recomputed independently.',
   ],
   sources: [
     'Archimedes\' principle as stated in F.M. White, Fluid Mechanics, 8th ed. (McGraw-Hill, 2016), §2.8 Buoyancy and stability',

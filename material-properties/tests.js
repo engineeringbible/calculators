@@ -50,7 +50,7 @@ export const tests = [
   },
   {
     name: 'Derived values: 2 L of 6061-T6 is 5.40 kg; E/ρ 25.52 MJ/kg; 276 MPa / 2 700 = 102.2 kJ/kg; no volume gives no mass',
-    source: 'm = ρ V, E/ρ, f/ρ (by hand)',
+    source: 'm = ρ V, E/ρ, f/ρ (independent calculation)',
     run: () => {
       const o = calculate({ material: 'al6061', volume_m3: 0.002 }).outputs;
       assertClose(o.mass_kg, 5.4, { rel: 1e-12 }, 'mass');

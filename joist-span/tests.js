@@ -1,5 +1,5 @@
 /**
- * joist-span/tests.js — checks of the bending and deflection spans by hand and of the NDS factors.
+ * joist-span/tests.js — checks of the bending and deflection spans, recomputed independently and of the NDS factors.
  * Run: node run-tests.js joist-span
  */
 import { calculate, sizeFactor, spanBending, spanDeflection } from './calc.js';

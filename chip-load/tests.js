@@ -30,7 +30,7 @@ export const tests = [
   },
   {
     name: '10 % engagement: RCTF = 1/√(1 − 0.8²) = 1.667; a 0.002 in chip needs 0.00333 in per tooth, 66.67 in/min instead of 40',
-    source: 'RCTF = 1/√(1 − (1 − 2 a_e/D)²) (hand calculation)',
+    source: 'RCTF = 1/√(1 − (1 − 2 a_e/D)²) (independent calculation)',
     run: () => {
       const o = calculate({ mode: 'from_chip', target_m: 0.002 * IN, rpm: 5000, flutes: 4, diameter_m: 0.5 * IN, ae_m: 0.05 * IN }).outputs;
       assertClose(o.rctf, 5 / 3, { rel: 1e-12 }, 'RCTF');

@@ -24,7 +24,7 @@ export const tests = [
   },
   {
     name: 'I-beam 200 × 100 × 5.6 × 8.5 mm (IPE 200 without fillets): Ix = [bh³ − (b − tw)(h − 2tf)³]/12 = 1 845.6 cm⁴, about 5 % below the catalogue 1 943 cm⁴ that includes root fillets',
-    source: 'Closed form for a doubly symmetric I; EN 10365 IPE 200 catalogue Iy = 1 943 cm⁴',
+    source: 'Closed form for a doubly symmetric I; EN 10365 IPE 200 catalogue I = 1 943 cm⁴ about the strong axis (called Iy in EN 10365, Ix on this page)',
     run: () => {
       const o = calculate({ shape: 'ibeam', width_m: 0.1, height_m: 0.2, flange_m: 0.0085, web_m: 0.0056 }).outputs;
       const closed = (0.1 * 0.2 ** 3 - 0.0944 * 0.183 ** 3) / 12;
@@ -34,7 +34,7 @@ export const tests = [
   },
   {
     name: 'T-section 100 × 100 × 10 × 10 mm: centroid 71.32 mm up, Ix 180.0 cm⁴, plastic axis 90.5 mm up, Zx 45.47 cm³',
-    source: 'Parallel-axis theorem by hand: (95 × 1 000 + 45 × 900)/1 900; Z = 900 × 45.5 + 50 × 0.25 + 950 × 4.75',
+    source: 'Parallel-axis theorem, recomputed independently: (95 × 1 000 + 45 × 900)/1 900; Z = 900 × 45.5 + 50 × 0.25 + 950 × 4.75',
     run: () => {
       const o = calculate({ shape: 'tee', width_m: 0.1, height_m: 0.1, flange_m: 0.01, web_m: 0.01 }).outputs;
       assertClose(o.ybar_m * 1000, 71.316, { abs: 0.001 }, 'ȳ');

@@ -30,7 +30,7 @@ export const tests = [
   },
   {
     name: 'Inverse and interpolation: 446 HV gives 45.0 HRC; 400 HBW gives 43.0 HRC; 45.5 HRC lies half-way between 446 and 458 HV',
-    source: 'ASTM E140 Table 1, linear interpolation between rows (by hand)',
+    source: 'ASTM E140 Table 1, linear interpolation between rows (independent calculation)',
     run: () => {
       assertClose(calculate({ scale: 'hv', value: 446 }).outputs.hrc, 45, { abs: 1e-9 }, 'HV → HRC');
       assertClose(calculate({ scale: 'hbw', value: 400 }).outputs.hrc, 43, { abs: 1e-9 }, 'HBW → HRC');

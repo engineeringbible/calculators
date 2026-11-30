@@ -48,7 +48,7 @@ export const schema = {
     'Two-sheave open drive with no idler; the wrap angle on the small sheave is shown, and below about 120° the belt rating must be reduced.',
   ],
   notes: [
-    'Verification 2026-11-08: sheaves of 100 and 250 mm on 600 mm centres: approximate L_p = 1 200 + 549.78 + 9.38 = 1 759.15 mm, exact 1 759.17 mm; for an 1 800 mm belt the approximate inverse gives C = 620.58 mm and the exact inverse 620.57 mm. Checked by hand.',
+    'Verification 2026-11-08: sheaves of 100 and 250 mm on 600 mm centres: approximate L_p = 1 200 + 549.78 + 9.38 = 1 759.15 mm, exact 1 759.17 mm; for an 1 800 mm belt the approximate inverse gives C = 620.58 mm and the exact inverse 620.57 mm. Recomputed independently.',
   ],
   sources: [
     "Budynas and Nisbett, Shigley's Mechanical Engineering Design, 10th ed., §17-3 V belts, eqs. 17-16a and 17-16b (pitch length and centre distance), and eq. 17-1 (exact open-belt geometry)",

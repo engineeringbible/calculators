@@ -20,7 +20,7 @@ export const tests = [
   },
   {
     name: '2 mm sheet, R 2 mm, 90°, K 0.325: BA = 4.1626 mm, OSSB = 4 mm, BD = 3.8374 mm; channel 30/50/30 mm has a 102.33 mm blank',
-    source: 'BA = θ(R + KT), OSSB = tan(θ/2)(R + T), BD = 2 OSSB − BA (hand calculation)',
+    source: 'BA = θ(R + KT), OSSB = tan(θ/2)(R + T), BD = 2 OSSB − BA (independent calculation)',
     run: () => {
       const o = calculate({ thickness_m: 0.002, radius_m: 0.002, angle_deg: 90, leg_units: 'mm', legs: '30\n50\n30' }).outputs;
       assertClose(o.ba_m * 1000, 4.16261, { abs: 0.00001 }, 'BA');

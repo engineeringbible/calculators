@@ -55,7 +55,7 @@ export const schema = {
     'Purity is taken as 100 %; divide the mass by the assay fraction for a technical-grade reagent.',
   ],
   notes: [
-    'Verification 2026-11-08: 250 mL of 0.5 M sodium chloride (58.44 g/mol) needs 0.125 mol, 7.305 g. Checked by hand.',
+    'Verification 2026-11-08: 250 mL of 0.5 M sodium chloride (58.44 g/mol) needs 0.125 mol, 7.305 g. Recomputed independently.',
     'Harris, Quantitative Chemical Analysis: reagent hydrochloric acid of 37.0 wt% and density 1.18 g/mL is 12.0 M; reproduced in the tests.',
   ],
   sources: [

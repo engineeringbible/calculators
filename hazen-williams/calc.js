@@ -46,7 +46,7 @@ export const schema = {
     'Only straight-pipe friction is calculated: add fittings and valves as equivalent length or with the minor losses calculator, and elevation separately. The pressure drop uses water at 15 °C (999.1 kg/m³).',
   ],
   notes: [
-    'Verification 2026-11-08: 500 US gpm of water through 1 000 ft of 6 in bore pipe with C = 150 loses 15.7 ft (6.82 psi) at 5.67 ft/s; the NFPA 13 form 4.52 Q^1.85/(C^1.85 d^4.87) gives 6.81 psi for the same pipe. Checked by hand.',
+    'Verification 2026-11-08: 500 US gpm of water through 1 000 ft of 6 in bore pipe with C = 150 loses 15.7 ft (6.82 psi) at 5.67 ft/s; the NFPA 13 form 4.52 Q^1.85/(C^1.85 d^4.87) gives 6.81 psi for the same pipe. Recomputed independently.',
     'Verification: 20 L/s through 1 000 m of 150 mm PVC (C = 150) gives 7.32 m by Hazen–Williams and 7.25 m by Darcy–Weisbach with Colebrook (ε = 0.0015 mm, ν = 1.139 mm²/s at 15 °C, shared/pipes.js), 1 % apart.',
     'Constants: 10.67 and the exponents 1.852 and 4.8704 follow from the velocity form V = 0.849 C R^0.63 S^0.54; converted to psi per foot with Q in gpm and d in inches they give 4.523, the NFPA 13 constant 4.52 to 0.1 %.',
   ],

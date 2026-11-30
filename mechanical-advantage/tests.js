@@ -45,7 +45,7 @@ export const tests = [
   },
   {
     name: 'Pulley block: 4 parts at 85 % lift 6.4 kN with 1 882 N (AMA 3.4); wheel and axle 400/50 mm at 85 % needs 941 N',
-    source: 'IMA = n and IMA = R/r, AMA = η × IMA (hand calculation)',
+    source: 'IMA = n and IMA = R/r, AMA = η × IMA (independent calculation)',
     run: () => {
       const p = calculate({ system: 'pulley', parts: 4, eff: 0.85, load_n: 6400 }).outputs;
       assertClose(p.ama, 3.4, { rel: 1e-12 }, 'AMA');
@@ -55,7 +55,7 @@ export const tests = [
   },
   {
     name: 'Incline 20°, μ 0.08, 6.4 kN: F = W (sin θ + μ cos θ) = 2 670.1 N, IMA 2.924; frictionless F = W sin θ',
-    source: 'Hibbeler, Statics, §8.2 (block on an incline pushed up the slope; hand calculation)',
+    source: 'Hibbeler, Statics, §8.2 (block on an incline pushed up the slope; independent calculation)',
     run: () => {
       const th = (20 * Math.PI) / 180;
       const o = calculate({ system: 'incline', angle_rad: th, mu: 0.08, load_n: 6400 }).outputs;

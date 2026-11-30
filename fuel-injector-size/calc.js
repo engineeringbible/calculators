@@ -40,7 +40,7 @@ export const schema = {
     'lb/hr converts to cc/min with the fuel density: 720 kg/m³ for gasoline, which gives the usual 10.5 cc/min per lb/hr (EN 228 allows 720 to 775 kg/m³), and 780 kg/m³ for E85.',
   ],
   notes: [
-    'Verification 2026-11-08: 450 hp naturally aspirated on gasoline (BSFC 0.50), 8 injectors at 80 % duty: total 225 lb/hr, 35.2 lb/hr per injector, 369.1 cc/min at 720 kg/m³; 42 lb/hr injectors support 537.6 hp, or 620.8 hp at 58 psi instead of 43.5 psi. Checked by hand.',
+    'Verification 2026-11-08: 450 hp naturally aspirated on gasoline (BSFC 0.50), 8 injectors at 80 % duty: total 225 lb/hr, 35.2 lb/hr per injector, 369.1 cc/min at 720 kg/m³; 42 lb/hr injectors support 537.6 hp, or 620.8 hp at 58 psi instead of 43.5 psi. Recomputed independently.',
   ],
   sources: [
     'G. Acosta, How To Calculate What Size Fuel Injectors Your Engine Needs, EngineLabs, 21 June 2024 (lb/hr = hp × BSFC / (injectors × duty cycle); BSFC 0.45–0.50 NA, 0.55–0.75 forced induction; maximum duty cycle about 85 %)',

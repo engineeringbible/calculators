@@ -1,5 +1,5 @@
 /**
- * weir-flow/tests.js — checks against the USBR Water Measurement Manual free-flow tables and hand calculations of the
+ * weir-flow/tests.js — checks against the USBR Water Measurement Manual free-flow tables and independent calculations of the
  * Francis, Cone and Cipolletti equations.
  * Run: node run-tests.js weir-flow
  */
@@ -23,7 +23,7 @@ export const tests = [
   },
   {
     name: 'Francis, 2 ft crest, 0.5 ft head: contracted 2.24 ft³/s (3.33 × 1.9 × 0.3536), suppressed 2.35 ft³/s',
-    source: 'Hand calculation of Q = 3.33 (L − 0.1 n H) H^1.5 (Brater and King, Handbook of Hydraulics)',
+    source: 'Independent calculation of Q = 3.33 (L − 0.1 n H) H^1.5 (Brater and King, Handbook of Hydraulics)',
     run: () => {
       const o = calculate({ type: 'rect', head_m: 0.5 * FT, crest_m: 2 * FT, contractions: '2', crest_height_m: 1.5 * FT }).outputs;
       assertClose(o.flow_m3s / CFS, 2.23693, { abs: 1e-5 }, 'contracted');

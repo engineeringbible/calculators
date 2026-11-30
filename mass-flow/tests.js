@@ -42,7 +42,7 @@ export const tests = [
   },
   {
     name: '100 ACFM of air at 100 psig and 60 °F is 780.5 SCFM; Z = 0.9 at the same conditions gives 867.2 SCFM',
-    source: 'Q_std = Q (P / P_std)(T_std / T) / Z by hand (14.696 psia atmosphere)',
+    source: 'Q_std = Q (P / P_std)(T_std / T) / Z, recomputed independently (14.696 psia atmosphere)',
     run: () => {
       const base = { fluid: 'gas', given: 'actual', vol_flow_m3_s: 100 * CFM, pressure_pa: 114.696 * PSI, temp_k: 288.7055556, reference: 'us' };
       assertClose(calculate(base).outputs.scfm / CFM, 780.46, { abs: 0.01 }, 'SCFM');
@@ -51,7 +51,7 @@ export const tests = [
   },
   {
     name: 'Velocity input round-trips: 2 m/s in a 100 mm bore is 56.55 m³/h and back',
-    source: 'Q = v π D² / 4 by hand',
+    source: 'Q = v π D² / 4, recomputed independently',
     run: () => {
       const o = calculate({ fluid: 'liquid', given: 'velocity', velocity_m_s: 2, diameter_m: 0.1 }).outputs;
       assertClose(o.vol_flow * 3600, 56.549, { abs: 0.001 }, 'Q');

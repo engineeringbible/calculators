@@ -21,7 +21,7 @@ export const schema = {
     'Values are typed as marked: plain numbers are microfarads, and the prefixes p, n, u (µ) and m give pico-, nano-, micro- and millifarads.',
   ],
   notes: [
-    'Verification 2026-11-07: 10, 22 and 47 µF in series give 6.00 µF; at 12 V the charge is 72.0 µC, the energy 0.432 mJ, and the voltages 7.20, 3.27 and 1.53 V add up to 12 V. Checked by hand.',
+    'Verification 2026-11-07: 10, 22 and 47 µF in series give 6.00 µF; at 12 V the charge is 72.0 µC, the energy 0.432 mJ, and the voltages 7.20, 3.27 and 1.53 V add up to 12 V. Recomputed independently.',
   ],
   sources: [
     'Hughes, Electrical and Electronic Technology, 12th ed., ch. 5 (capacitors in series and parallel, Q = C V, W = ½ C V²)',

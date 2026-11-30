@@ -107,6 +107,8 @@ export function calculate(rawInputs) {
   for (const key of ['deck_area_m2', 'shell_area_m2', 'bulkhead_area_m2', 'deck_u', 'shell_u', 'bulkhead_u']) assertNonNegative(i[key], key, key);
   assertOneOf(i.steam, Object.keys(STEAM), 'steam', 'Steam');
   assertPositive(i.coil_u, 'coil_u', 'Coil U');
+  const tSat = STEAM[i.steam].tSatC;
+  if (i.t_target_c >= tSat) throw new Error(`Steam at this pressure condenses at ${tSat} °C, so it cannot bring the cargo to ${i.t_target_c} °C: choose higher-pressure steam or a target below ${tSat} °C`);
 
   const dT = i.t_target_c - i.t_initial_c;
   const tMean = (i.t_initial_c + i.t_target_c) / 2;

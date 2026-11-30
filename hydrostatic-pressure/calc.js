@@ -27,7 +27,7 @@ export const schema = {
     'The force is on a horizontal surface at the given depth, where the pressure is uniform; a vertical or sloping wall needs the pressure at its centroid.',
   ],
   notes: [
-    'Verification 2026-11-07: sea water at 30 m gives 301.8 kPa gauge and 403.1 kPa absolute; fresh water at 10 m gives 97.9 kPa, the familiar "one atmosphere per ten metres". Checked by hand.',
+    'Verification 2026-11-07: sea water at 30 m gives 301.8 kPa gauge and 403.1 kPa absolute; fresh water at 10 m gives 97.9 kPa, the familiar "one atmosphere per ten metres". Recomputed independently.',
   ],
   sources: [
     'White, F. M., Fluid Mechanics, 7th ed., ch. 2.3 (hydrostatic pressure distribution p = p₀ + ρ g h) and ch. 2.5 (forces on plane surfaces)',

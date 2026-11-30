@@ -1,5 +1,5 @@
 /**
- * load-combinations/tests.js — checks against the ASCE 7-16 and EN 1990 combination equations, by hand.
+ * load-combinations/tests.js — checks against the ASCE 7-16 and EN 1990 combination equations, recomputed independently.
  * Run: node run-tests.js load-combinations
  */
 import { calculate, asceCombos, PSI, SNOW_PSI } from './calc.js';
@@ -14,7 +14,7 @@ const value = (code, name, extra = {}) => {
 export const tests = [
   {
     name: 'ASCE 7-16 LRFD with D 10, L 8, Lr 2, S 5, W 6: 1.4D = 14; 2(S) = 27.3; 3(S, L) = 28; 4(+W, S) = 28.5 governs; 6(−W) = 0.9 × 10 − 6 = 3.0 is the minimum',
-    source: 'ASCE/SEI 7-16, 2.3.1 combinations 1 to 7; hand calculation',
+    source: 'ASCE/SEI 7-16, 2.3.1 combinations 1 to 7; independent calculation',
     run: () => {
       assertClose(value('asce_lrfd', '1'), 14, { abs: 1e-9 }, '1');
       assertClose(value('asce_lrfd', '2 (S)'), 27.3, { abs: 1e-9 }, '2');
@@ -36,7 +36,7 @@ export const tests = [
   },
   {
     name: 'ASCE 7-16 ASD: D + L = 18; D + 0.75L + 0.75(0.6W) + 0.75S = 22.45 governs; 0.6D − 0.6W = 2.4 is the minimum; 0.6D + 0.7E with E 10 is 13',
-    source: 'ASCE/SEI 7-16, 2.4.1 combinations 1 to 8; hand calculation',
+    source: 'ASCE/SEI 7-16, 2.4.1 combinations 1 to 8; independent calculation',
     run: () => {
       assertClose(value('asce_asd', '2'), 18, { abs: 1e-9 }, '2');
       const o = calculate({ ...base, code: 'asce_asd' }).outputs;

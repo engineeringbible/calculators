@@ -49,7 +49,7 @@ export const schema = {
     'Power is only the power to lift the load through the given height; belt, idler and skirt friction, accelerating the load and drive losses need the full CEMA or ISO 5048 method and are not included.',
   ],
   notes: [
-    'Verification 2026-11-08: a 36 in belt on 35° three-equal-roll idlers with 13 in rolls and a 20° surcharge carries 0.991 ft² (CEMA edge distance 2.88 in); at 100 fpm that is 5 946 ft³/h against 5 886 ft³/h in the Precision Pulley & Idler table (+1.0 %). Driven by a 24 in pulley at 100 rpm the belt runs 628.3 fpm and carries 1 694 t/h of 100 lb/ft³ material; lifting it 30 ft takes 42.2 kW. Checked by hand.',
+    'Verification 2026-11-08: a 36 in belt on 35° three-equal-roll idlers with 13 in rolls and a 20° surcharge carries 0.991 ft² (CEMA edge distance 2.88 in); at 100 fpm that is 5 946 ft³/h against 5 886 ft³/h in the Precision Pulley & Idler table (+1.0 %). Driven by a 24 in pulley at 100 rpm the belt runs 628.3 fpm and carries 1 694 t/h of 100 lb/ft³ material; lifting it 30 ft takes 42.2 kW. Recomputed independently.',
   ],
   sources: [
     'CEMA, Belt Conveyors for Bulk Materials, 7th ed., Chapter 4 (standard edge distance 0.055 b + 0.9 in, standard cross-sectional area of the load on three equal roll idlers, eq. 4.15)',

@@ -36,7 +36,7 @@ export const schema = {
     'Gas specific gravity is the ratio of molar masses to dry air (28.964 g/mol), which equals the density ratio for ideal gases at the same temperature and pressure; the gas density uses the ideal gas law.',
   ],
   notes: [
-    'Verification 2026-11-08: a 35 °API crude has SG 60/60 °F of 141.5 / 166.5 = 0.8498, density 849.0 kg/m³ at 60 °F, 7.09 lb/US gal and 34.7 °Bé on the light scale. Checked by hand.',
+    'Verification 2026-11-08: a 35 °API crude has SG 60/60 °F of 141.5 / 166.5 = 0.8498, density 849.0 kg/m³ at 60 °F, 7.09 lb/US gal and 34.7 °Bé on the light scale. Recomputed independently.',
     'Published checks: water is 10 °API and 0 °Bé heavy; 66 °Bé sulphuric acid has SG 1.835; methane has a gas SG of 0.554.',
   ],
   sources: [

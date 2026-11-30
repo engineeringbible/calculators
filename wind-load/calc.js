@@ -54,7 +54,7 @@ export const schema = {
     'The force uses one coefficient for the whole area (a force coefficient c_f, or a net pressure coefficient); real design applies zone-by-zone external and internal pressure coefficients and, for ASCE, the gust-effect factor G (0.85 for rigid buildings) inside the coefficient.',
   ],
   notes: [
-    'Verification 2026-11-07: EN, v_b = 27 m/s, terrain II, z = 10 m: c_e = 2.35, q_p = 1.07 kPa; ASCE, V = 115 mph, exposure C, z = 30 ft: K_z = 0.98, q_z = 28.3 psf. Both match the code tables (EN Fig. 4.2; ASCE Table 26.10-1). Checked by hand.',
+    'Verification 2026-11-07: EN, v_b = 27 m/s, terrain II, z = 10 m: c_e = 2.35, q_p = 1.07 kPa; ASCE, V = 115 mph, exposure C, z = 30 ft: K_z = 0.98, q_z = 28.3 psf. Both match the code tables (EN Fig. 4.2; ASCE Table 26.10-1). Recomputed independently.',
   ],
   sources: [
     'EN 1991-1-4:2005 + A1:2010, Actions on structures — Wind actions: §4.2–4.5, Table 4.1, eqs. (4.3)–(4.8), Fig. 4.2',
@@ -108,6 +108,8 @@ export function calculate(inputs) {
     const kd = assertRange(x.kd, 0.5, 1, 'kd', 'K_d');
     const ke = assertRange(x.ke, 0.5, 1, 'ke', 'K_e');
     const kz = asceKz(x.exposure, z / FT);
+    const zg = EXPOSURE[x.exposure][2];
+    if (z / FT > zg) warnings.push(`Above the gradient height z_g = ${zg} ft (${Math.round(zg * FT)} m) for exposure ${x.exposure}, ASCE 7 does not give K_z by this formula; the value shown is extrapolated and high (2.01 at z_g). Use a wind tunnel or site-specific study for this height.`);
     const qz = 0.00256 * kz * kzt * kd * ke * V * V * PSF;
     out = { pressure_pa: qz, factor: kz, mean_speed_m_s: null, turbulence: null };
   }

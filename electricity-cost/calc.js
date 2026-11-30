@@ -25,7 +25,7 @@ export const schema = {
     'Standby power can be added as a second load, entered with 24 hours a day.',
   ],
   notes: [
-    'Verification 2026-11-07: a 2 kW heater 4 h a day at 0.25 per kWh uses 8 kWh and costs 2.00 a day, 730.50 a year (2 922 kWh). Checked by hand.',
+    'Verification 2026-11-07: a 2 kW heater 4 h a day at 0.25 per kWh uses 8 kWh and costs 2.00 a day, 730.50 a year (2 922 kWh). Recomputed independently.',
   ],
   sources: [
     'IEC 60050-131 and ISO 80000-6: energy W = P t; 1 kWh = 3.6 MJ',

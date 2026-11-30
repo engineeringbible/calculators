@@ -17,7 +17,7 @@ export const tests = [
     source: 'NFPA 291 Q = 29.84 c d² √p; City of Temecula fire flow calculation examples (804 gpm)',
     run: () => {
       const o = calculate({ solve: 'flow', spec: 'orifice', diameter_m: 2.5 * IN, cd: 0.9, pressure_pa: 23 * PSI, density: 999 }).outputs;
-      assertClose(o.freeman_m3s / GPM, 804.98, { abs: 0.01 }, 'Freeman formula (hand calculation)');
+      assertClose(o.freeman_m3s / GPM, 804.98, { abs: 0.01 }, 'Freeman formula (independent calculation)');
       assertClose(o.freeman_m3s / GPM, 804, { abs: 1.5 }, 'published 804 gpm');
       assertClose(o.flow_out_m3s / GPM, o.freeman_m3s / GPM, { rel: 1e-4 }, 'orifice equation at 999 kg/m³ agrees with 29.84');
     },

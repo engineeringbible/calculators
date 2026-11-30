@@ -40,7 +40,7 @@ export const schema = {
     "Manning's n for concrete culverts is 0.011 to 0.013 (Chow); 0.012 is a common design value. The full-flow Manning capacity is only a reference: a culvert's real capacity is set by the headwater.",
   ],
   notes: [
-    'Verification 2026-11-08: a 36 in concrete pipe with a square-edged headwall, 100 ft long on 1 %, n = 0.012, carrying 50 ft³/s with no tailwater: Q/AD^0.5 = 4.08, inlet control HW = 3 × (0.0398 × 4.08² + 0.67 − 0.005) = 3.99 ft; outlet control H = (1 + 0.5 + 0.612) × 0.778 = 1.64 ft, h_o = (2.30 + 3)/2 = 2.65 ft, HW = 1.64 + 2.65 − 1.00 = 3.29 ft; inlet control governs. Checked by hand.',
+    'Verification 2026-11-08: a 36 in concrete pipe with a square-edged headwall, 100 ft long on 1 %, n = 0.012, carrying 50 ft³/s with no tailwater: Q/AD^0.5 = 4.08, inlet control HW = 3 × (0.0398 × 4.08² + 0.67 − 0.005) = 3.99 ft; outlet control H = (1 + 0.5 + 0.612) × 0.778 = 1.64 ft, h_o = (2.30 + 3)/2 = 2.65 ft, HW = 1.64 + 2.65 − 1.00 = 3.29 ft; inlet control governs. Recomputed independently.',
     'Check against the HDS-5 Chart 1 nomograph values tabulated by V. M. Ponce (SDSU online culvert tables): 36 in square edge, S = 0: HW/D 0.695 at 20 ft³/s, 1.12 at 40, 3.28 at 100; the equations agree within 2.5 % up to HW/D 3.3 and within 7 % at HW/D 3.9 (24 in, 40 ft³/s), where the nomograph is read off its scale.',
   ],
   sources: [

@@ -32,7 +32,7 @@ export const schema = {
     'Oil compressibility and hose expansion are ignored; they matter for positioning accuracy and natural frequency, not for the static figures here.',
   ],
   notes: [
-    'Verification 2026-10-30: the 100/56 mm cylinder at 200 bar with 40 L/min gives 157.1 kN push, 107.8 kN pull, 0.0849 m/s extend (5.09 m/min) and 13.3 kW hydraulic power, all checked by hand against the standard catalogue formulas; the rod Euler load of 4.0 MN at 0.5 m confirms the familiar result that short strokes never buckle and a 3 m stroke of the same rod would.',
+    'Verification 2026-10-30: the 100/56 mm cylinder at 200 bar with 40 L/min gives 157.1 kN push, 107.8 kN pull, 0.0849 m/s extend (5.09 m/min) and 13.3 kW hydraulic power, all recomputed independently against the standard catalogue formulas; the rod Euler load of 4.0 MN at 0.5 m confirms the familiar result that short strokes never buckle and a 3 m stroke of the same rod would.',
     'Design decision: ISO 3320 preferred bores and rods are not enforced — any dimensions are accepted — but the 100/56 default is a standard pairing (area ratio 1.46).',
     'Design decision: the rod section comes from shared/sections.js so the buckling check is consistent with the column calculator.',
   ],

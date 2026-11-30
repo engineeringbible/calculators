@@ -1,5 +1,5 @@
 /**
- * asphalt/tests.js — checks against hand calculations of tonnage = area × thickness × density and the
+ * asphalt/tests.js — checks against independent calculations of tonnage = area × thickness × density and the
  * 110 lb per yd² per inch rule of thumb.
  * Run: node run-tests.js asphalt
  */
@@ -15,7 +15,7 @@ const LB_FT3 = 16.01846337396;
 export const tests = [
   {
     name: '12 × 50 ft driveway, 3 in compacted at 145 lb/ft³: 150 ft³, 10.88 short ton, 11.42 with 5 % waste, $1 142 at $100 per ton',
-    source: 'Hand calculation: 600 ft² × 0.25 ft = 150 ft³ × 145 lb/ft³ = 21 750 lb = 10.875 short ton; × 1.05 = 11.419',
+    source: 'Independent calculation: 600 ft² × 0.25 ft = 150 ft³ × 145 lb/ft³ = 21 750 lb = 10.875 short ton; × 1.05 = 11.419',
     run: () => {
       const o = calculate({ length_m: 50 * FT, width_m: 12 * FT, thickness_m: 3 * IN, density_kg_m3: 145 * LB_FT3, waste: 0.05, price_t: 100 }).outputs;
       assertClose(o.volume_m3 / YD3, 5.5556, { abs: 1e-4 }, 'yd³');
@@ -43,7 +43,7 @@ export const tests = [
   },
   {
     name: 'Metric patch: 10 m² at 50 mm and 2 400 kg/m³ is 1.2 t, 1.32 t with 10 % waste, 132 at 100 per tonne',
-    source: 'Hand calculation: 10 × 0.05 × 2 400 = 1 200 kg',
+    source: 'Independent calculation: 10 × 0.05 × 2 400 = 1 200 kg',
     run: () => {
       const o = calculate({ shape: 'area', area_m2: 10, thickness_m: 0.05, density_kg_m3: 2400, waste: 0.1, price_t: 100, price_basis: 'tonne' }).outputs;
       assertClose(o.mass_kg, 1200, { rel: 1e-12 }, 'net');

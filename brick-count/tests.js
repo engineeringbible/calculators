@@ -1,5 +1,5 @@
 /**
- * brick-count/tests.js — checks against BIA Technical Note 10 Tables 4 and 5 and hand calculations.
+ * brick-count/tests.js — checks against BIA Technical Note 10 Tables 4 and 5 and independent calculations.
  * Run: node run-tests.js brick-count
  */
 import { calculate } from './calc.js';
@@ -30,7 +30,7 @@ export const tests = [
   },
   {
     name: '20 × 8 ft wall less a 12 ft² window, modular, ⅜ in joints: 1 015 bricks, 1 066 with 5 % waste, 8.18 ft³ of mortar, 27 bags',
-    source: 'Hand calculation: 148 ft² × 144 / (8 × 2.625) = 1 014.9; mortar (21 − 7.625 × 2.25) × 3.625 = 13.93 in³ per brick',
+    source: 'Independent calculation: 148 ft² × 144 / (8 × 2.625) = 1 014.9; mortar (21 − 7.625 × 2.25) × 3.625 = 13.93 in³ per brick',
     run: () => {
       const o = calculate({ brick: 'modular', joint_m: 0.375 * IN, length_m: 20 * FT, height_m: 8 * FT, openings_m2: 12 * FT2, wythes: '1', waste: 0.05, bricks_per_bag: 37 }).outputs;
       assertClose(o.per_ft2, 6.857143, { abs: 1e-6 }, 'per ft²');
@@ -53,7 +53,7 @@ export const tests = [
   },
   {
     name: 'UK bricks 215 × 65 mm with 10 mm joints: 59.3 per m²; zero joint warns; openings larger than the wall are rejected',
-    source: 'Hand calculation: 1 / (0.225 × 0.075) = 59.26 per m²; validation contract',
+    source: 'Independent calculation: 1 / (0.225 × 0.075) = 59.26 per m²; validation contract',
     run: () => {
       assertClose(calculate({ brick: 'uk', joint_m: 0.01 }).outputs.per_m2, 59.259, { abs: 1e-3 }, 'per m²');
       assertEqual(calculate({ joint_m: 0 }).warnings.some((w) => w.includes('dry-laid')), true, 'dry');

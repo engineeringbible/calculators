@@ -19,7 +19,7 @@ export const tests = [
   },
   {
     name: 'Blind hole: 1/2 in drill at 118°, 1 in full depth: point 0.1502 in, drill to 1.1502 in',
-    source: 'Tip depth = depth + point length (hand calculation)',
+    source: 'Tip depth = depth + point length (independent calculation)',
     run: () => {
       const o = calculate({}).outputs;
       assertClose(o.point_m / IN, 0.150215, { abs: 0.000001 }, 'point');
@@ -28,7 +28,7 @@ export const tests = [
   },
   {
     name: 'Metric Haas example basis: a 12 mm drill at 135° adds 0.207 × 12 = 2.485 mm; through 10 mm plate with 1 mm breakthrough travels 13.485 mm',
-    source: 'Haas Automation 135° multiplier (hand calculation)',
+    source: 'Haas Automation 135° multiplier (independent calculation)',
     run: () => {
       const o = calculate({ diameter_m: 0.012, angle_deg: 135, hole: 'through', depth_m: 0.01, breakthrough_m: 0.001 }).outputs;
       assertClose(o.point_m * 1000, 2.4853, { abs: 0.0001 }, 'point');

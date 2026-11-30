@@ -38,7 +38,7 @@ export const schema = {
     'Resistance uses annealed copper, 1.7241 × 10⁻⁸ Ω·m at 20 °C with 0.393 % per K, at the ambient temperature plus the temperature rise; electrodeposited PCB copper is a few per cent more resistive.',
   ],
   notes: [
-    'Verification 2026-11-08: 2 A on an outer layer of 1 oz copper with a 10 °C rise needs 42.4 mil² and 30.8 mil (0.781 mm); 2 in of it at 35 °C has 33.9 mΩ, drops 67.8 mV and dissipates 0.136 W. 1 A gives 11.8 mil (0.30 mm), the commonly tabulated value. Checked by hand.',
+    'Verification 2026-11-08: 2 A on an outer layer of 1 oz copper with a 10 °C rise needs 42.4 mil² and 30.8 mil (0.781 mm); 2 in of it at 35 °C has 33.9 mΩ, drops 67.8 mV and dissipates 0.136 W. 1 A gives 11.8 mil (0.30 mm), the commonly tabulated value. Recomputed independently.',
   ],
   sources: [
     'IPC-2221B, Generic Standard on Printed Board Design (2012), §6.2 Conductive material requirements and Figure 6-4, conductor current-carrying capacity charts for internal and external conductors',

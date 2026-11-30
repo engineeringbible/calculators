@@ -2,7 +2,7 @@
  * helical-spring/tests.js — reproduces Shigley Example 10-1 and checks the ch. 10 formulas.
  * Run: node run-tests.js helical-spring
  */
-import { calculate, curvatureFactor, tensileStrengthPa, MATERIALS, END_TYPES } from './calc.js';
+import { calculate, curvatureFactor, tensileStrengthPa, shearModulusPa, MATERIALS, END_TYPES } from './calc.js';
 import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js';
 
 const IN = 0.0254;
@@ -27,7 +27,7 @@ export const tests = [
   },
   {
     name: 'Shigley Example 10-1 rate and solid force: k = d⁴G/(8D³N_a) = 4.08 lbf/in (714 N/m); deflection to solid 0.7875 in; F_s = 3.21 lbf',
-    source: 'Shigley Example 10-1 (a)–(c): k 4.08 lbf/in, y_s 0.7875 in, F_s 3.21 lbf',
+    source: 'Shigley Example 10-1 data with G = 11.75 Mpsi entered as a custom material; independent calculation of eq. 10-9',
     run: () => {
       const { outputs } = calculate(SHIGLEY);
       assertClose(outputs.rate_n_m / (LBF / IN), 4.08, { abs: 0.01 }, 'k lbf/in');
@@ -48,6 +48,19 @@ export const tests = [
       assertClose(outputs.buckling_limit_m / IN, 2.63 * 0.4005 / 0.5, { rel: 1e-9 }, '2.63 D/α');
       assertEqual(outputs.buckling_status.startsWith('Stable'), true, 'stable');
       assertEqual(outputs.design_check.startsWith('OK'), true, 'design OK');
+    },
+  },
+  {
+    name: 'Shear modulus by wire diameter (Shigley Table 10-5): music wire 12.0, 11.85, 11.75 and 11.6 Mpsi below 0.032, to 0.063, to 0.125 and above 0.125 in; hard-drawn 11.7, 11.6, 11.5 and 11.4 Mpsi; other wires one value',
+    source: "Shigley's Mechanical Engineering Design, 10th ed., Table 10-5",
+    run: () => {
+      assertEqual(shearModulusPa('music_wire', 0.5e-3), 82.7e9, 'music 0.5 mm');
+      assertEqual(shearModulusPa('music_wire', 0.037 * IN), 81.7e9, 'music 0.037 in');
+      assertEqual(shearModulusPa('music_wire', 0.1 * IN), 81.0e9, 'music 0.1 in');
+      assertEqual(shearModulusPa('music_wire', 4e-3), 80.0e9, 'music 4 mm');
+      assertEqual(shearModulusPa('hard_drawn', 2e-3), 79.3e9, 'hard-drawn 2 mm');
+      assertEqual(shearModulusPa('oil_tempered', 2e-3), 77.2e9, 'oil-tempered');
+      assertClose(81.7e9 / PSI / 1e6, 11.85, { abs: 0.01 }, '81.7 GPa = 11.85 Mpsi');
     },
   },
   {

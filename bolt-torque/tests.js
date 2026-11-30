@@ -66,7 +66,7 @@ export const tests = [
   },
   {
     name: 'Given preload 30 kN on M12 with μ = 0.10: M_G = 18.9 N·m, head torque 22.6 N·m, M_A = 49.9 N·m vs 72 N·m from the K = 0.2 rule',
-    source: 'VDI 2230 eq. R8/4 M_A = F_M (0.16 P + 0.58 d₂ μ_G + D_Km μ_K / 2); hand calculation',
+    source: 'VDI 2230 eq. R8/4 M_A = F_M (0.16 P + 0.58 d₂ μ_G + D_Km μ_K / 2); independent calculation',
     run: () => {
       const { outputs } = calculate({ size: 'M12', preload_basis: 'given', preload_given_n: 30000, friction: 'custom', mu_thread: 0.10, mu_head: 0.10 });
       const d2 = threadGeometry(0.012, 0.00175).d2;
@@ -79,7 +79,7 @@ export const tests = [
   },
   {
     name: 'VDI preload formula: M12 8.8 allows 45.2 kN at μ_G 0.08 but 38.5 kN at μ_G 0.20 (more torsion); tightening factor 1.7 gives F_min = F_M / 1.7',
-    source: 'VDI 2230 Part 1 (2015) eq. R8/1 evaluated by hand (bracket 0.226 → √1.153; bracket 0.444 → √1.591) and Table A8 (tightening factor α_A)',
+    source: 'VDI 2230 Part 1 (2015) eq. R8/1 evaluated independently (bracket 0.226 → √1.153; bracket 0.444 → √1.591) and Table A8 (tightening factor α_A)',
     run: () => {
       const g = threadGeometry(0.012, 0.00175);
       const lowFriction = vdiAssemblyPreload(g, 0.00175, 640e6, 0.08);

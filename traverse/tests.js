@@ -1,5 +1,5 @@
 /**
- * traverse/tests.js — checks of the bearing parser, the compass rule and the coordinates against hand calculations.
+ * traverse/tests.js — checks of the bearing parser, the compass rule and the coordinates against independent calculations.
  * Run: node run-tests.js traverse
  */
 import { calculate, parseDirection, adjustTraverse, parseLegs, bearingText } from './calc.js';
@@ -22,7 +22,7 @@ export const tests = [
   },
   {
     name: 'Square 100 × 100 with the west leg 100.04: misclosure 0.04, precision 1 : 10 001; compass correction of departure 0.04 × 100/400.04 per 100 leg; point 3 at E 100.019998',
-    source: 'Hand calculation by the compass rule, C_dep = −ΣDep × L / ΣL (Ghilani & Wolf, ch. 10)',
+    source: 'Independent calculation by the compass rule, C_dep = −ΣDep × L / ΣL (Ghilani & Wolf, ch. 10)',
     run: () => {
       const t = adjustTraverse(parseLegs('0; 100\n90; 100\n180; 100\n270; 100.04'), 0, 0);
       assertClose(t.misclosure, 0.04, { abs: 1e-9 }, 'misclosure');
@@ -35,7 +35,7 @@ export const tests = [
   },
   {
     name: 'Compass rule on the default traverse: corrections sum to −ΣLat and −ΣDep and the adjusted traverse closes; 1 901.20 ft, misclosure 0.083 ft, 1 : 22 818',
-    source: 'Ghilani & Wolf, ch. 10: the corrections equal the misclosure with opposite sign; hand calculation',
+    source: 'Ghilani & Wolf, ch. 10: the corrections equal the misclosure with opposite sign; independent calculation',
     run: () => {
       const t = adjustTraverse(parseLegs(`N26°08'E; 285.43\nS75°30'10"E; 582.10\nS23°30'20"W; 442.05\nN60°06'20"W; 591.62`), 0, 0);
       assertClose(t.rows.reduce((s, r) => s + r.cLat, 0), -t.eLat, { abs: 1e-12 }, 'Σ corr lat');

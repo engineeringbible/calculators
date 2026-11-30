@@ -28,7 +28,7 @@ export const schema = {
     'Resistors are typed in ohms or with a prefix (470, 4k7, 1M); capacitors are typed with a prefix (100p, 10n, 4u7), and a plain number is microfarads.',
   ],
   notes: [
-    'Verification 2026-11-08: R1 = 4.7 kΩ, R2 = 10 kΩ and C = 10 nF give t_H = 101.9 µs, t_L = 69.3 µs, f = 5.84 kHz and a duty cycle of 59.5 %; the datasheet form 1.44 / ((R1 + 2 R2) C) gives 5.83 kHz. Checked by hand.',
+    'Verification 2026-11-08: R1 = 4.7 kΩ, R2 = 10 kΩ and C = 10 nF give t_H = 101.9 µs, t_L = 69.3 µs, f = 5.84 kHz and a duty cycle of 59.5 %; the datasheet form 1.44 / ((R1 + 2 R2) C) gives 5.83 kHz. Recomputed independently.',
   ],
   sources: [
     'Texas Instruments, NE555, SA555, SE555 Precision Timers datasheet (SLFS022), Detailed Description, monostable and astable operation: t_w = 1.1 R_A C, t_H = 0.693 (R_A + R_B) C, t_L = 0.693 R_B C, f ≈ 1.44 / ((R_A + 2 R_B) C)',

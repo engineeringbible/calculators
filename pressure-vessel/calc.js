@@ -41,7 +41,7 @@ export const schema = {
     'Mill undertolerance, forming thinning, hydrotest and fatigue (ASME VIII-2 Part 5) are outside this calculator.',
   ],
   notes: [
-    'Verification 2026-10-30: the 2 m × 10 mm cylinder at 10 bar gives 100 MPa hoop / 50 MPa longitudinal by thin-wall theory and 100.5 MPa by Lamé (0.5 % apart, as expected at t/R = 0.01); the ASME required thickness 7.28 mm at S = 138 MPa, E = 1 and MAWP 1.37 MPa for 10 mm were checked by hand.',
+    'Verification 2026-10-30: the 2 m × 10 mm cylinder at 10 bar gives 100 MPa hoop / 50 MPa longitudinal by thin-wall theory and 100.5 MPa by Lamé (0.5 % apart, as expected at t/R = 0.01); the ASME required thickness 7.28 mm at S = 138 MPa, E = 1 and MAWP 1.37 MPa for 10 mm were recomputed independently.',
     'Design decision: both the textbook thin-wall stresses and the ASME code thickness are shown, because students learn the first and engineers are asked for the second.',
     'Design decision: the ASME validity limits (t ≤ R/2, p ≤ 0.385 S E) are checked and warned rather than silently switching to the thick-wall appendix formulas.',
   ],

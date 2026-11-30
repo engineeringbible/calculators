@@ -59,7 +59,7 @@ export const schema = {
     'The preset grades use NDS Supplement Table 4A reference values for 2 in thick dimension lumber, with C_F from the depth; other species, grades or sizes take Fb, E and C_F as entered.',
   ],
   notes: [
-    'Verification 2026-11-08: a Douglas Fir-Larch No. 2 2×10 at 16 in with 10 psf dead and 40 psf live: F\'b = 900 × 1.0 × 1.1 × 1.15 = 1 138.5 psi, S = 21.39 in³, I = 98.93 in⁴; bending allows 187.3 in (15.6 ft), live deflection L/360 allows 16.4 ft and total L/240 17.4 ft, so bending governs at 15.6 ft. Checked by hand.',
+    'Verification 2026-11-08: a Douglas Fir-Larch No. 2 2×10 at 16 in with 10 psf dead and 40 psf live: F\'b = 900 × 1.0 × 1.1 × 1.15 = 1 138.5 psi, S = 21.39 in³, I = 98.93 in⁴; bending allows 187.3 in (15.6 ft), live deflection L/360 allows 16.4 ft and total L/240 17.4 ft, so bending governs at 15.6 ft. Recomputed independently.',
   ],
   sources: [
     'AWC National Design Specification (NDS) for Wood Construction, 2018 ed., 4.3 adjustment factors (C_D Table 2.3.2, C_F, C_r 4.3.9) and 3.3 bending members',

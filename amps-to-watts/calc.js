@@ -20,7 +20,7 @@ export const schema = {
     'A circuit\'s rated current gives the most it can supply; continuous loads are usually limited to 80 % of a breaker\'s rating in North American practice.',
   ],
   notes: [
-    'Verification 2026-11-07: a 13 A socket at 230 V supplies 2 990 W; a 15 A circuit at 120 V 1 800 W; 32 A three-phase at 400 V and 0.9 power factor 19.95 kW. Checked by hand.',
+    'Verification 2026-11-07: a 13 A socket at 230 V supplies 2 990 W; a 15 A circuit at 120 V 1 800 W; 32 A three-phase at 400 V and 0.9 power factor 19.95 kW. Recomputed independently.',
   ],
   sources: [
     'Hughes, Electrical and Electronic Technology, 12th ed., ch. 2 (P = V I) and ch. "Three-phase systems" (P = √3 V_L I_L cos φ)',

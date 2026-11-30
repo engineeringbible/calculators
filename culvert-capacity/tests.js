@@ -1,5 +1,5 @@
 /**
- * culvert-capacity/tests.js — checks against the FHWA HDS-5 equations by hand and the HDS-5 Chart 1 nomograph values.
+ * culvert-capacity/tests.js — checks against the FHWA HDS-5 equations (recomputed independently) and the HDS-5 Chart 1 nomograph values.
  * Run: node run-tests.js culvert-capacity
  */
 import { calculate, criticalDepth } from './calc.js';
@@ -14,7 +14,7 @@ const pipe36 = { shape: 'circular', inlet_circ: 'circ_square', diameter_m: 36 * 
 export const tests = [
   {
     name: '36 in pipe, square edge with headwall, 50 ft³/s, S 1 %: Q/AD^0.5 = 4.084, submerged HW = 3 × (0.0398 × 4.084² + 0.67 − 0.005) = 3.99 ft',
-    source: 'HDS-5 Appendix A, eq. A.3 with Table A.1 constants c = 0.0398, Y = 0.67, Ks = −0.5 (hand calculation)',
+    source: 'HDS-5 Appendix A, eq. A.3 with Table A.1 constants c = 0.0398, Y = 0.67, Ks = −0.5 (independent calculation)',
     run: () => {
       const o = calculate({ ...pipe36, flow_m3s: 50 * CFS }).outputs;
       assertClose(o.discharge_index, 4.0839, { abs: 1e-4 }, 'Q/AD^0.5');
@@ -25,7 +25,7 @@ export const tests = [
   },
   {
     name: 'Outlet control, same pipe: H = (1 + 0.5 + 29 × 0.012² × 100 / 0.75^1.33) V²/2g = 1.64 ft, h_o = (d_c + D)/2 = 2.65 ft, HW = 3.29 ft',
-    source: 'HDS-5 chapter 3 full-flow outlet control with ke = 0.5 (Table C.2, square-edged headwall) (hand calculation)',
+    source: 'HDS-5 chapter 3 full-flow outlet control with ke = 0.5 (Table C.2, square-edged headwall) (independent calculation)',
     run: () => {
       const o = calculate({ ...pipe36, flow_m3s: 50 * CFS }).outputs;
       const V = 50 / (Math.PI * 9 / 4);

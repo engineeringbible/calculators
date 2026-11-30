@@ -36,7 +36,7 @@ export const schema = {
     'A wrap angle on the small pulley below about 120° limits the torque a friction belt can transmit; the calculator warns below 120°.',
   ],
   notes: [
-    'Verification 2026-11-08: open belt, d = 100 mm at 1 450 rpm, D = 250 mm, C = 600 mm: ratio 2.5, 580 rpm, 7.59 m/s, wrap 165.6° on the small pulley, belt length 1 190.6 + 549.8 + 18.8 = 1 759 mm. Checked by hand.',
+    'Verification 2026-11-08: open belt, d = 100 mm at 1 450 rpm, D = 250 mm, C = 600 mm: ratio 2.5, 580 rpm, 7.59 m/s, wrap 165.6° on the small pulley, belt length 1 190.6 + 549.8 + 18.8 = 1 759 mm. Recomputed independently.',
   ],
   sources: [
     "Budynas and Nisbett, Shigley's Mechanical Engineering Design, 10th ed., §17-2 Flat and round belts, eq. 17-1 (open and crossed belt geometry)",

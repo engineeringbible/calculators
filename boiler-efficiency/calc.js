@@ -60,7 +60,7 @@ export const schema = {
     'The radiation and convection loss is entered as a percentage of the fuel input at full load: about 0.5 to 2 %, higher at part load. Blowdown leaves as saturated water at the boiler pressure.',
   ],
   notes: [
-    'Verification 2026-11-08: BEE direct-method example, 8 t/h of saturated steam at 10 kg/cm² g, feedwater 85 °C, 1.6 t/h of coal with GCV 4 000 kcal/kg: h_s = 2 780 kJ/kg, h_fw = 356.7 kJ/kg, heat to steam 5 385 kW, fuel input 7 443 kW, efficiency 72.3 % (BEE prints 72.5 % with 665 kcal/kg steam). Checked by hand.',
+    'Verification 2026-11-08: BEE direct-method example, 8 t/h of saturated steam at 10 kg/cm² g, feedwater 85 °C, 1.6 t/h of coal with GCV 4 000 kcal/kg: h_s = 2 780 kJ/kg, h_fw = 356.7 kJ/kg, heat to steam 5 385 kW, fuel input 7 443 kW, efficiency 72.3 % (BEE prints 72.5 % with 665 kcal/kg steam). Recomputed independently.',
   ],
   sources: [
     'Bureau of Energy Efficiency (India), Energy Performance Assessment for Equipment and Utility Systems, Book 4 Ch. 1 Boilers: direct and indirect methods (worked direct-method example)',

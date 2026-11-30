@@ -1,5 +1,5 @@
 /**
- * proctor-compaction/tests.js — checks against the weight–volume relations of soil mechanics, by hand.
+ * proctor-compaction/tests.js — checks against the weight–volume relations of soil mechanics, recomputed independently.
  * Run: node run-tests.js proctor-compaction
  */
 import { calculate } from './calc.js';
@@ -11,7 +11,7 @@ const ex = { mode: 'wet', wet_density: 124 * P, moisture: 0.12, mdd: 115 * P, om
 export const tests = [
   {
     name: 'Wet 124.0 lb/ft³ at 12 %: dry 124/1.12 = 110.71 lb/ft³, 96.3 % of 115.0; e = 2.70 × 62.43/110.71 − 1 = 0.522; S = 0.12 × 2.70/0.522 = 62.0 %',
-    source: 'Hand calculation: ρ_d = ρ/(1 + w), e = G_s ρ_w/ρ_d − 1, S e = w G_s (Das & Sobhan, Principles of Geotechnical Engineering, ch. 3)',
+    source: 'Independent calculation: ρ_d = ρ/(1 + w), e = G_s ρ_w/ρ_d − 1, S e = w G_s (Das & Sobhan, Principles of Geotechnical Engineering, ch. 3)',
     run: () => {
       const o = calculate(ex).outputs;
       assertClose(o.dry_density_out / P, 124 / 1.12, { rel: 1e-12 }, 'dry density');
@@ -24,7 +24,7 @@ export const tests = [
   },
   {
     name: 'Zero-air-voids density: G_s 2.68 at w 20 % is 2 680/1.536 = 1 744.8 kg/m³ (17.12 kN/m³); G_s 2.72 at 10 % is 133.5 lb/ft³',
-    source: 'Das & Sobhan, ch. 6: γ_zav = G_s γ_w / (1 + w G_s); hand calculation',
+    source: 'Das & Sobhan, ch. 6: γ_zav = G_s γ_w / (1 + w G_s); independent calculation',
     run: () => {
       assertClose(calculate({ ...ex, moisture: 0.2, gs: 2.68 }).outputs.zav, 2680 / 1.536, { rel: 1e-12 }, 'SI');
       assertClose((calculate({ ...ex, moisture: 0.2, gs: 2.68 }).outputs.zav * 9.81) / 1000, 17.12, { abs: 0.005 }, 'kN/m³');
@@ -45,7 +45,7 @@ export const tests = [
   },
   {
     name: 'Dry-density input gives the same results as the wet density ρ_d (1 + w); saturation at the Proctor optimum 115.0 lb/ft³ and 11.5 % is 66.7 %',
-    source: 'Consistency; hand calculation S = w G_s / (G_s ρ_w/ρ_d,max − 1)',
+    source: 'Consistency; independent calculation S = w G_s / (G_s ρ_w/ρ_d,max − 1)',
     run: () => {
       const a = calculate(ex).outputs;
       const b = calculate({ ...ex, mode: 'dry', dry_density: (124 * P) / 1.12 }).outputs;

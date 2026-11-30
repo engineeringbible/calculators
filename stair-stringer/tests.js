@@ -1,5 +1,5 @@
 /**
- * stair-stringer/tests.js — checks against hand calculations and the IRC R311.7 and IBC §1011 limits.
+ * stair-stringer/tests.js — checks against independent calculations and the IRC R311.7 and IBC §1011 limits.
  * Run: node run-tests.js stair-stringer
  */
 import { calculate } from './calc.js';
@@ -10,7 +10,7 @@ const IN = 0.0254;
 export const tests = [
   {
     name: '108 in rise, risers ≤ 7.5 in, 10 in treads: 15 risers of 7.2 in, 14 treads, run 140 in, stringer 176.8 in, 2R + T = 24.4 in',
-    source: 'Hand calculation: 108 / 7.5 = 14.4 → 15; 108 / 15 = 7.2; √(108² + 140²) = 176.82; atan(7.2/10) = 35.75°',
+    source: 'Independent calculation: 108 / 7.5 = 14.4 → 15; 108 / 15 = 7.2; √(108² + 140²) = 176.82; atan(7.2/10) = 35.75°',
     run: () => {
       const o = calculate({ rise_m: 108 * IN, max_riser_m: 7.5 * IN, tread_m: 10 * IN, code: 'irc' }).outputs;
       assertEqual(o.risers, 15, 'risers');

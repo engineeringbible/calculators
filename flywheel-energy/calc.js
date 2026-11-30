@@ -26,7 +26,7 @@ export const schema = {
     'Stresses are elastic centrifugal stresses at the mean speed: ρ v² for a thin rim and (3 + ν)/8 ρ v² at the centre of a solid disc with ν = 0.3; they ignore keyways, bolt holes and overspeed, which the design must add.',
   ],
   notes: [
-    'Verification 2026-11-08: an energy swing of 2 500 J at a mean 300 rpm with C_s = 0.05 needs I = 2 500 / (0.05 × 31.416²) = 50.66 kg·m²; as a solid steel disc of 0.4 m radius that is 633 kg, 160.5 mm thick, with a rim speed of 12.57 m/s and a centre stress of 0.51 MPa; the speed swings between 292.5 and 307.5 rpm. Checked by hand.',
+    'Verification 2026-11-08: an energy swing of 2 500 J at a mean 300 rpm with C_s = 0.05 needs I = 2 500 / (0.05 × 31.416²) = 50.66 kg·m²; as a solid steel disc of 0.4 m radius that is 633 kg, 160.5 mm thick, with a rim speed of 12.57 m/s and a centre stress of 0.51 MPa; the speed swings between 292.5 and 307.5 rpm. Recomputed independently.',
   ],
   sources: [
     "Budynas and Nisbett, Shigley's Mechanical Engineering Design, 10th ed., §16-12 Flywheels, eqs. 16-59 to 16-62 (energy, coefficient of speed fluctuation)",

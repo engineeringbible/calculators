@@ -10,7 +10,7 @@ const W300 = (300 * 2 * Math.PI) / 60;
 export const tests = [
   {
     name: 'Energy swing 2 500 J at 300 rpm, C_s 0.05: I = 2 500 / (0.05 × 31.416²) = 50.66 kg·m²; speeds 292.5 and 307.5 rpm',
-    source: "Shigley's Mechanical Engineering Design, 10th ed., eq. 16-62 (hand calculation)",
+    source: "Shigley's Mechanical Engineering Design, 10th ed., eq. 16-62 (independent calculation)",
     run: () => {
       const o = calculate({ mode: 'size', delta_e_j: 2500, n_mean_rpm: 300, cs: 0.05 }).outputs;
       assertClose(o.inertia_out, 2500 / (0.05 * W300 * W300), { rel: 1e-12 }, 'I');
@@ -22,7 +22,7 @@ export const tests = [
   },
   {
     name: '50 kg·m² between 285 and 315 rpm: ΔE = ½ × 50 × (32.987² − 29.845²) = 4 934.8 J, C_s = 0.1',
-    source: 'Shigley eqs. 16-60 and 16-61 (hand calculation)',
+    source: 'Shigley eqs. 16-60 and 16-61 (independent calculation)',
     run: () => {
       const o = calculate({ mode: 'energy', inertia_kg_m2: 50, n1_rpm: 285, n2_rpm: 315 }).outputs;
       assertClose(o.delta_e_out_j, 4934.80, { abs: 0.01 }, 'ΔE');
@@ -32,7 +32,7 @@ export const tests = [
   },
   {
     name: 'Mass and thickness: I 50.66 kg·m² as a 0.4 m solid steel disc is 633.3 kg and 160.5 mm thick; as a thin rim 316.6 kg',
-    source: 'Solid disc I = ½ m r², thin ring I = m r² (Meriam and Kraige, Dynamics; hand calculation)',
+    source: 'Solid disc I = ½ m r², thin ring I = m r² (Meriam and Kraige, Dynamics; independent calculation)',
     run: () => {
       const d = calculate({ shape: 'disc', radius_m: 0.4, density: 7850 }).outputs;
       assertClose(d.mass_kg, 633.257, { abs: 1e-3 }, 'disc mass');

@@ -1,6 +1,6 @@
 /**
  * conveyor-belt/tests.js — checks against the Precision Pulley & Idler capacity table (CEMA basis), the CEMA edge
- * distance and hand calculations.
+ * distance and independent calculations.
  * Run: node run-tests.js conveyor-belt
  */
 import { calculate, edgeDistance, loadArea } from './calc.js';
@@ -42,7 +42,7 @@ export const tests = [
   },
   {
     name: 'Speed and capacity: a 24 in pulley at 100 rpm runs π × 2 ft × 100 = 628.3 fpm; 0.9909 ft² × 628.3 fpm × 100 lb/ft³ = 1 868 short tons/h; lifting 30 ft takes ṁ g H = 42.2 kW',
-    source: 'v = π D n; Q = A v ρ; P = Q g H (hand calculation)',
+    source: 'v = π D n; Q = A v ρ; P = Q g H (independent calculation)',
     run: () => {
       const o = calculate({ roll_m: 13 * IN, lift_m: 30 * FT }).outputs;
       assertClose(o.speed_out_m_s / 0.00508, 628.3185, { abs: 0.0001 }, 'fpm');

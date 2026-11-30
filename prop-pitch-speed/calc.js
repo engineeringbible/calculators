@@ -28,7 +28,7 @@ export const schema = {
     'The required pitch keeps the engine at the chosen rpm only if the propeller can absorb the engine power there; a larger pitch loads the engine and pulls the rpm down. Aim for the top of the rated rpm range at wide-open throttle.',
   ],
   notes: [
-    'Verification 2026-11-08: 19 in pitch, 5 500 engine rpm through 2.0:1 gives 2 750 propeller rpm and 43.0 kn theoretical; at 12 % slip 37.8 kn; 37 kn on GPS means 13.9 % slip. Checked by hand (V = pitch[in] × rpm / 1 215.2).',
+    'Verification 2026-11-08: 19 in pitch, 5 500 engine rpm through 2.0:1 gives 2 750 propeller rpm and 43.0 kn theoretical; at 12 % slip 37.8 kn; 37 kn on GPS means 13.9 % slip. Recomputed independently (V = pitch[in] × rpm / 1 215.2).',
   ],
   sources: [
     'D. Gerr, The Propeller Handbook (International Marine, 1989): pitch, apparent slip and the theoretical speed pitch × rpm',

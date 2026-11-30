@@ -32,7 +32,7 @@ export const schema = {
     'The reaction force is the jet momentum ρ Q v with the ideal jet velocity √(2Δp/ρ); for a smooth bore with Cd = 1 it equals the IFSTA formula 1.57 d² p. The IFSTA fog-nozzle formula 0.0505 Q √p is shown as well and gives about 4 % less.',
   ],
   notes: [
-    'Verification 2026-11-08: NFPA 291 hydrant outlet 2.5 in, c = 0.90, pitot 23 psi: Freeman formula 805 gpm (Temecula fire flow examples print 804 gpm), orifice equation at 999 kg/m³ also 805 gpm, K-factor 167.8 gpm/psi½, ideal jet velocity 58.5 ft/s, reaction 203 lbf. Checked by hand.',
+    'Verification 2026-11-08: NFPA 291 hydrant outlet 2.5 in, c = 0.90, pitot 23 psi: Freeman formula 805 gpm (Temecula fire flow examples print 804 gpm), orifice equation at 999 kg/m³ also 805 gpm, K-factor 167.8 gpm/psi½, ideal jet velocity 58.5 ft/s, reaction 203 lbf. Recomputed independently.',
   ],
   sources: [
     'NFPA 291, Recommended Practice for Water Flow Testing and Marking of Hydrants (2022): Q = 29.84 c d² √p and outlet coefficients 0.90 / 0.80 / 0.70',

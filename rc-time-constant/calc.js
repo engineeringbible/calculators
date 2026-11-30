@@ -19,7 +19,7 @@ export const schema = {
     'The cutoff frequency is the −3 dB point of a first-order RC low-pass or high-pass filter feeding a high-impedance load; a load in parallel with the output lowers the effective resistance.',
   ],
   notes: [
-    'Verification 2026-11-07: 10 kΩ and 100 µF give τ = 1.00 s and f_c = 0.159 Hz; at t = τ a 5 V charge reaches 3.16 V (63.2 %), and at 5 τ 99.3 %. Checked by hand.',
+    'Verification 2026-11-07: 10 kΩ and 100 µF give τ = 1.00 s and f_c = 0.159 Hz; at t = τ a 5 V charge reaches 3.16 V (63.2 %), and at 5 τ 99.3 %. Recomputed independently.',
   ],
   sources: [
     'Horowitz and Hill, The Art of Electronics, 3rd ed., §1.4.2 (RC circuits: V = V_f (1 − e^(−t/RC))) and §1.7.1 (RC filters, f_3dB = 1/(2π R C))',

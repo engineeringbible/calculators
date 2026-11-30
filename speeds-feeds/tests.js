@@ -11,7 +11,7 @@ const FPM = 0.00508;
 export const tests = [
   {
     name: 'Milling: 1/2 in 4-flute end mill at 200 sfm runs 3.82 × 200 / 0.5 = 1 528 rpm; 0.003 in/tooth gives 18.33 ipm; 0.25 × 0.25 in cut removes 1.146 in³/min',
-    source: 'Harvey Tool: RPM = 3.82 SFM / D, IPM = RPM × IPT × T; MRR = a_p a_e v_f (hand calculation)',
+    source: 'Harvey Tool: RPM = 3.82 SFM / D, IPM = RPM × IPT × T; MRR = a_p a_e v_f (independent calculation)',
     run: () => {
       const o = calculate({ speed_source: 'custom', vc_m_s: 200 * FPM, diameter_m: 0.5 * IN, teeth: 4, fz_m: 0.003 * IN, ap_m: 0.25 * IN, ae_m: 0.25 * IN }).outputs;
       assertClose(o.rpm, 1527.887, { abs: 0.001 }, 'rpm');
@@ -32,7 +32,7 @@ export const tests = [
   },
   {
     name: 'Metric drilling: 10 mm drill at 25 m/min runs 795.8 rpm; 0.15 mm/rev feeds 119.4 mm/min and removes 9.375 cm³/min',
-    source: 'n = 1000 v_c / (π D); v_f = f n; MRR = (π D²/4) v_f (hand calculation)',
+    source: 'n = 1000 v_c / (π D); v_f = f n; MRR = (π D²/4) v_f (independent calculation)',
     run: () => {
       const o = calculate({ operation: 'drilling', speed_source: 'custom', vc_m_s: 25 / 60, diameter_m: 0.01, f_rev_m: 0.00015 }).outputs;
       assertClose(o.rpm, 795.775, { abs: 0.001 }, 'rpm');

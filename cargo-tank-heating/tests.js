@@ -73,6 +73,11 @@ export const tests = [
       assertEqual(hot.warnings.some((w) => w.includes('less than 30 K above')) === false, true, '158.8 − 90 = 69 K: no steam warning');
       assertEqual(calculate({ ...TANK, t_target_c: 140, steam: 'bar5g' }).warnings.some((w) => w.includes('less than 30 K above')), true, 'steam margin warning');
       assertThrows(() => calculate({ ...TANK, t_target_c: 25 }), 'above the initial', 'target');
+      // Saturated steam cannot heat the cargo above its own temperature: 100 → 180 °C with 7 bar g (170.4 °C) used to
+      // return a 1 744 m² heat-up coil and a −1 254 m² maintaining coil.
+      assertThrows(() => calculate({ ...TANK, t_initial_c: 100, t_target_c: 180, steam: 'bar7g' }), 'cannot bring the cargo to 180', 'target above the steam');
+      assertThrows(() => calculate({ ...TANK, t_initial_c: 150, t_target_c: 250, steam: 'bar16g' }), 'condenses at 204.3', 'above 16 bar g steam');
+      assertEqual(calculate({ ...TANK, t_initial_c: 100, t_target_c: 180, steam: 'bar10g' }).outputs.coil_area_maintain_m2 > 0, true, '10 bar g (184.1 °C) can');
     },
   },
 ];

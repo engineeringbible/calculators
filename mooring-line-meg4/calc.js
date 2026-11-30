@@ -4,6 +4,7 @@
  * holding capacity and rendering set point, and the rendering load on the drum layer in use.
  *
  * LDBF = 100–105 % SDMBL;  WLL = 50 % SDMBL;  tail LDBF ≥ 125–130 % SDMBL;  brake holding (design) = 80 % SDMBL;  brake rendering = 60 % SDMBL
+ * fittings (MSC.1/Circ.1175/Rev.1): SWL marked = SDMBL (4.6.1); design load on the fitting and its hull support = 1.15 × SDMBL (4.3.1.1)
  * rendering load on layer k = set point × r₁/r_k,  r_k = D_drum/2 + (k − 0.5) d_rope
  * Schema units: kN, mm.
  */
@@ -15,7 +16,8 @@ export const MEG4 = {
   wll: 0.5,
   brakeDesign: 0.8,
   brakeRender: 0.6,
-  fittingSwl: 1.25,
+  fittingSwl: 1.0,
+  fittingDesign: 1.15,
 };
 
 export const TAIL_FACTORS = {
@@ -37,12 +39,12 @@ export const schema = {
     'Loads are compared statically; dynamic loads from passing ships, surge and long-period waves, line elasticity and the sharing between lines are in the mooring analysis (OPTIMOOR or equivalent), not here.',
   ],
   notes: [
-    'Verification 2026-10-31: SDMBL 1 000 kN → LDBF 1 000–1 050 kN, WLL 500 kN, tail ≥ 1 250 kN, brake design 800 kN, rendering 600 kN, fitting SWL ≥ 1 250 kN; a 600 mm drum with 44 mm rope on the third layer renders at 600 × 322/410 = 471 kN (47 % SDMBL), which is why MEG4 asks for first-layer mooring or a layer-adjusted setting.',
+    'Verification 2026-10-31: SDMBL 1 000 kN → LDBF 1 000–1 050 kN, WLL 500 kN, tail ≥ 1 250 kN, brake design 800 kN, rendering 600 kN, fitting SWL 1 000 kN with a design load of 1 150 kN (until 29 Nov 2026 the calculator gave the SWL as 1 250 kN, the old 1.25 design factor); a 600 mm drum with 44 mm rope on the third layer renders at 600 × 322/410 = 471 kN (47 % SDMBL), which is why MEG4 asks for first-layer mooring or a layer-adjusted setting.',
     'Design decision: the percentages are editable constants (MEG4 object) with the MEG4 defaults; the tail factor is a select so the steel-wire case is explicit.',
   ],
   sources: [
     'OCIMF, Mooring Equipment Guidelines, 4th edition (MEG4), 2018 — sections 4 (mooring system design), 5 (mooring lines: SDMBL, LDBF, WLL, tails) and 6 (winches: brake holding capacity, rendering)',
-    'IMO MSC.1/Circ.1175 Guidance on shipboard towing and mooring equipment; IACS Unified Requirement A2 — fitting SWL ≥ 1.25 × line MBL',
+    'IMO MSC.1/Circ.1175/Rev.1 (2021), Guidance on shipboard towing and mooring equipment, for ships constructed on or after 1 January 2024: 4.3.1.1 (design load 1.15 × ship design MBL) and 4.6.1 (SWL equal to the ship design MBL); MSC.1/Circ.1175 (2005) for ships from 2007 to 2023 (design load 1.25 × MBL, SWL at most 80 % of it); IACS UR A2',
     'Wärtsilä Encyclopedia of Marine Technology — "Mooring winch brake design capacity / brake holding capacity" (80 % / 60 %)',
     'Steamship Mutual Risk Alert 50 — mooring winch brake holding capacity and rendering tests',
   ],
@@ -65,7 +67,8 @@ export const schema = {
     { id: 'load_vs_wll_pct', label: 'Expected load as share of the WLL', group: 'ratio', unit: 'pct' },
     { id: 'tail_min_kn', label: 'Tail design break force minimum', group: 'force', unit: 'kN' },
     { id: 'tail_check', label: 'Tail certificate against the minimum', type: 'text' },
-    { id: 'fitting_swl_kn', label: 'Fitting SWL minimum (1.25 × SDMBL)', group: 'force', unit: 'kN' },
+    { id: 'fitting_swl_kn', label: 'Fitting SWL to mark (= SDMBL)', group: 'force', unit: 'kN' },
+    { id: 'fitting_design_kn', label: 'Design load on the fittings and their hull supports (1.15 × SDMBL)', group: 'force', unit: 'kN' },
     { id: 'brake_design_kn', label: 'Brake design holding capacity (80 % SDMBL)', group: 'force', unit: 'kN' },
     { id: 'brake_render_kn', label: 'Brake rendering set point (60 % SDMBL, first layer)', group: 'force', unit: 'kN' },
     { id: 'layer_factor', label: 'Layer factor r₁/r_k', group: 'dimensionless', unit: 'none' },
@@ -82,7 +85,8 @@ export const schema = {
       wll_kn: '500 kN',
       load_vs_wll_pct: '70 %',
       tail_min_kn: '1 250 kN',
-      fitting_swl_kn: '1 250 kN',
+      fitting_swl_kn: '1 000 kN',
+      fitting_design_kn: '1 150 kN',
       brake_design_kn: '800 kN',
       render_on_layer_kn: '471 kN',
       render_on_layer_pct: '47 %',
@@ -142,13 +146,14 @@ export function calculate(rawInputs) {
       tail_min_kn: tailMin,
       tail_check: tailOk ? `OK — ${i.tail_mbl_kn} kN ≥ ${tailMin.toFixed(0)} kN (${((i.tail_mbl_kn / S) * 100).toFixed(0)} % SDMBL)` : `TOO WEAK — ${i.tail_mbl_kn} kN < ${tailMin.toFixed(0)} kN`,
       fitting_swl_kn: MEG4.fittingSwl * S,
+      fitting_design_kn: MEG4.fittingDesign * S,
       brake_design_kn: brakeDesign,
       brake_render_kn: render,
       layer_factor: layerFactor,
       render_on_layer_kn: renderLayer,
       render_on_layer_pct: (renderLayer / S) * 100,
       brake_test_check: testDev === null ? 'No brake test entered' : Math.abs(testDev) <= 10 ? `OK — ${i.brake_test_kn} kN is within ±10 % of the ${render.toFixed(0)} kN set point (${testDev >= 0 ? '+' : ''}${testDev.toFixed(1)} %)` : `RE-ADJUST — ${i.brake_test_kn} kN is ${testDev >= 0 ? '+' : ''}${testDev.toFixed(1)} % from the ${render.toFixed(0)} kN set point`,
-      summary: `SDMBL ${S} kN: lines ${ldbfMin.toFixed(0)}–${ldbfMax.toFixed(0)} kN, WLL ${wll.toFixed(0)} kN, tails ≥ ${tailMin.toFixed(0)} kN, fittings SWL ≥ ${(MEG4.fittingSwl * S).toFixed(0)} kN, brake holds ${brakeDesign.toFixed(0)} and renders at ${render.toFixed(0)} kN (layer ${i.layer}: ${renderLayer.toFixed(0)} kN)`,
+      summary: `SDMBL ${S} kN: lines ${ldbfMin.toFixed(0)}–${ldbfMax.toFixed(0)} kN, WLL ${wll.toFixed(0)} kN, tails ≥ ${tailMin.toFixed(0)} kN, fittings SWL ${(MEG4.fittingSwl * S).toFixed(0)} kN (designed for ${(MEG4.fittingDesign * S).toFixed(0)} kN), brake holds ${brakeDesign.toFixed(0)} and renders at ${render.toFixed(0)} kN (layer ${i.layer}: ${renderLayer.toFixed(0)} kN)`,
     },
     warnings,
   };

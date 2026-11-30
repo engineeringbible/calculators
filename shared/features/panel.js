@@ -113,8 +113,10 @@ export function mountFeatures({ schema, calculate, api, anchor }) {
     refreshAll();
   });
   setupPrint(ctx, printHeader);
-  restoreFromHash(ctx, banner, true);
-  window.addEventListener('hashchange', () => restoreFromHash(ctx, banner, false));
+  // A malformed link must never stop the rest of the tools from mounting.
+  const restore = (initial) => { try { restoreFromHash(ctx, banner, initial); } catch (error) { console.warn('Link not applied:', error); } };
+  restore(true);
+  window.addEventListener('hashchange', () => restore(false));
   syncHash(ctx);
   for (const tool of tools) tool.refresh();
   return { refresh: refreshAll };
@@ -166,7 +168,8 @@ function restoreFromHash(ctx, banner, initial) {
   if (decoded.from) {
     const write = (name) => showBanner(banner, `Values received from ${name}: ${labels.join(', ') || 'none'}. Check them before relying on the result.${ignored}`);
     write(decoded.from);
-    const siteName = globalThis.EC_NAMES?.[decoded.from];
+    const names = globalThis.EC_NAMES;
+    const siteName = names && Object.hasOwn(names, decoded.from) ? names[decoded.from] : null;
     if (siteName) write(siteName);
     else fetch('../manifest.json').then((r) => r.json()).then((m) => {
       const source = (m.calculators || []).find((c) => c.id === decoded.from);

@@ -59,7 +59,7 @@ export const schema = {
     'Immediate (elastic) settlement and secondary compression (creep) are not included; secondary compression can be significant in organic and soft clays.',
   ],
   notes: [
-    'Verification 2026-11-08: a 3 m clay layer with e0 0.9, Cc 0.30, Cr 0.05, σ\'0 80 kPa, σ\'p 120 kPa and Δσ 60 kPa settles 13.9 + 31.7 = 45.6 mm. With c_v 2 m²/year and double drainage, 90 % consolidation (T_v 0.848) takes 0.954 years. Checked by hand.',
+    'Verification 2026-11-08: a 3 m clay layer with e0 0.9, Cc 0.30, Cr 0.05, σ\'0 80 kPa, σ\'p 120 kPa and Δσ 60 kPa settles 13.9 + 31.7 = 45.6 mm. With c_v 2 m²/year and double drainage, 90 % consolidation (T_v 0.848) takes 0.954 years. Recomputed independently.',
   ],
   sources: [
     'Das, B.M. and Sobhan, K., Principles of Geotechnical Engineering, 9th ed., Cengage, ch. 11 Compressibility of Soil (settlement equations for normally and overconsolidated clay; Terzaghi time factor table and approximations)',

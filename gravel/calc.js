@@ -33,7 +33,7 @@ export const schema = {
     'Truck loads are the larger of the volume and weight limits you enter; legal payloads vary by truck and by state.',
   ],
   notes: [
-    'Verification 2026-11-08: a 20 × 10 ft area 4 in deep is 66.7 ft³ = 2.47 yd³; with 10 % compaction 2.72 yd³; crushed stone at 1 600 kg/m³ (2 697 lb/yd³) gives 7 325 lb = 3.66 short ton, $146.50 at $40 per ton. Checked by hand.',
+    'Verification 2026-11-08: a 20 × 10 ft area 4 in deep is 66.7 ft³ = 2.47 yd³; with 10 % compaction 2.72 yd³; crushed stone at 1 600 kg/m³ (2 697 lb/yd³) gives 7 325 lb = 3.66 short ton, $146.50 at $40 per ton. Recomputed independently.',
   ],
   sources: [
     'Caterpillar Performance Handbook, Tables section: approximate weights of materials, loose and bank (crushed stone 1 600 kg/m³, gravel dry ¼–2 in 1 690, sand and gravel dry 1 720, sand dry 1 420, topsoil 950)',

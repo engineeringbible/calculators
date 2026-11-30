@@ -10,7 +10,7 @@ const LB_FT3 = 16.01846337396;
 export const tests = [
   {
     name: '200 L of ethanol at 20 °C (0.7893 g/cm³) has a mass of 157.86 kg and a specific gravity of 0.789',
-    source: 'CRC Handbook, density of ethanol at 20 °C; m = ρ V by hand',
+    source: 'CRC Handbook, density of ethanol at 20 °C; m = ρ V, recomputed independently',
     run: () => {
       const o = calculate({ solve: 'mass', material: 'ethanol', volume_m3: 0.2 }).outputs;
       assertClose(o.mass_out, 157.86, { abs: 1e-9 }, 'mass');
@@ -36,7 +36,7 @@ export const tests = [
   },
   {
     name: 'Density from mass and volume: 7.85 kg in 1 L is 7 850 kg/m³; volume of 1 t of water at 20 °C is 1.0018 m³',
-    source: 'ρ = m / V and V = m / ρ by hand',
+    source: 'ρ = m / V and V = m / ρ, recomputed independently',
     run: () => {
       assertClose(calculate({ solve: 'density', mass_kg: 7.85, volume_m3: 0.001 }).outputs.density_out, 7850, { rel: 1e-12 }, 'ρ');
       assertClose(calculate({ solve: 'volume', material: 'water_20', mass_kg: 1000 }).outputs.volume_out, 1000 / 998.2, { rel: 1e-12 }, 'V');

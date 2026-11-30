@@ -43,7 +43,7 @@ export const schema = {
     'The turning finish is the ideal geometric value of a round-nosed tool, R_t = f²/(8 r) and Ra = 0.0321 f²/r; tool wear, built-up edge, vibration and material tearing make real finishes rougher.',
   ],
   notes: [
-    'Verification 2026-11-08: turning at 0.2 mm/rev with a 0.8 mm nose radius gives R_t = 0.04 / 6.4 = 6.25 µm and Ra = 0.04 / (31.18 × 0.8) = 1.60 µm (63.1 µin, N7), Rq about 1.78 µm. Checked by hand.',
+    'Verification 2026-11-08: turning at 0.2 mm/rev with a 0.8 mm nose radius gives R_t = 0.04 / 6.4 = 6.25 µm and Ra = 0.04 / (31.18 × 0.8) = 1.60 µm (63.1 µin, N7), Rq about 1.78 µm. Recomputed independently.',
     'N grade table checked against Machinery\'s Handbook 31st ed., Surface Texture, Table 4 (preferred roughness values and previous ISO 1302 grade numbers N12 50 µm / 2 000 µin to N1 0.025 µm / 1 µin).',
   ],
   sources: [

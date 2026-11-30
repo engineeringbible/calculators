@@ -63,7 +63,7 @@ export const tests = [
     },
   },
   {
-    name: 'Bored pile in sand (N60 30, γ\' 10, D 1 m, L 10 m): β = 1.5 − 0.245 √z ≤ 1.2, f = β σ\'v integrated by hand; base 57.5 × 30 = 1 725 kPa; N60 10 scales β by 10/15',
+    name: 'Bored pile in sand (N60 30, γ\' 10, D 1 m, L 10 m): β = 1.5 − 0.245 √z ≤ 1.2, f = β σ\'v integrated independently; base 57.5 × 30 = 1 725 kPa; N60 10 scales β by 10/15',
     source: 'O\'Neill & Reese (1999): β method for cohesionless soil and q_b = 0.6 N60 tsf (57.5 N60 kPa) ≤ 30 tsf',
     run: () => {
       const a = (0.3 / 0.245) ** 2;

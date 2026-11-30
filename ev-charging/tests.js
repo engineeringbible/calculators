@@ -1,5 +1,5 @@
 /**
- * ev-charging/tests.js — checks against hand calculations, the AFDC Level 1 figure and unit consistency.
+ * ev-charging/tests.js — checks against independent calculations, the AFDC Level 1 figure and unit consistency.
  * Run: node run-tests.js ev-charging
  */
 import { calculate, hoursMinutes } from './calc.js';
@@ -10,7 +10,7 @@ const MI = 1609.344;
 export const tests = [
   {
     name: '75 kWh from 20 to 80 % on a 7.2 kW Level 2 charger at 90 %: 45 kWh in, 50 kWh drawn, 6.94 h, 7.50 at 0.15, 153 mi at 3.4 mi/kWh',
-    source: 'Hand calculation: E = C ΔSoC, E_grid = E / η, t = E_grid / P',
+    source: 'Independent calculation: E = C ΔSoC, E_grid = E / η, t = E_grid / P',
     run: () => {
       const o = calculate({ capacity_wh: 75000, soc_start: 0.2, soc_end: 0.8, charger_type: 'ac', charger_w: 7200, onboard_w: 11000, efficiency: 0.9, price_kwh: 0.15, consumption_unit: 'mi_kwh', cons_mi_kwh: 3.4 }).outputs;
       assertClose(o.battery_wh, 45000, { rel: 1e-12 }, 'battery');

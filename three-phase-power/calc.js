@@ -64,7 +64,7 @@ export const schema = {
     'Generator capacity is the apparent power the load draws; sizing a generator for motor starting needs the transient voltage-dip limit (typically 15–20 %) and the generator sub-transient reactance, not just the starting kVA.',
   ],
   notes: [
-    'Verification 2026-10-30: the 30 kW, 400 V, η 0.92, cos φ 0.85 motor gives 55.4 A, matching typical IE3 4-pole nameplates (55–57 A); 400 V × 50 A × 0.85 gives 34.6 kVA / 29.4 kW / 18.3 kvar and the correction to 0.95 needs 8.6 kvar, all checked by hand.',
+    'Verification 2026-10-30: the 30 kW, 400 V, η 0.92, cos φ 0.85 motor gives 55.4 A, matching typical IE3 4-pole nameplates (55–57 A); 400 V × 50 A × 0.85 gives 34.6 kVA / 29.4 kW / 18.3 kvar and the correction to 0.95 needs 8.6 kvar, all recomputed independently.',
     'Design decision: three modes (from current, from load power, motor nameplate) share one output set so the same page serves generator-load estimates and motor-feeder sizing.',
     'Design decision: apparent and reactive power have their own unit groups (VA, var) rather than being mislabelled as watts.',
   ],

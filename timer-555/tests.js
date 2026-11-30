@@ -1,5 +1,5 @@
 /**
- * timer-555/tests.js — checks against the TI NE555 datasheet timing equations and hand calculations.
+ * timer-555/tests.js — checks against the TI NE555 datasheet timing equations and independent calculations.
  * Run: node run-tests.js timer-555
  */
 import { calculate, readOne } from './calc.js';
@@ -8,7 +8,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: 'Astable 4k7, 10k, 10n: f = 5.84 kHz (datasheet 1.44/((R_A + 2R_B)C) = 5.83 kHz), t_H 101.9 µs, t_L 69.3 µs, duty 59.5 %',
-    source: 'TI NE555 datasheet SLFS022, astable equations; hand calculation with ln 2',
+    source: 'TI NE555 datasheet SLFS022, astable equations; independent calculation with ln 2',
     run: () => {
       const o = calculate({ mode: 'astable', r1: '4k7', r2: '10k', c: '10n' }).outputs;
       assertClose(o.t_high_s, 0.693 * 14700 * 10e-9, { rel: 0.0003 }, 't_H against 0.693 (R_A + R_B) C');

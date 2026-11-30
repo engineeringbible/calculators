@@ -28,7 +28,7 @@ export const schema = {
     'The design-velocity ranges are common practice, not a code requirement; noise, erosion, water hammer and the allowable pressure drop decide the final size.',
   ],
   notes: [
-    'Verification 2026-11-07: 50 m³/h in a 100 mm bore is 1.77 m/s; for 2 m/s the bore would be 94.0 mm. Checked by hand.',
+    'Verification 2026-11-07: 50 m³/h in a 100 mm bore is 1.77 m/s; for 2 m/s the bore would be 94.0 mm. Recomputed independently.',
     'Design decision: the bore mode returns the exact diameter; choosing the next standard pipe size above it is left to the user, because bores depend on the pipe standard and wall thickness.',
   ],
   sources: [

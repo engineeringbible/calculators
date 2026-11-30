@@ -1,5 +1,5 @@
 /**
- * molarity/tests.js — checks against a textbook molarity example, published molar masses and hand calculations.
+ * molarity/tests.js — checks against a textbook molarity example, published molar masses and independent calculations.
  * Run: node run-tests.js molarity
  */
 import { calculate, REAGENTS } from './calc.js';
@@ -8,7 +8,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: '250 mL of 0.5 M NaCl: 0.125 mol, 7.305 g (29.22 g/L)',
-    source: 'Hand calculation: m = c V M with M(NaCl) = 58.44 g/mol',
+    source: 'Independent calculation: m = c V M with M(NaCl) = 58.44 g/mol',
     run: () => {
       const o = calculate({ solve: 'mass', reagent: 'nacl', molarity: 0.5, volume_m3: 0.00025 }).outputs;
       assertClose(o.moles, 0.125, { rel: 1e-12 }, 'n');
@@ -47,7 +47,7 @@ export const tests = [
   },
   {
     name: 'Round trip: 10 g of glucose in 500 mL is 0.1110 M, and 10 g at that molarity fills 500 mL',
-    source: 'c = m / (M V) and V = m / (M c) by hand',
+    source: 'c = m / (M V) and V = m / (M c), recomputed independently',
     run: () => {
       const c = calculate({ solve: 'molarity', reagent: 'glucose', mass_kg: 0.01, volume_m3: 0.0005 }).outputs.molarity_out;
       assertClose(c, 0.111015, { abs: 1e-6 }, 'M');

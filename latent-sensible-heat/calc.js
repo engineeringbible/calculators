@@ -59,7 +59,7 @@ export const schema = {
     'Water phase changes are at atmospheric pressure: melting at 0 °C and boiling at 100 °C, with constant specific heats; the latent heats default to 334 kJ/kg for fusion and 2 257 kJ/kg for vaporisation and can be changed.',
   ],
   notes: [
-    'Verification 2026-11-08: 1 000 cfm cooled from 80 °F db / 67 °F wb to 55 °F db / 54 °F wb at sea level: sensible 26 440 Btu/h, latent 12 040 Btu/h, total 38 480 Btu/h, SHR 0.69, coil load 3.19 tons, condensate 11.0 lb/h; the 1.08 rule gives 27 000 Btu/h sensible (standard air is denser than air at 80 °F). Checked by hand.',
+    'Verification 2026-11-08: 1 000 cfm cooled from 80 °F db / 67 °F wb to 55 °F db / 54 °F wb at sea level: sensible 26 440 Btu/h, latent 12 040 Btu/h, total 38 480 Btu/h, SHR 0.69, coil load 3.19 tons, condensate 11.0 lb/h; the 1.08 rule gives 27 000 Btu/h sensible (standard air is denser than air at 80 °F). Recomputed independently.',
   ],
   sources: [
     'ASHRAE Handbook — Fundamentals (2017), Ch. 1 Psychrometrics (enthalpy eq. 30, wet bulb eqs. 33/35, moist-air cooling and dehumidification) and Ch. 18 (q_s = 1.10 Q Δt, q_l = 4 840 Q ΔW, q_t = 4.5 Q Δh; SI 1.23, 3 010, 1.20)',

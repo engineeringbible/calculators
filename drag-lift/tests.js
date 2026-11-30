@@ -13,7 +13,7 @@ const HP = 745.69987158227;
 export const tests = [
   {
     name: 'Car, Cd 0.30 on 24 ft², 70 mph at sea level and 15 °C: q 599.8 Pa, drag 401.2 N (90.2 lbf), 16.84 hp',
-    source: 'Hand calculation, F = ½ ρ v² Cd A with ρ = 1.2250 kg/m³ (ISA sea level)',
+    source: 'Independent calculation, F = ½ ρ v² Cd A with ρ = 1.2250 kg/m³ (ISA sea level)',
     run: () => {
       const o = calculate({}).outputs;
       assertClose(o.rho_kg_m3, 1.225, { abs: 1e-4 }, 'density');
@@ -34,7 +34,7 @@ export const tests = [
   },
   {
     name: 'Racing cyclist, Cd 0.88 on 0.36 m², at 10 m/s in 1.225 kg/m³ air: 19.40 N and 194 W',
-    source: 'Munson, Young and Okiishi, typical drag coefficients (racing bicycle 0.88 on 0.36 m²); hand calculation',
+    source: 'Munson, Young and Okiishi, typical drag coefficients (racing bicycle 0.88 on 0.36 m²); independent calculation',
     run: () => {
       const o = calculate({ shape: 'cyclist_racing', area_m2: 0.36, speed_m_s: 10, air: 'density', density_kg_m3: 1.225 }).outputs;
       assertEqual(o.coef_used, SHAPES.cyclist_racing.cd, 'preset');

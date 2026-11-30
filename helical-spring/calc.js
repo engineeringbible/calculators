@@ -8,10 +8,13 @@
  */
 import { withDefaults, assertPositive, assertNonNegative, assertRange, assertOneOf } from '../shared/validate.js';
 
-/** Shigley Table 10-4 (SI: A in MPa·mm^m) and Table 10-6 static torsional yield fraction; G from Table 10-5. */
+/**
+ * Shigley Table 10-4 (SI: A in MPa·mm^m) and Table 10-6 static torsional yield fraction; G from Table 10-5. For music
+ * wire and hard-drawn wire Table 10-5 gives G by wire diameter: `Gby` lists [largest diameter in mm, G in Pa].
+ */
 export const MATERIALS = {
-  music_wire: { label: 'Music wire ASTM A228 (0.10–6.5 mm)', A: 2211, m: 0.145, fraction: 0.45, G: 81.0e9, dMin: 0.1, dMax: 6.5 },
-  hard_drawn: { label: 'Hard-drawn wire ASTM A227 (0.7–12.7 mm)', A: 1783, m: 0.19, fraction: 0.45, G: 79.3e9, dMin: 0.7, dMax: 12.7 },
+  music_wire: { label: 'Music wire ASTM A228 (0.10–6.5 mm)', A: 2211, m: 0.145, fraction: 0.45, G: 81.0e9, Gby: [[0.032 * 25.4, 82.7e9], [0.063 * 25.4, 81.7e9], [0.125 * 25.4, 81.0e9], [Infinity, 80.0e9]], dMin: 0.1, dMax: 6.5 },
+  hard_drawn: { label: 'Hard-drawn wire ASTM A227 (0.7–12.7 mm)', A: 1783, m: 0.19, fraction: 0.45, G: 79.3e9, Gby: [[0.032 * 25.4, 80.7e9], [0.063 * 25.4, 80.0e9], [0.125 * 25.4, 79.3e9], [Infinity, 78.6e9]], dMin: 0.7, dMax: 12.7 },
   oil_tempered: { label: 'Oil-tempered wire ASTM A229 (0.5–12.7 mm)', A: 1855, m: 0.187, fraction: 0.5, G: 77.2e9, dMin: 0.5, dMax: 12.7 },
   chrome_vanadium: { label: 'Chrome-vanadium ASTM A232 (0.8–11.1 mm)', A: 2005, m: 0.168, fraction: 0.5, G: 77.2e9, dMin: 0.8, dMax: 11.1 },
   chrome_silicon: { label: 'Chrome-silicon ASTM A401 (1.6–9.5 mm)', A: 1974, m: 0.108, fraction: 0.5, G: 77.2e9, dMin: 1.6, dMax: 9.5 },
@@ -110,7 +113,7 @@ export const schema = {
       index: '10.8',
       curvature_factor: '1.124',
       active_coils: '10.5',
-      rate_n_m: '4.08 lbf/in',
+      rate_n_m: '4.12 lbf/in',
       sut_pa: '2 231 MPa',
       solid_height_m: '11.75 mm',
       deflection_to_solid_m: '0.7875 in',
@@ -121,6 +124,12 @@ export const schema = {
 /** Curvature correction factor. */
 export function curvatureFactor(C, method) {
   return method === 'wahl' ? (4 * C - 1) / (4 * C - 4) + 0.615 / C : (4 * C + 2) / (4 * C - 3);
+}
+
+/** Shear modulus (Pa) of a table material for a wire diameter in metres (Shigley Table 10-5). */
+export function shearModulusPa(material, dM) {
+  const m = MATERIALS[material];
+  return m.Gby ? m.Gby.find(([dMaxMm]) => dM * 1000 <= dMaxMm)[1] : m.G;
 }
 
 /** Wire tensile strength (Pa) from the Shigley constants, d in metres. */
@@ -164,7 +173,7 @@ export function calculate(rawInputs) {
     Sut = assertPositive(i.sut_custom_pa, 'sut_custom_pa', 'Tensile strength');
     fraction = assertRange(i.fraction_custom, 0.1, 0.9, 'fraction_custom', 'Yield fraction');
   } else {
-    G = mat.G;
+    G = shearModulusPa(i.material, d);
     Sut = tensileStrengthPa(i.material, d);
     fraction = mat.fraction;
   }

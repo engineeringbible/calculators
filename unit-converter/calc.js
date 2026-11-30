@@ -30,7 +30,7 @@ export const schema = {
     'All factors come from shared/units.js, the single conversion table used by every calculator; exact definitions are used where they exist (1 nmi = 1852 m, 1 in = 25.4 mm, 1 lb = 0.45359237 kg, 1 hp = 550 ft·lbf/s = 745.69987 W, 1 PS = 75 kgf·m/s = 735.49875 W, 1 Btu(IT) = 1055.05585 J, 1 kcal = 4184 J thermochemical).',
     'Temperature converts with offsets (°C, °F, K); the separate "temperature difference" group converts intervals, where 1 K = 1 °C = 1.8 °F without offset.',
     'Currency units are placeholders with factor 1 and are not offered for conversion; no exchange rates.',
-    'Horsepower means mechanical horsepower (550 ft·lbf/s); metric horsepower is listed separately as PS. Calories are thermochemical (4.184 J); Btu is the International Table Btu.',
+    'Horsepower means mechanical horsepower (550 ft·lbf/s); metric horsepower is listed separately as PS. The energy unit kcal is the thermochemical kilocalorie (4184 J); the power unit kcal/h uses the International Table kilocalorie (4186.8 J, so 1 kcal/h = 1.163 W exactly), as heating practice does; Btu is the International Table Btu.',
     'Results are shown to seven significant digits; intermediate conversions through the base unit can introduce rounding in the last digit for chained non-exact factors.',
     'Gallons must be chosen explicitly as US or imperial; "ton" exists as tonne (1000 kg), long ton (2240 lb) and short ton (2000 lb).',
   ],

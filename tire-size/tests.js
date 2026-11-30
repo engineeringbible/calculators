@@ -11,7 +11,7 @@ const MPH = 0.44704;
 export const tests = [
   {
     name: '225/45R17: sidewall 225 × 0.45 = 101.25 mm, diameter 17 × 25.4 + 2 × 101.25 = 634.3 mm (24.97 in), 807.6 revs per mile',
-    source: 'ISO 4000-1 design overall diameter D = d + 2 S × aspect / 100; hand calculation',
+    source: 'ISO 4000-1 design overall diameter D = d + 2 S × aspect / 100; independent calculation',
     run: () => {
       const o = calculate({ tire_a: '225/45R17', tire_b: '225/45R17' }).outputs;
       assertClose(o.sidewall_a_m * 1000, 101.25, { abs: 1e-9 }, 'sidewall');
@@ -23,7 +23,7 @@ export const tests = [
   },
   {
     name: '225/45R17 to 245/40R18: 653.2 mm against 634.3 mm is 2.98 % taller; 60 mph on the speedometer is 61.8 mph true',
-    source: 'Hand calculation, true speed = reading × D_B / D_A',
+    source: 'Independent calculation, true speed = reading × D_B / D_A',
     run: () => {
       const o = calculate({ tire_a: '225/45R17', tire_b: '245/40R18', reading_m_s: 60 * MPH }).outputs;
       assertClose(o.dia_b_m * 1000, 653.2, { abs: 1e-9 }, 'diameter B');

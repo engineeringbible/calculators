@@ -19,7 +19,7 @@ export const schema = {
     'Harmonics from non-linear loads add current without kW, reducing the kW a kVA rating can carry.',
   ],
   notes: [
-    'Verification 2026-11-07: 500 kVA at 0.8 gives 400 kW and 300 kvar; at 400 V three-phase its rated current is 722 A. Checked by hand.',
+    'Verification 2026-11-07: 500 kVA at 0.8 gives 400 kW and 300 kvar; at 400 V three-phase its rated current is 722 A. Recomputed independently.',
   ],
   sources: [
     'Hughes, Electrical and Electronic Technology, 12th ed., ch. "Three-phase systems" (P = S cos φ)',

@@ -20,7 +20,7 @@ export const schema = {
     'Harmonic currents from drives and rectifiers add to the RMS current without adding real power, so for those loads this overstates the kW.',
   ],
   notes: [
-    'Verification 2026-11-07: 100 A at 400 V three-phase and 0.8 power factor is 55.4 kW, 69.3 kVA and 41.6 kvar. Checked by hand.',
+    'Verification 2026-11-07: 100 A at 400 V three-phase and 0.8 power factor is 55.4 kW, 69.3 kVA and 41.6 kvar. Recomputed independently.',
   ],
   sources: [
     'Hughes, Electrical and Electronic Technology, 12th ed., ch. "Three-phase systems" (P = √3 V_L I_L cos φ, Q = √3 V_L I_L sin φ)',

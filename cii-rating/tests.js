@@ -24,7 +24,7 @@ export const tests = [
   },
   {
     name: 'Reference line, bulk carrier 80 000 DWT: 4745 × 80 000^−0.622 = 4.2317 g/(DWT·nmi); DWT above 279 000 is capped',
-    source: 'MEPC.353(78), 2022 CII reference lines guidelines (G2), eq. (1) and Table 1; value computed by hand',
+    source: 'MEPC.353(78), 2022 CII reference lines guidelines (G2), eq. (1) and Table 1; value computed independently',
     run: () => {
       assertClose(referenceCii('bulk_carrier', 80000), 4.2317, { abs: 2e-3 }, 'CIIref 80k');
       assertClose(referenceCii('bulk_carrier', 300000), referenceCii('bulk_carrier', 279000), { rel: 1e-12 }, 'cap at 279 000');
@@ -62,7 +62,7 @@ export const tests = [
   },
   {
     name: 'GT-based type: cruise ship 100 000 GT reference 930 × 100 000^−0.383 = 11.31 g/(GT·nmi)',
-    source: 'MEPC.353(78) Table 1 (cruise passenger ship row); value computed by hand',
+    source: 'MEPC.353(78) Table 1 (cruise passenger ship row); value computed independently',
     run: () => {
       assertClose(referenceCii('cruise_passenger', 100000), 11.31, { abs: 0.02 }, 'CIIref cruise');
       const r = calculate({ ship_type: 'cruise_passenger', gt: 100000, year: 2025, emissions_basis: 'co2', co2_t: 60000, distance_nmi: 60000 });

@@ -71,7 +71,7 @@ export const schema = {
     'The section width is the nominal width on the measuring rim; a wider or narrower rim changes the actual width slightly.',
   ],
   notes: [
-    'Verification 2026-11-08: 225/45R17 is 101.25 mm of sidewall and 634.3 mm (24.97 in) overall; 245/40R18 is 98.0 mm and 653.2 mm (25.72 in): 2.98 % taller, so a speedometer reading 60 mph means 61.8 mph true. Checked by hand.',
+    'Verification 2026-11-08: 225/45R17 is 101.25 mm of sidewall and 634.3 mm (24.97 in) overall; 245/40R18 is 98.0 mm and 653.2 mm (25.72 in): 2.98 % taller, so a speedometer reading 60 mph means 61.8 mph true. Recomputed independently.',
   ],
   sources: [
     'ISO 4000-1:2021 Passenger car tyres and rims — Part 1: Tyres (metric series): size designation and design overall diameter D = d + 2 H, H = S × nominal aspect ratio / 100',

@@ -52,7 +52,7 @@ export const schema = {
     'Material presets are nominal values; timber uses the compressive strength parallel to the grain in place of yield.',
   ],
   notes: [
-    'Verification 2026-10-30: a 3 m pinned 50 mm steel rod gives the textbook Euler load π² × 200 GPa × 3.068 ×10⁻⁷ / 9 = 67.3 kN at KL/r = 240; the S235 transition slenderness 129.6 and the Johnson load at KL/r = 100 (σ_cr = 165 MPa, 324 kN) were checked by hand.',
+    'Verification 2026-10-30: a 3 m pinned 50 mm steel rod gives the textbook Euler load π² × 200 GPa × 3.068 ×10⁻⁷ / 9 = 67.3 kN at KL/r = 240; the S235 transition slenderness 129.6 and the Johnson load at KL/r = 100 (σ_cr = 165 MPa, 324 kN) were recomputed independently.',
     'Design decision: Euler and Johnson values are both reported and the governing one is named, so the user sees where the column sits relative to the transition.',
     'Design decision: section properties come from shared/sections.js (shared with beams and shafts) and the weak-axis I is used automatically.',
   ],

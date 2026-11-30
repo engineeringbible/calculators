@@ -58,7 +58,7 @@ export const schema = {
     'Thinning in the bend, springback and the press brake\'s actual inside radius are not modelled; in air bending the radius follows the die opening rather than the punch.',
   ],
   notes: [
-    'Verification 2026-11-08: 2 mm sheet bent 90° over a 2 mm inside radius has K = 0.325 by DIN 6935, BA = π/2 × (2 + 0.65) = 4.16 mm, OSSB = 4 mm and BD = 3.84 mm; a 30/50/30 mm channel needs a 102.33 mm blank. Checked by hand.',
+    'Verification 2026-11-08: 2 mm sheet bent 90° over a 2 mm inside radius has K = 0.325 by DIN 6935, BA = π/2 × (2 + 0.65) = 4.16 mm, OSSB = 4 mm and BD = 3.84 mm; a 30/50/30 mm channel needs a 102.33 mm blank. Recomputed independently.',
   ],
   sources: [
     'DIN 6935:2011 Cold bending of flat rolled steel products, correction factor k and neutral fibre position',

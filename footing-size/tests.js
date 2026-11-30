@@ -1,5 +1,5 @@
 /**
- * footing-size/tests.js — checks against hand calculations of A = P / q_net.
+ * footing-size/tests.js — checks against independent calculations of A = P / q_net.
  * Run: node run-tests.js footing-size
  */
 import { calculate } from './calc.js';

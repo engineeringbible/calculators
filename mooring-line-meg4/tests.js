@@ -9,8 +9,8 @@ const SHIP = { sdmbl_kn: 1000, line_mbl_kn: 1030, tail_type: 'synthetic', tail_m
 
 export const tests = [
   {
-    name: 'MEG4 values for SDMBL 1 000 kN: LDBF 1 000–1 050 kN, WLL 500 kN, tail ≥ 1 250 kN (synthetic) / 1 300 kN (wire), fitting SWL ≥ 1 250 kN, brake design 800 kN, rendering 600 kN',
-    source: 'OCIMF MEG4 (2018) sections 5 and 6; MSC.1/Circ.1175 (fittings 1.25 × MBL)',
+    name: 'MEG4 values for SDMBL 1 000 kN: LDBF 1 000–1 050 kN, WLL 500 kN, tail ≥ 1 250 kN (synthetic) / 1 300 kN (wire), fitting SWL 1 000 kN and design load 1 150 kN, brake design 800 kN, rendering 600 kN',
+    source: 'OCIMF MEG4 (2018) sections 5 and 6; MSC.1/Circ.1175/Rev.1 4.3.1.1 (design load 1.15 × ship design MBL) and 4.6.1 (SWL equal to it)',
     run: () => {
       const { outputs } = calculate(SHIP);
       assertClose(outputs.ldbf_min_kn, 1000, { rel: 1e-12 }, 'LDBF min');
@@ -18,7 +18,8 @@ export const tests = [
       assertClose(outputs.wll_kn, 500, { rel: 1e-12 }, 'WLL');
       assertClose(outputs.tail_min_kn, 1250, { rel: 1e-12 }, 'tail synthetic');
       assertClose(calculate({ ...SHIP, tail_type: 'wire' }).outputs.tail_min_kn, 1300, { rel: 1e-12 }, 'tail wire');
-      assertClose(outputs.fitting_swl_kn, 1250, { rel: 1e-12 }, 'fitting SWL');
+      assertClose(outputs.fitting_swl_kn, 1000, { rel: 1e-12 }, 'fitting SWL');
+      assertClose(outputs.fitting_design_kn, 1150, { rel: 1e-12 }, 'fitting design load');
       assertClose(outputs.brake_design_kn, 800, { rel: 1e-12 }, 'brake design');
       assertClose(outputs.brake_render_kn, 600, { rel: 1e-12 }, 'rendering');
       assertEqual(MEG4.wll === 0.5 && MEG4.brakeDesign === 0.8 && MEG4.brakeRender === 0.6 && TAIL_FACTORS.synthetic.factor === 1.25, true, 'constants');

@@ -1,5 +1,5 @@
 /**
- * wire-rope-weight/tests.js — checks against a rope maker's tables according to EN 12385-4 and hand calculations.
+ * wire-rope-weight/tests.js — checks against a rope maker's tables according to EN 12385-4 and independent calculations.
  * Run: node run-tests.js wire-rope-weight
  */
 import { calculate } from './calc.js';
@@ -52,7 +52,7 @@ export const tests = [
   },
   {
     name: 'Worked example: 100 m of 20 mm 6×36 IWRC = 1.636 kg/m (1.099 lb/ft), 163.6 kg, 1.422 kg/m in seawater, own weight 0.637 % of 252.0 kN',
-    source: 'Hand calculation: m\' = W d² / 100, m\'_w = m\' (1 − 1 025 / 7 850), share = m\' g L / MBL',
+    source: 'Independent calculation: m\' = W d² / 100, m\'_w = m\' (1 − 1 025 / 7 850), share = m\' g L / MBL',
     run: () => {
       const o = calculate({}).outputs;
       assertClose(o.unit_kg_m, 1.636, { rel: 1e-12 }, 'kg/m');
@@ -67,7 +67,7 @@ export const tests = [
   },
   {
     name: 'Length on a reel: a 500 kg net coil of 16 mm 6×19 IWRC (1.024 kg/m) holds 488.3 m; the round trip returns the mass',
-    source: 'Hand calculation: L = M / m\'',
+    source: 'Independent calculation: L = M / m\'',
     run: () => {
       const o = calculate({ construction: '6x19_iwrc', diameter_m: 0.016, mode: 'mass', mass_kg: 500 }).outputs;
       assertClose(o.unit_kg_m, 1.024, { rel: 1e-12 }, 'kg/m');

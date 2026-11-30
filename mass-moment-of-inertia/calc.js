@@ -34,7 +34,7 @@ export const schema = {
     'The parallel-axis shift I = I_G + m d² applies only from the axis through the centre of mass to a parallel axis.',
   ],
   notes: [
-    'Verification 2026-11-07: a steel disc 300 mm across and 50 mm thick weighs 27.74 kg and has I = 0.3121 kg·m²; at 1 500 rpm it stores 3 851 J. Checked by hand.',
+    'Verification 2026-11-07: a steel disc 300 mm across and 50 mm thick weighs 27.74 kg and has I = 0.3121 kg·m²; at 1 500 rpm it stores 3 851 J. Recomputed independently.',
   ],
   sources: [
     'Meriam, J.L. and Kraige, L.G., Engineering Mechanics: Dynamics, Appendix D (properties of homogeneous solids)',

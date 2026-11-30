@@ -93,7 +93,7 @@ export const schema = {
     'About 75 % thread is the usual choice for cut taps in steel: it keeps most of the strength and eases tapping. Form (roll) taps need a larger hole; use the tap maker\'s chart for them.',
   ],
   notes: [
-    'Verification 2026-11-08: 1/4-20 UNC at 75 % thread needs 0.25 − 0.01299 × 75 / 20 = 0.2013 in; the #7 drill (0.2010 in) gives 75.4 %. Basic pitch diameter 0.2175 in and minor diameter 0.1959 in (ASME B1.1). Checked by hand.',
+    'Verification 2026-11-08: 1/4-20 UNC at 75 % thread needs 0.25 − 0.01299 × 75 / 20 = 0.2013 in; the #7 drill (0.2010 in) gives 75.4 %. Basic pitch diameter 0.2175 in and minor diameter 0.1959 in (ASME B1.1). Recomputed independently.',
     'Drill sizes checked against the number and letter tables of ASME B94.11M (via the Wikipedia drill size tables); ISO 724 values reproduced for M6, M10 and M24.',
   ],
   sources: [

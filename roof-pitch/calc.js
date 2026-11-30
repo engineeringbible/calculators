@@ -25,7 +25,7 @@ export const schema = {
     'Asphalt shingles are allowed on slopes of 2/12 and steeper; from 2/12 to below 4/12 the IRC requires two layers of underlayment.',
   ],
   notes: [
-    'Verification 2026-11-08: a 24 × 40 ft house with a 6/12 pitch and 1 ft overhangs: multiplier 1.118, rafter 14.53 ft, ridge 6 ft above the wall plate, roof area 1 221 ft², 13.43 squares and 41 bundles with 10 % waste. Checked by hand.',
+    'Verification 2026-11-08: a 24 × 40 ft house with a 6/12 pitch and 1 ft overhangs: multiplier 1.118, rafter 14.53 ft, ridge 6 ft above the wall plate, roof area 1 221 ft², 13.43 squares and 41 bundles with 10 % waste. Recomputed independently.',
   ],
   sources: [
     'International Residential Code 2021, R905.1.1 (underlayment for slopes 2/12 to 4/12) and R905.2.2 (asphalt shingles on slopes of 2/12 or greater)',

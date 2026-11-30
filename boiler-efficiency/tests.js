@@ -1,6 +1,6 @@
 /**
  * boiler-efficiency/tests.js — checks against the BEE direct-method example, IAPWS-IF97 steam table values, the
- * Siegert formula of the 1. BImSchV and hand calculations of the loss balance.
+ * Siegert formula of the 1. BImSchV and independent calculations of the loss balance.
  * Run: node run-tests.js boiler-efficiency
  */
 import { calculate, FUELS } from './calc.js';
@@ -30,7 +30,7 @@ export const tests = [
   },
   {
     name: 'Siegert: natural gas, flue 180 °C, air 20 °C, 3 % O2 gives 7.31 % loss; heating oil 200 °C, 4 % O2 gives 8.46 %',
-    source: '1. BImSchV Anlage 2 Nr. 3.4: q_A = (t_A − t_L)(A2/(21 − O2) + B), gas 0.66/0.009, oil 0.68/0.007; hand calculation',
+    source: '1. BImSchV Anlage 2 Nr. 3.4: q_A = (t_A − t_L)(A2/(21 − O2) + B), gas 0.66/0.009, oil 0.68/0.007; independent calculation',
     run: () => {
       const gas = calculate({ method: 'indirect', fuel: 'natural_gas', t_flue_c: 180, t_air_c: 20, o2: 0.03 }).outputs;
       assertClose(gas.flue_loss, 0.073067, { abs: 1e-6 }, 'gas');
@@ -53,7 +53,7 @@ export const tests = [
   },
   {
     name: 'Blowdown share: 5 % blowdown at 10 bar g, feedwater 80 °C takes (0.05/0.95)(h_f − h_fw) of the heat absorbed',
-    source: 'Energy balance of the boiler water (blowdown leaves as saturated liquid); hand calculation',
+    source: 'Energy balance of the boiler water (blowdown leaves as saturated liquid); independent calculation',
     run: () => {
       const o = calculate({ method: 'indirect', fuel: 'natural_gas', t_flue_c: 180, t_air_c: 20, o2: 0.03, radiation: 0.01, blowdown: 0.05 }).outputs;
       const eta0 = 1 - 160 * (0.66 / 18 + 0.009) / 100 - 0.01;

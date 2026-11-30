@@ -29,7 +29,7 @@ export const schema = {
     'Code checks cover riser height, tread depth, headroom and the rise of a flight; width, handrails, guards and nosing rules also apply, and local amendments may differ.',
   ],
   notes: [
-    'Verification 2026-11-08: a total rise of 108 in with risers of at most 7.5 in gives 15 risers of 7.2 in and 14 treads of 10 in; total run 140 in, stringer 176.8 in, angle 35.8°, 2R + T = 24.4 in. Checked by hand.',
+    'Verification 2026-11-08: a total rise of 108 in with risers of at most 7.5 in gives 15 risers of 7.2 in and 14 treads of 10 in; total run 140 in, stringer 176.8 in, angle 35.8°, 2R + T = 24.4 in. Recomputed independently.',
   ],
   sources: [
     'International Residential Code 2021, R311.7.2 headroom 6 ft 8 in, R311.7.3 rise of a flight 151 in, R311.7.5.1 riser 7¾ in maximum, R311.7.5.2 tread 10 in minimum',

@@ -34,7 +34,7 @@ export const schema = {
     'The constant C depends on the hull and its propeller: Gerr tabulates 150 for average runabouts and cruisers up to 230 for racing catamarans. The best value comes from a sister boat with a known speed and power.',
   ],
   notes: [
-    'Verification 2026-11-08: a 5 000 lb runabout (C = 150) with 200 shp runs 150 / √(5 000 / 200) = 30.0 kn; for 35 kn it needs 5 000 × (35 / 150)² = 272 shp. Checked by hand.',
+    'Verification 2026-11-08: a 5 000 lb runabout (C = 150) with 200 shp runs 150 / √(5 000 / 200) = 30.0 kn; for 35 kn it needs 5 000 × (35 / 150)² = 272 shp. Recomputed independently.',
   ],
   sources: [
     'D. Gerr, The Propeller Handbook (International Marine, 1989), ch. 2: Crouch\'s planing speed formula and the table of Crouch constants C',

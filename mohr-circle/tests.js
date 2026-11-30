@@ -36,7 +36,7 @@ export const tests = [
   },
   {
     name: 'Rotated element: σx −80, σy 50, τxy −25 MPa turned 30° clockwise gives σx\' = −25.8, σy\' = −4.15, τx\'y\' = −68.8 MPa',
-    source: 'Hibbeler, Mechanics of Materials, §9.2, eqs. 9-1 to 9-3 (hand calculation)',
+    source: 'Hibbeler, Mechanics of Materials, §9.2, eqs. 9-1 to 9-3 (independent calculation)',
     run: () => {
       const o = calculate({ sx_pa: -80 * M, sy_pa: 50 * M, txy_pa: -25 * M, theta_rad: (-30 * Math.PI) / 180 }).outputs;
       assertClose(o.sxp_pa / M, -25.85, { abs: 0.01 }, "σx'");

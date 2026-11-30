@@ -21,7 +21,7 @@ export const schema = {
     'Panel size is the rated (STC) power; the area per panel is the module\'s outline, so the roof needs extra room for edges, walkways and fire setbacks.',
   ],
   notes: [
-    'Verification 2026-11-07: 10 000 kWh a year at 4.5 peak sun hours and 14 % losses needs 7.08 kW, so 18 panels of 400 W (7.2 kW), producing 10 170 kWh a year on 34.2 m². Checked by hand.',
+    'Verification 2026-11-07: 10 000 kWh a year at 4.5 peak sun hours and 14 % losses needs 7.08 kW, so 18 panels of 400 W (7.2 kW), producing 10 170 kWh a year on 34.2 m². Recomputed independently.',
   ],
   sources: [
     'NREL PVWatts Calculator, version 8, technical reference (default system losses 14 %; production from solar resource and losses)',

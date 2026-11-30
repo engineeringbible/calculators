@@ -29,7 +29,7 @@ export const schema = {
     'Flat-bottom (180°) drills have no point; point angles of 60° to 180° are accepted.',
   ],
   notes: [
-    'Verification 2026-11-08: a 1/2 in drill with a 118° point has a point length of 0.25 / tan 59° = 0.1502 in (0.3004 D); to drill 1 in at full diameter the tip goes to 1.1502 in. Checked by hand.',
+    'Verification 2026-11-08: a 1/2 in drill with a 118° point has a point length of 0.25 / tan 59° = 0.1502 in (0.3004 D); to drill 1 in at full diameter the tip goes to 1.1502 in. Recomputed independently.',
   ],
   sources: [
     'Haas Automation (UK), Working out drill depth: tip length 0.3 × D for a 118° point and 0.207 × D for 135°, added to the full-diameter depth',

@@ -27,7 +27,7 @@ export const schema = {
     'The cutoff is the −3 dB (half-power) point, where the output voltage is 0.707 of the input and the phase shift is 45° for a first-order filter.',
   ],
   notes: [
-    'Verification 2026-11-08: an RC low-pass of 1 kΩ and 100 nF has f_c = 1.59 kHz and τ = 0.1 ms; at 10 kHz it passes 0.157 of the input (−16.1 dB) with a phase of −81.0°. Checked by hand.',
+    'Verification 2026-11-08: an RC low-pass of 1 kΩ and 100 nF has f_c = 1.59 kHz and τ = 0.1 ms; at 10 kHz it passes 0.157 of the input (−16.1 dB) with a phase of −81.0°. Recomputed independently.',
   ],
   sources: [
     'Horowitz and Hill, The Art of Electronics, 3rd ed., §1.7 (RC filters, f_3dB = 1/(2πRC)) and §6.2 (LC filters and Q)',

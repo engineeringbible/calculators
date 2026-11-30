@@ -37,7 +37,7 @@ export const schema = {
     'The fuel coefficient Δ^(2/3) V³ / (fuel per day) is a legacy comparison figure and depends on SFOC and fuel calorific value.',
   ],
   notes: [
-    'Verification 2026-10-30: the default point (47 232 t, 14 kn, 8 000 kW) gives A_c = 447.7, inside the 350–600 range quoted for cargo ships; power at 12 kn (5 038 kW), speed at 6 000 kW (12.72 kn), displacement scaling to 40 000 t (7 161 kW) and the fuel-per-mile change (−26.5 %) were checked by hand.',
+    'Verification 2026-10-30: the default point (47 232 t, 14 kn, 8 000 kW) gives A_c = 447.7, inside the 350–600 range quoted for cargo ships; power at 12 kn (5 038 kW), speed at 6 000 kW (12.72 kn), displacement scaling to 40 000 t (7 161 kW) and the fuel-per-mile change (−26.5 %) were recomputed independently.',
     'Design decision: the speed exponent is an input (default 3) because the cube law is a teaching idealisation; MAN quotes 3.2–3.5 for faster hull forms.',
     'Design decision: the fuel outputs reuse the SFOC definition of the fuel-voyage-cost calculator (P × SFOC × 24 / 10⁶ t/day) so the two agree.',
   ],

@@ -44,15 +44,15 @@ export const tests = [
     },
   },
   {
-    name: 'Default parcel: 500 m³ at 45 °C, 985 kg/m³ → VCF 0.9796, 489.8 m³ at 15 °C, 482.4 t in vacuo, 481.9 t in air (ρ − 1.1)',
-    source: 'Table 54B relation; ISO 91 / ASTM Table 56 air-buoyancy convention of 1.1 kg/m³; hand calculation',
+    name: 'Default parcel: 500 m³ at 45 °C, 985 kg/m³ → VCF 0.9793, 489.6 m³ at 15 °C, 482.3 t in vacuo, 481.8 t in air (ρ − 1.1)',
+    source: 'Table 54B relation; ISO 91 / ASTM Table 56 air-buoyancy convention of 1.1 kg/m³; independent calculation',
     run: () => {
       const { outputs } = calculate({});
-      assertClose(outputs.vcf, 0.9796, { abs: 5e-4 }, 'VCF');
+      assertClose(outputs.vcf, 0.97929, { abs: 5e-6 }, 'VCF');
       assertClose(outputs.volume_15_m3, 500 * outputs.vcf, { rel: 1e-12 }, 'V15');
       assertClose(outputs.mass_vacuo_t, (outputs.volume_15_m3 * 985) / 1000, { rel: 1e-12 }, 'mass vacuo');
       assertClose(outputs.mass_air_t, (outputs.volume_15_m3 * (985 - AIR_BUOYANCY_KG_M3)) / 1000, { rel: 1e-12 }, 'mass air');
-      assertClose(outputs.mass_vacuo_t, 482.4, { abs: 0.3 }, 'mass vacuo value');
+      assertClose(outputs.mass_vacuo_t, 482.30, { abs: 0.005 }, 'mass vacuo value');
       assertClose(outputs.mass_air_t / outputs.mass_vacuo_t, (985 - 1.1) / 985, { rel: 1e-12 }, 'air/vacuo ratio');
     },
   },
@@ -66,18 +66,18 @@ export const tests = [
     },
   },
   {
-    name: 'Energy and reference fuel: 481.9 t × 40.5 MJ/kg = 19 517 GJ = 457.1 t of 42.7 MJ/kg reference fuel; cost 481.9 × 550 $',
+    name: 'Energy and reference fuel: 481.76 t × 40.5 MJ/kg = 19 511 GJ = 456.9 t of 42.7 MJ/kg reference fuel; cost 481.76 × 550 $',
     source: 'Energy = mass × LCV; reference LCV 42 700 kJ/kg (ISO 3046-1 / ISO 15550)',
     run: () => {
       const { outputs } = calculate({});
       assertClose(outputs.energy_j, outputs.mass_air_t * 1000 * 40.5e6, { rel: 1e-12 }, 'energy');
       assertClose(outputs.reference_fuel_t, outputs.mass_air_t * (40.5 / 42.7), { rel: 1e-9 }, 'reference fuel');
       assertClose(outputs.cost, outputs.mass_air_t * 550, { rel: 1e-12 }, 'cost');
-      assertClose(convert(outputs.energy_j, 'J', 'GJ', 'energy'), 19517, { abs: 15 }, 'GJ');
+      assertClose(convert(outputs.energy_j, 'J', 'GJ', 'energy'), 19511, { abs: 1 }, 'GJ');
     },
   },
   {
-    name: 'BDN comparison: BDN 500 t vs measured 481.9 t = −18.1 t = −3.6 % and a protest warning; 0 disables the comparison',
+    name: 'BDN comparison: BDN 500 t vs measured 481.8 t = −18.2 t = −3.6 % and a protest warning; 0 disables the comparison',
     source: 'Bunker-dispute practice: ±0.5 % measurement tolerance (industry guidance, e.g. IBIA best practice)',
     run: () => {
       const { outputs, warnings } = calculate({ bdn_mass_t: 500 });

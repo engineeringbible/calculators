@@ -12,7 +12,7 @@ const MPH = 0.44704;
 export const tests = [
   {
     name: '3 500 lb and 400 hp (Hale): ET = 5.825 × 8.75^(1/3) = 12.00 s, trap 234 / 8.75^(1/3) = 113.6 mph',
-    source: 'McCaul 2014, Table 2 (Patrick Hale / Quarter Jr. K_t = 5.825, K_v = 234.0); hand calculation',
+    source: 'McCaul 2014, Table 2 (Patrick Hale / Quarter Jr. K_t = 5.825, K_v = 234.0); independent calculation',
     run: () => {
       const o = calculate({ weight_kg: 3500 * LB, power_w: 400 * HP, formula: 'hale' }).outputs;
       assertClose(o.et_s, 12.0032, { abs: 1e-4 }, 'ET');

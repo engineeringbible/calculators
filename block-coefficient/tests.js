@@ -8,7 +8,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: '100 × 16 × 6 m, ∇ 7 200 m³, A_M 92 m², A_WP 1 300 m²: C_B 0.750, C_M 0.958, C_P 0.783, C_WP 0.813, C_VP 0.923',
-    source: 'Derrett & Barrass, Ship Stability for Masters and Mates, ch. 2 (definitions); hand calculation',
+    source: 'Derrett & Barrass, Ship Stability for Masters and Mates, ch. 2 (definitions); independent calculation',
     run: () => {
       const o = calculate({ length_m: 100, beam_m: 16, draft_m: 6, basis: 'volume', volume_m3: 7200, midship_area_m2: 92, waterplane_area_m2: 1300 }).outputs;
       assertClose(o.cb, 0.75, { rel: 1e-12 }, 'C_B');
@@ -30,7 +30,7 @@ export const tests = [
   },
   {
     name: 'From mass: 1 800 t in salt water on 64 × 10 × 4 m gives C_B = 1 800 / (1.025 × 2 560) = 0.686',
-    source: 'C_B = Δ / (ρ L B T); hand calculation in the form of Derrett & Barrass ch. 2 exercises',
+    source: 'C_B = Δ / (ρ L B T); independent calculation in the form of Derrett & Barrass ch. 2 exercises',
     run: () => {
       const o = calculate({ length_m: 64, beam_m: 10, draft_m: 4, basis: 'mass', mass_kg: 1.8e6, density_kg_m3: 1025, midship_area_m2: 0, waterplane_area_m2: 0 }).outputs;
       assertClose(o.cb, 0.68598, { abs: 1e-5 }, 'C_B');

@@ -56,4 +56,13 @@ export const tests = [
       assertThrows(() => calculate({ height_m: 0 }), 'Height must be greater than zero');
     },
   },
+  {
+    name: 'ASCE 7: above the gradient height (exposure D, z_g = 700 ft) the K_z formula is extrapolated, K_z = 2.13 at 300 m, and a warning says so; at 200 m (656 ft) there is none',
+    source: 'ASCE 7-16 Table 26.11-1 (z_g) and Table 26.10-1 footnote (K_z = 2.01 (z/z_g)^(2/α) for 15 ft ≤ z ≤ z_g)',
+    run: () => {
+      const high = calculate({ code: 'asce', exposure: 'D', height_m: 300 });
+      assertEqual(high.warnings.some((w) => w.includes('gradient height')), true, 'warning at 300 m');
+      assertEqual(calculate({ code: 'asce', exposure: 'D', height_m: 200 }).warnings.some((w) => w.includes('gradient height')), false, 'no warning at 200 m');
+    },
+  },
 ];

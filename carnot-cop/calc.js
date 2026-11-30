@@ -19,7 +19,7 @@ export const schema = {
     'The power figures assume steady operation at the given temperatures; seasonal performance (SCOP, SEER) averages over changing conditions, defrost and part load.',
   ],
   notes: [
-    'Verification 2026-11-07: a heat pump delivering 35 °C from 0 °C outdoor air has a Carnot COP of 308.15/35 = 8.80; at 50 % of Carnot, COP 4.40, so 2 kW of electricity gives 8.8 kW of heat. Checked by hand.',
+    'Verification 2026-11-07: a heat pump delivering 35 °C from 0 °C outdoor air has a Carnot COP of 308.15/35 = 8.80; at 50 % of Carnot, COP 4.40, so 2 kW of electricity gives 8.8 kW of heat. Recomputed independently.',
   ],
   sources: [
     'Çengel, Y.A. and Boles, M.A., Thermodynamics: An Engineering Approach, 9th ed., ch. 6 (Carnot efficiency and COP, eqs. 6-18, 6-20, 6-21)',

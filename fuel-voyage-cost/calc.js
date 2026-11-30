@@ -64,7 +64,7 @@ export const schema = {
     },
   ],
   notes: [
-    'Verification 2026-10-30: the default passage was checked by hand (8 000 kW × 175 g/kWh = 33.6 t/day; × 8.9286 days = 300.0 t; cost 177 277 $) and the CO₂ factors against MEPC.364(79) Table 1.',
+    'Verification 2026-10-30: the default passage was recomputed independently (8 000 kW × 175 g/kWh = 33.6 t/day; × 8.9286 days = 300.0 t; cost 177 277 $) and the CO₂ factors against MEPC.364(79) Table 1.',
     'Design decision: the CO₂ factors live in shared/fuels.js so the fuel and CII calculators can never disagree.',
     'Design decision: the margin multiplies main-engine fuel only; auxiliary and port figures are taken as entered because they are usually measured, not modelled.',
   ],

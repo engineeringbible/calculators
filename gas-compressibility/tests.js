@@ -1,6 +1,6 @@
 /**
  * gas-compressibility/tests.js — checks against Standing–Katz chart readings, the Smith–Van Ness–Abbott n-butane
- * example and hand calculations of the Sutton and Wichert–Aziz correlations.
+ * example and independent calculations of the Sutton and Wichert–Aziz correlations.
  * Run: node run-tests.js gas-compressibility
  */
 import { calculate, zDAK, sutton, wichertAziz } from './calc.js';
@@ -31,7 +31,7 @@ export const tests = [
   },
   {
     name: 'Sutton at γ = 0.7: Tpc = 377.59 °R, ppc = 663.34 psia; Wichert–Aziz with 10 % H₂S and 5 % CO₂: ε = 20.74 °R, 356.85 °R, 623.83 psia',
-    source: 'Ahmed, Reservoir Engineering Handbook, ch. 2 (Sutton 1985 and Wichert–Aziz 1972 equations); hand calculation',
+    source: 'Ahmed, Reservoir Engineering Handbook, ch. 2 (Sutton 1985 and Wichert–Aziz 1972 equations); independent calculation',
     run: () => {
       const s = sutton(0.7);
       assertClose(s.tpcR, 377.59, { abs: 0.005 }, 'Tpc');
@@ -44,7 +44,7 @@ export const tests = [
   },
   {
     name: 'Worked example: γ 0.65 at 2 000 psia and 200 °F gives Tpr 1.807, ppr 2.984, Z 0.897 and 94.95 kg/m³',
-    source: 'Hand calculation with Sutton (1985) and DAK (1975); ρ = p M / (Z R T) with M = 28.964 γ',
+    source: 'Independent calculation with Sutton (1985) and DAK (1975); ρ = p M / (Z R T) with M = 28.964 γ',
     run: () => {
       const o = calculate({ gas_sg: 0.65, pressure_pa: 2000 * PSI, temp_k: degF(200) }).outputs;
       assertClose(o.tpr, 1.80677, { abs: 1e-5 }, 'Tpr');

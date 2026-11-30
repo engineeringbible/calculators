@@ -18,7 +18,7 @@ export const schema = {
     'Horsepower is mechanical horsepower (745.7 W); metric horsepower (PS, 735.5 W) is offered in the unit lists.',
   ],
   notes: [
-    'Verification 2026-11-07: a 15 kW motor at 1460 rpm gives 98.1 N·m; 300 lbf·ft at 5252 rpm gives exactly 300 hp, the crossover where torque in lbf·ft equals horsepower. Checked by hand.',
+    'Verification 2026-11-07: a 15 kW motor at 1460 rpm gives 98.1 N·m; 300 lbf·ft at 5252 rpm gives exactly 300 hp, the crossover where torque in lbf·ft equals horsepower. Recomputed independently.',
   ],
   sources: [
     'Shigley\'s Mechanical Engineering Design, 11th ed., ch. 3 and ch. 7 (power transmitted by a shaft, H = T ω)',

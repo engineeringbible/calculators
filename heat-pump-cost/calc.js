@@ -41,7 +41,7 @@ export const schema = {
     'The break-even COP is the seasonal COP at which the two running costs are equal; a heat pump with a higher SCOP is cheaper to run.',
   ],
   notes: [
-    'Verification 2026-11-08: 12 000 kWh of heat at SCOP 3.2 takes 3 750 kWh of electricity, 750.00 at 0.20; a 90 % gas boiler burns 13 333 kWh, 933.33 at 0.07, so the heat pump saves 183.33 a year; break-even COP 2.57. CO₂: 938 kg at 0.25 kg/kWh against 2 413 kg at 0.181 kg/kWh. Checked by hand.',
+    'Verification 2026-11-08: 12 000 kWh of heat at SCOP 3.2 takes 3 750 kWh of electricity, 750.00 at 0.20; a 90 % gas boiler burns 13 333 kWh, 933.33 at 0.07, so the heat pump saves 183.33 a year; break-even COP 2.57. CO₂: 938 kg at 0.25 kg/kWh against 2 413 kg at 0.181 kg/kWh. Recomputed independently.',
   ],
   sources: [
     'U.S. EPA, Emission Factors for Greenhouse Gas Inventories (GHG Emission Factors Hub), Table 1: natural gas 1 026 Btu/scf and 53.06 kg CO₂/MMBtu; distillate fuel oil No. 2 0.138 MMBtu/gal and 73.96 kg CO₂/MMBtu',

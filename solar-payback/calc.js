@@ -61,7 +61,7 @@ export const schema = {
     'Inverter replacement (often once in 25 years), insurance, financing costs and taxes on the saving are not included unless entered as the yearly running cost.',
   ],
   notes: [
-    'Verification 2026-11-08: a 15 000 system of 6 kW at 1 300 kWh/kW makes 7 800 kWh in year 1; half used at 0.25 and half exported at 0.08 saves 1 287, simple payback 11.66 years; with 3 % price rises and 0.5 % degradation it pays back after 10.4 years and saves 43 876 over 25 years; NPV at 4 % 11 088, IRR 9.4 %. Checked by hand with the geometric series of the cash flows.',
+    'Verification 2026-11-08: a 15 000 system of 6 kW at 1 300 kWh/kW makes 7 800 kWh in year 1; half used at 0.25 and half exported at 0.08 saves 1 287, simple payback 11.66 years; with 3 % price rises and 0.5 % degradation it pays back after 10.4 years and saves 43 876 over 25 years; NPV at 4 % 11 088, IRR 9.4 %. Recomputed independently with the geometric series of the cash flows.',
   ],
   sources: [
     'Short, W., Packey, D. J. and Holt, T., A Manual for the Economic Evaluation of Energy Efficiency and Renewable Energy Technologies, NREL/TP-462-5173, 1995 (payback, NPV, IRR, levelised cost of energy)',

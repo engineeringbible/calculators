@@ -23,7 +23,7 @@ export const schema = {
     'The equivalent length is the straight pipe that would lose the same head at the fully turbulent friction factor; at lower Reynolds numbers the real friction factor is higher and the equivalent length shorter.',
   ],
   notes: [
-    'Verification 2026-11-07: 10 m³/h of water in a 52.5 mm bore (2 in Sch 40) at 1.28 m/s through 4 standard elbows, a gate valve, a swing check, an entrance and an exit: f_T = 0.0190, ΣK = 5.84, 0.490 m and 4.80 kPa. Checked by hand.',
+    'Verification 2026-11-07: 10 m³/h of water in a 52.5 mm bore (2 in Sch 40) at 1.28 m/s through 4 standard elbows, a gate valve, a swing check, an entrance and an exit: f_T = 0.0190, ΣK = 5.84, 0.490 m and 4.80 kPa. Recomputed independently.',
   ],
   sources: [
     'Crane Co., Technical Paper No. 410 (2018), eq. 2-11 (h_L = K v²/2g) and Appendix A (representative resistance coefficients K and L/D)',

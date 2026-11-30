@@ -32,7 +32,7 @@ export const schema = {
     'Conductivities are typical values near room temperature; insulation values depend on density and moisture.',
   ],
   notes: [
-    'Verification 2026-11-07: a 200 mm brick wall of 10 m² with 20 K across it conducts 0.72 × 10 × 20 / 0.2 = 720 W; a black (ε = 1) surface at 100 °C radiates 680.6 W/m² net to 20 °C surroundings (1 099 W/m² gross). Checked by hand.',
+    'Verification 2026-11-07: a 200 mm brick wall of 10 m² with 20 K across it conducts 0.72 × 10 × 20 / 0.2 = 720 W; a black (ε = 1) surface at 100 °C radiates 680.6 W/m² net to 20 °C surroundings (1 099 W/m² gross). Recomputed independently.',
   ],
   sources: [
     'Incropera, F.P., DeWitt, D.P., Bergman, T.L. and Lavine, A.S., Fundamentals of Heat and Mass Transfer, 7th ed., eqs. 1.2, 1.3a, 1.7; Table 1.1; Appendix A (Tables A.1, A.3, A.6)',

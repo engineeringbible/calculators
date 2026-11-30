@@ -97,10 +97,12 @@ export const schema = {
   ],
   // the worked example of content.md: "Load this example" on the page, and checked against the article (shared/example.js)
   example: {
-    inputs: {}, // the defaults are this example
+    inputs: { own_course_deg: 0, own_speed_kn: 12, bearing_prev_deg: 45, range_prev_nmi: 8, interval_min: 6, bearing_deg: 45, range_nmi: 7 },
     results: {
-      relative_speed_kn: '12 kn',
-      cpa_nmi: '1.0 nmi',
+      relative_speed_kn: '10 kn',
+      tcpa_min: '0.7 h',
+      target_course_out_deg: '304.9°',
+      target_speed_out_kn: '8.6 kn',
     },
   },
 };

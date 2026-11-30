@@ -59,7 +59,7 @@ export const schema = {
     'Stations before the PVC or after the PVT take the elevation of the tangent. On sag curves the AASHTO comfort length A V²/46.5 (A V²/395 in metric) is checked as a warning.',
   ],
   notes: [
-    'Verification 2026-11-08: g1 = +3 %, g2 = −2 %, L = 600 ft, PVI at 25+00 and 500.00 ft gives PVC 22+00 at 491.00 ft, PVT 28+00 at 494.00 ft, 495.33 ft at 24+00, high point at 25+60 and 496.40 ft, K = 120 ft and a sight distance of 508.9 ft against 423.7 ft needed at 50 mph. Checked by hand.',
+    'Verification 2026-11-08: g1 = +3 %, g2 = −2 %, L = 600 ft, PVI at 25+00 and 500.00 ft gives PVC 22+00 at 491.00 ft, PVT 28+00 at 494.00 ft, 495.33 ft at 24+00, high point at 25+60 and 496.40 ft, K = 120 ft and a sight distance of 508.9 ft against 423.7 ft needed at 50 mph. Recomputed independently.',
   ],
   sources: [
     'AASHTO, A Policy on Geometric Design of Highways and Streets, 7th ed. (2018), section 3.2.2 Stopping Sight Distance and section 3.4.6 Vertical Curves (crest and sag length formulas, K = L/A)',

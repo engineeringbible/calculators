@@ -11,7 +11,7 @@ const DEG = Math.PI / 180;
 export const tests = [
   {
     name: 'RC low-pass 1 kΩ, 100 nF: f_c = 1.592 kHz; at 10 kHz |H| = 0.1572 (−16.07 dB), phase −80.96°',
-    source: 'Horowitz and Hill §1.7, f_3dB = 1/(2πRC) and |H| = 1/√(1 + (f/f_c)²); hand calculation',
+    source: 'Horowitz and Hill §1.7, f_3dB = 1/(2πRC) and |H| = 1/√(1 + (f/f_c)²); independent calculation',
     run: () => {
       const o = calculate({ type: 'rc', response: 'low', r_ohm: 1000, c_f: 100e-9, f_hz: 10000 }).outputs;
       assertClose(o.fc_hz, 1591.549, { abs: 0.001 }, 'f_c');

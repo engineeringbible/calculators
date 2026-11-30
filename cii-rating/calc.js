@@ -154,7 +154,7 @@ export const schema = {
     'Distance is the total distance over ground reported to the DCS, ballast legs included; time at anchor or in port adds CO₂ without distance.',
     'LNG carrier parameters are reproduced exactly as printed in MEPC.353(78): 14479E10 for 65 000–100 000 DWT and 14779E10 below 65 000 DWT, which makes the reference line discontinuous at 65 000 DWT.',
     'Reduction factors exist for 2023–2030 only (MEPC.338(76) for 2023–2026, MEPC.400(83) for 2027–2030); nothing is set beyond 2030.',
-    'Ratings use strict comparisons, so a value exactly on a boundary falls in the better band.',
+    'A value exactly on a boundary falls in the worse band, as in the rating table of MEPC.354(78): A below the superior boundary, B from it up to the lower boundary, and so on.',
     'EEXI is deliberately out of scope: it is a one-off design certificate verified at the first survey after 1 January 2023 and does not change year to year.',
   ],
   sources: [
@@ -209,9 +209,11 @@ export const schema = {
   ],
   // the worked example of content.md: "Load this example" on the page, and checked against the article (shared/example.js)
   example: {
-    inputs: {}, // the defaults are this example
+    inputs: { fuel_hfo_t: 5000, fuel_vlsfo_t: 0, fuel_mgo_t: 0 },
     results: {
       capacity_used: '80 000',
+      co2_total_t: '15 570 t',
+      attained_cii: '3.244',
       reduction_pct: '11 %',
       co2_limit_c_t: '19 162 t',
     },

@@ -76,7 +76,7 @@ export const schema = {
     'Specific gravity is the density divided by that of water at 4 °C (999.972 kg/m³).',
   ],
   notes: [
-    'Verification 2026-11-08: 200 L of ethanol at 20 °C (789.3 kg/m³) has a mass of 157.9 kg and a specific gravity of 0.789; 1 m³ of carbon steel is 7 850 kg. Checked by hand.',
+    'Verification 2026-11-08: 200 L of ethanol at 20 °C (789.3 kg/m³) has a mass of 157.9 kg and a specific gravity of 0.789; 1 m³ of carbon steel is 7 850 kg. Recomputed independently.',
     'Library values checked against the CRC Handbook (organic liquids at 20 °C: ethanol 0.7893, methanol 0.7914, benzene 0.8765, toluene 0.8668, glycerol 1.2613 g/cm³; gas densities at 0 °C agree with M/22.414 L corrected for the second virial coefficient).',
   ],
   sources: [

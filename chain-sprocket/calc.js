@@ -38,7 +38,7 @@ export const schema = {
     'Power capacity, lubrication and the number of strands are not checked here; use the ANSI or ISO power-rating tables of the chain maker.',
   ],
   notes: [
-    'Verification 2026-11-08: No. 40 chain (12.7 mm), 17 and 51 teeth, 900 rpm, 500 mm centres: L/p = 78.74 + 34 + 0.744 = 113.48, rounded to 114 pitches; actual C = 503.3 mm; pitch diameters 69.12 and 206.30 mm; 300 rpm out; chain speed 3.24 m/s. Checked by hand.',
+    'Verification 2026-11-08: No. 40 chain (12.7 mm), 17 and 51 teeth, 900 rpm, 500 mm centres: L/p = 78.74 + 34 + 0.744 = 113.48, rounded to 114 pitches; actual C = 503.3 mm; pitch diameters 69.12 and 206.30 mm; 300 rpm out; chain speed 3.24 m/s. Recomputed independently.',
   ],
   sources: [
     "Budynas and Nisbett, Shigley's Mechanical Engineering Design, 10th ed., §17-5 Roller chain, eqs. 17-25 to 17-28 (pitch diameter, chain velocity, length in pitches, centre distance)",

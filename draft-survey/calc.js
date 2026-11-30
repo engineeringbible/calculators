@@ -21,7 +21,7 @@ export const schema = {
   related: ['hydrostatics', 'bunker-quantity', 'ship-squat', 'initial-stability'],
   notes: [
     'Design decision: sign conventions follow surveying practice — trim positive by the stern, LCF from midships positive forward, mark distances positive inboard of the perpendiculars; the first trim correction is coded as −trim × LCF × TPC / LBP so that LCF aft with stern trim gives a positive correction, as the UN ECE code requires.',
-    'Verification 2026-10-30: mark corrections, quarter mean, both trim corrections and the density correction were checked by hand on a 180 m example (FTC +91.2 t, STC +6.2 t, 47 329 → 47 099 t at 1.020).',
+    'Verification 2026-10-30: mark corrections, quarter mean, both trim corrections and the density correction were recomputed independently on a 180 m example (FTC +91.2 t, STC +6.2 t, 47 329 → 47 099 t at 1.020).',
     'Design decision: no hydrostatic tables are embedded; the user enters the ship\'s values at the quarter-mean draft, which keeps the calculator ship-independent and avoids a false sense of precision.',
     'Design decision: the same output serves both surveys — with constant = 0 and no cargo it returns the constant; with the constant entered it returns the cargo.',
   ],

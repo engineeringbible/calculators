@@ -39,7 +39,7 @@ export const schema = {
     'Values for materials are typical room-temperature figures; alloys and composites vary.',
   ],
   notes: [
-    'Verification 2026-11-07: 1.5 kg of water from 20 to 100 °C takes 501.7 kJ (0.139 kWh), 4.6 minutes in a 2 kW kettle at 90 % efficiency. Checked by hand.',
+    'Verification 2026-11-07: 1.5 kg of water from 20 to 100 °C takes 501.7 kJ (0.139 kWh), 4.6 minutes in a 2 kW kettle at 90 % efficiency. Recomputed independently.',
   ],
   sources: [
     'CRC Handbook of Chemistry and Physics, 97th ed., "Heat capacity of the elements at 25 °C" and "Properties of water"',

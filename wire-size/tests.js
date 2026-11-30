@@ -1,5 +1,5 @@
 /**
- * wire-size/tests.js — checks against hand calculations on the NEC Chapter 9 Table 8 resistance basis.
+ * wire-size/tests.js — checks against independent calculations on the NEC Chapter 9 Table 8 resistance basis.
  * Run: node run-tests.js wire-size
  */
 import { calculate } from './calc.js';
@@ -52,6 +52,27 @@ export const tests = [
       assertClose(calculate({ ...base, system: 'ac1' }).outputs.min_area_m2, dc, { rel: 1e-12 }, 'dc = ac1');
       assertClose(calculate({ ...base, system: 'dc', material: 'aluminium' }).outputs.min_area_m2 / dc, (2.8264 * (1 + 0.00403 * 55)) / (1.7241 * (1 + 0.00393 * 55)), { rel: 1e-12 }, 'Al');
       assertClose(calculate({ ...base, system: 'dc', construction: 'solid' }).outputs.min_area_m2, dc / 1.02, { rel: 1e-12 }, 'solid');
+    },
+  },
+  {
+    name: 'Short runs: 150 A DC at 48 V over 1 m passes the drop with 10 AWG but needs 1/0 copper (150 A) for the current; 40 A at 120 V over 3 m needs 8 AWG, not 14 AWG; the 20 A example uses 8 AWG for the drop',
+    source: 'NFPA 70 (2023) Table 310.16, 75 °C column (1/0 Cu 150 A, 8 AWG Cu 50 A, 12 AWG Cu 25 A) and 240.4(D) (14 AWG Cu 15 A, 10 AWG Cu 30 A)',
+    run: () => {
+      const short = calculate({ system: 'dc', voltage_v: 48, current_a: 150, length_m: 1, max_drop: 0.03 });
+      assertEqual(short.outputs.awg, '10 AWG', 'drop size');
+      assertEqual(short.outputs.awg_current, '1/0 AWG', 'current size');
+      assertEqual(short.outputs.awg_use, '1/0 AWG', 'use');
+      assertEqual(short.warnings.some((w) => w.includes('too small to carry the current') && w.includes('1/0 AWG')), true, 'warning');
+      const branch = calculate({ current_a: 40, length_m: 3 });
+      assertEqual(branch.outputs.awg, '14 AWG', 'drop size 40 A');
+      assertEqual(branch.outputs.awg_use, '8 AWG', 'use 40 A');
+      const example = calculate({ current_a: 20, length_m: 100 * FT });
+      assertEqual(example.outputs.awg, '8 AWG', 'example drop size');
+      assertEqual(example.outputs.awg_current, '12 AWG', 'example current size');
+      assertEqual(example.outputs.awg_use, '8 AWG', 'example use');
+      assertEqual(example.warnings.some((w) => w.includes('too small to carry')), false, 'no warning when the drop size carries the current');
+      const al = calculate({ material: 'aluminium', current_a: 14, length_m: 1 });
+      assertEqual(al.outputs.awg_current, '12 AWG', 'aluminium 12 AWG 15 A');
     },
   },
   {

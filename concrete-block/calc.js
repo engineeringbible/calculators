@@ -44,7 +44,7 @@ export const schema = {
     'The waste allowance on blocks covers breakage and cuts; NCMA uses about 5 %.',
   ],
   notes: [
-    'Verification 2026-11-08: a wall 40 ft long and 8 ft high, 8-in units grouted at 48 in: 320 ft² / 0.889 = 360 blocks, 378 with 5 % waste; 22.5 so 23 bags of mortar; grout 320 × 6.1/100 = 19.5 ft³ = 0.723 yd³. Checked by hand.',
+    'Verification 2026-11-08: a wall 40 ft long and 8 ft high, 8-in units grouted at 48 in: 320 ft² / 0.889 = 360 blocks, 378 with 5 % waste; 22.5 so 23 bags of mortar; grout 320 × 6.1/100 = 19.5 ft³ = 0.723 yd³. Recomputed independently.',
     'Grout table transcribed from NCMA (CMHA) TEK 4-2A Table 3 for unit widths 6 to 14 in and spacings 8 to 48 in.',
   ],
   sources: [

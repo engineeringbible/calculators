@@ -6,7 +6,7 @@ import { calculate, tonnesPerCentimetre, freshWaterAllowanceMm, dockWaterAllowan
 import { convert } from '../shared/units.js';
 import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js';
 
-/** Box-shaped barge 100 × 10 × 5 m in salt water: every value can be checked by hand. */
+/** Box-shaped barge 100 × 10 × 5 m in salt water: every value can be recomputed independently. */
 const BOX_BARGE = { lbp_m: 100, beam_m: 10, draft_m: 5, cb: 1, cw: 1, rho_t_m3: 1.025, lcb_m: 50, lcg_m: 50, lcf_m: 50, mctc_t_m_cm: 100 };
 
 export const tests = [
@@ -88,7 +88,7 @@ export const tests = [
   },
   {
     name: 'Default ship 180 × 32 × 10 m, C_B 0.80, C_W 0.88: Δ 47 232 t, TPC 51.96 t/cm, FWA 227 mm',
-    source: 'Hand calculation with the Derrett & Barrass formulas above',
+    source: 'Independent calculation with the Derrett & Barrass formulas above',
     run: () => {
       const { outputs } = calculate({});
       assertClose(outputs.volume_m3, 46080, { rel: 1e-12 }, 'volume');

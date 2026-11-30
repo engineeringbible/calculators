@@ -18,7 +18,7 @@ export const tests = [
   },
   {
     name: 'Cargo ship: V 30 000 m³ → GT 8 686; Vc 16 000 m³, d 8.5 m, D 12 m → NT 4 054',
-    source: 'ITC 1969, Annex I, regulations 3 and 4; hand calculation',
+    source: 'ITC 1969, Annex I, regulations 3 and 4; independent calculation',
     run: () => {
       const o = calculate({ v_m3: 30000, vc_m3: 16000, depth_m: 12, draft_m: 8.5, n1: 0, n2: 0 }).outputs;
       assertClose(o.gt, 8686.273, { abs: 1e-3 }, 'GT');
@@ -29,7 +29,7 @@ export const tests = [
   },
   {
     name: 'Passenger ship: V 60 000 m³, no cargo, 1 500 + 200 passengers: cargo term raised to 0.25 GT, K3 = 3.467, NT = 9 703',
-    source: 'ITC 1969, Annex I, regulation 4(1)(b) and K3 = 1.25 (GT + 10 000)/10 000; hand calculation',
+    source: 'ITC 1969, Annex I, regulation 4(1)(b) and K3 = 1.25 (GT + 10 000)/10 000; independent calculation',
     run: () => {
       const o = calculate({ v_m3: 60000, vc_m3: 0, depth_m: 20, draft_m: 7, n1: 1500, n2: 200 }).outputs;
       assertClose(o.gt, 17733.78, { abs: 0.01 }, 'GT');

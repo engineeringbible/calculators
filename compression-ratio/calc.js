@@ -25,7 +25,7 @@ export const schema = {
     'Chamber and piston volumes are entered in cc (1 cc = 1 mL); measure them with a burette for an accurate ratio.',
   ],
   notes: [
-    'Verification 2026-11-08: bore 4.030 in, stroke 3.480 in, 64 cc chamber, 0.041 in gasket of 4.100 in bore, 0.025 in deck clearance and 5 cc of valve reliefs: swept 727.4 cc, gasket 8.87 cc, deck 5.23 cc, clearance 83.1 cc, CR 9.75:1, eight cylinders 355.1 in³. Checked by hand.',
+    'Verification 2026-11-08: bore 4.030 in, stroke 3.480 in, 64 cc chamber, 0.041 in gasket of 4.100 in bore, 0.025 in deck clearance and 5 cc of valve reliefs: swept 727.4 cc, gasket 8.87 cc, deck 5.23 cc, clearance 83.1 cc, CR 9.75:1, eight cylinders 355.1 in³. Recomputed independently.',
   ],
   sources: [
     'J.B. Heywood, Internal Combustion Engine Fundamentals, McGraw-Hill 1988, Section 2.2 Geometrical properties of reciprocating engines (V_d = π B² L / 4, r_c = (V_d + V_c) / V_c)',

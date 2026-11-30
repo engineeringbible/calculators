@@ -1,5 +1,5 @@
 /**
- * minor-losses/tests.js — checks against the Crane K method by hand.
+ * minor-losses/tests.js — checks against the Crane K method, recomputed independently.
  * Run: node run-tests.js minor-losses
  */
 import { calculate } from './calc.js';

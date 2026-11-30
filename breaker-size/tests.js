@@ -1,5 +1,5 @@
 /**
- * breaker-size/tests.js — checks against the NEC and IEC sizing rules worked by hand.
+ * breaker-size/tests.js — checks against the NEC and IEC sizing rules worked independently.
  * Run: node run-tests.js breaker-size
  */
 import { calculate, NEC_RATINGS, IEC_RATINGS } from './calc.js';

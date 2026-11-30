@@ -20,7 +20,7 @@ export const schema = {
     'The result is the running load; motor starting, inrush and future growth need margin on top when sizing equipment.',
   ],
   notes: [
-    'Verification 2026-11-07: 400 kW at 0.8 power factor needs 500 kVA and 300 kvar, 722 A at 400 V three-phase. Checked by hand.',
+    'Verification 2026-11-07: 400 kW at 0.8 power factor needs 500 kVA and 300 kvar, 722 A at 400 V three-phase. Recomputed independently.',
   ],
   sources: [
     'Hughes, Electrical and Electronic Technology, 12th ed., ch. "Three-phase systems" (power triangle S = P / cos φ)',

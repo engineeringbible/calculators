@@ -24,7 +24,7 @@ export const tests = [
   },
   {
     name: 'Beam relative wind: 25 kn from the starboard beam on heading 090° at 15 kn is √(25² + 15²) = 29.15 kn true from 211.0°; 330° and −30° are the same relative direction',
-    source: 'ISO 15016:2025 C.3–C.4 worked by hand (relative wind = true wind − ship motion)',
+    source: 'ISO 15016:2025 C.3–C.4 worked independently (relative wind = true wind − ship motion)',
     run: () => {
       const beam = calculate({ ...SAME_HEIGHT, heading_deg: 90, sog_kn: 15, relative_dir_deg: 90, relative_speed_kn: 25 }).outputs;
       assertClose(beam.true_speed_za_kn, Math.sqrt(850), { rel: 1e-12 }, 'speed');

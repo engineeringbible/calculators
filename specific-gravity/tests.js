@@ -8,7 +8,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: '35 °API: SG 60/60 °F = 141.5 / 166.5 = 0.84985, 849.01 kg/m³, 7.085 lb/US gal, 34.7 °Bé light',
-    source: 'API MPMS Ch. 11.1 definition of API gravity; Baumé light 140/SG − 130 (ASTM E100); hand calculation',
+    source: 'API MPMS Ch. 11.1 definition of API gravity; Baumé light 140/SG − 130 (ASTM E100); independent calculation',
     run: () => {
       const o = calculate({ given: 'api', api_in: 35 }).outputs;
       assertClose(o.sg60, 0.849850, { abs: 1e-6 }, 'SG');
@@ -49,7 +49,7 @@ export const tests = [
   },
   {
     name: 'Gases: air is 1, methane 0.554, propane 1.522; methane at 15 °C and 1 atm is 0.6785 kg/m³ (ideal gas)',
-    source: 'Gas SG = M / 28.964 (ISO 2533 air); IUPAC 2021 molar masses; ρ = P M / (R T) by hand',
+    source: 'Gas SG = M / 28.964 (ISO 2533 air); IUPAC 2021 molar masses; ρ = P M / (R T), recomputed independently',
     run: () => {
       assertClose(calculate({ fluid: 'gas', molar_mass: 28.9644 }).outputs.sg, 1, { abs: 1e-12 }, 'air');
       assertClose(calculate({ fluid: 'gas', molar_mass: 16.043 }).outputs.sg, 0.5539, { abs: 0.0001 }, 'methane');

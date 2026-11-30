@@ -41,7 +41,7 @@ A 200 m ship (L_WL 205 m, B 32 m, d 10 m) with a fluid GM of 1.5 m steams at 15 
 
 1. Roll period: C = 0.373 + 0.023 × 3.2 − 0.043 × 2.05 = 0.358; T_R = 2 × 0.358 × 32 / √1.5 = 18.7 s. (Conversely, if the ship were observed to roll at 18.7 s, GM = 1.5 m.)
 2. Head seas of 10 s period: λ = 156 m; T_E = 300 / (30 + 15) = 6.7 s. T_E/T_R = 0.36: no roll resonance.
-3. Alter to stern-quartering seas (α = 135°) in a 14 s swell: T_E = 588 / (42 − 10.6) = 18.7 s = T_R. Synchronous rolling: danger. The critical speed on this heading is exactly 15 knots; slowing to 10 knots gives T_E = 17.1 s (ratio 0.91, still caution), altering course to beam seas gives T_E = 14 s (ratio 0.75, clear).
+3. Alter to stern-quartering seas (α = 135°) in a 14 s swell: T_E = 588 / (42 − 10.6) = 18.7 s = T_R. Synchronous rolling: danger. The critical speed on this heading is exactly 15 knots; slowing to 10 knots gives T_E = 16.8 s (ratio 0.90, still caution), altering course to beam seas gives T_E = 14 s (ratio 0.75, clear).
 4. Head seas of 13 s period: T_E = 9.4 s = T_R/2, λ = 263 m = 1.3 L: parametric rolling danger.
 5. Following seas at 26 knots: above 1.8 √200 = 25.5 knots, surf-riding danger; at 22 knots marginal.
 

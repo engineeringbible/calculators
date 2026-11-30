@@ -77,7 +77,7 @@ export const schema = {
     'Mass is density × volume; specific stiffness E/ρ and specific strength f/ρ use the yield strength, or the tensile or characteristic strength where no yield is defined.',
   ],
   notes: [
-    'Verification 2026-11-08: 2 L of 6061-T6 has a mass of 5.40 kg; E/ρ = 68.9 GPa / 2 700 = 25.52 MJ/kg; 276 MPa / 2 700 = 102.2 kJ/kg. S355: E/ρ = 26.75 MJ/kg and 45.2 kJ/kg. Checked by hand.',
+    'Verification 2026-11-08: 2 L of 6061-T6 has a mass of 5.40 kg; E/ρ = 68.9 GPa / 2 700 = 25.52 MJ/kg; 276 MPa / 2 700 = 102.2 kJ/kg. S355: E/ρ = 26.75 MJ/kg and 45.2 kJ/kg. Recomputed independently.',
     'Table provenance: EN 1993-1-1 Table 3.1 S355 fu = 490 MPa for t ≤ 40 mm was confirmed against a published implementation of the table (blueprints, EN 1993-1-1:2005 Table 3.1); EN 1999-1-1 Tables 3.2a/b from a reproduction of the standard; stainless physical data read from the Cleveland-Cliffs 304/304L and 316/316L bulletins (2021); copper and brass from the National Bronze data sheets (k 226 and 70 Btu·ft/(h·ft²·°F), α 9.40 and 11.1 µin/(in·°F), c 0.092 and 0.090 Btu/(lb·°F) converted); titanium from the ASM Aerospace Specification Metals data sheets; glass from the AGC Planibel data sheet (2 500 kg/m³, 70 GPa, 9e-6/K, 720 J/(kg·K)).',
     'Design decision: no melting range, conductivity or expansion is shown for the carbon steels, the EN aluminium alloys, cast iron and timber, because no source read for this page states them for those grades.',
   ],

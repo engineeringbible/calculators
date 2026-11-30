@@ -41,7 +41,7 @@ export const schema = {
     'Moduli are the values of the cited standards and data sheets (steel 210 GPa in Eurocode, 200 GPa in AISC); real values scatter by a few per cent.',
   ],
   notes: [
-    'Verification 2026-11-08: a 20 mm steel rod 2 m long carrying 50 kN (E = 210 GPa): A = 314.16 mm², σ = 159.2 MPa, ε = 7.58 × 10⁻⁴ (0.0758 %), ΔL = 1.516 mm, axial stiffness 32.99 kN/mm. Checked by hand.',
+    'Verification 2026-11-08: a 20 mm steel rod 2 m long carrying 50 kN (E = 210 GPa): A = 314.16 mm², σ = 159.2 MPa, ε = 7.58 × 10⁻⁴ (0.0758 %), ΔL = 1.516 mm, axial stiffness 32.99 kN/mm. Recomputed independently.',
   ],
   sources: [
     'Hibbeler, Mechanics of Materials, 10th ed., ch. 1–4 (normal stress σ = P/A, Hooke\'s law, axial deformation δ = PL/(AE), eq. 4-2)',

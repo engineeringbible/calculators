@@ -183,7 +183,7 @@ export const UNIT_GROUPS = {
       PS: { label: 'PS', name: 'metric horsepower (75 kgf·m/s)', factor: 735.49875 },
       btu_h: { label: 'Btu/h', name: 'Btu (IT) per hour', factor: 0.29307107017 },
       ton_r: { label: 'TR', name: 'ton of refrigeration (12 000 Btu/h)', factor: 12000 * 1055.05585262 / 3600 },
-      kcal_h: { label: 'kcal/h', name: 'kilocalorie per hour', factor: 1.163 },
+      kcal_h: { label: 'kcal/h', name: 'kilocalorie (International Table) per hour', factor: 1.163 },
     },
   },
   energy: {

@@ -20,7 +20,7 @@ export const schema = {
     'For three-phase the voltage is the line-to-line voltage and the load is balanced.',
   ],
   notes: [
-    'Verification 2026-11-07: a 1500 W kettle draws 6.52 A at 230 V and 12.5 A at 120 V; 3 kW three-phase at 400 V and unity power factor is 4.33 A per line. Checked by hand.',
+    'Verification 2026-11-07: a 1500 W kettle draws 6.52 A at 230 V and 12.5 A at 120 V; 3 kW three-phase at 400 V and unity power factor is 4.33 A per line. Recomputed independently.',
   ],
   sources: [
     'Hughes, Electrical and Electronic Technology, 12th ed., ch. 2 (P = V I) and ch. "Three-phase systems" (P = √3 V_L I_L cos φ)',

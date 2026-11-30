@@ -116,7 +116,7 @@ export const schema = {
     'Daylight saving time is not applied automatically: enter the offset in force at departure and at arrival (for example UTC+1 in winter and UTC+2 in summer for Central Europe).',
   ],
   notes: [
-    'Verification 2026-11-08: Yokohama (UTC+9) 2026-11-08 14:00 for 3 400 nmi at 15 kn is 226 h 40 min (9 d 10 h 40 min): UTC 05:00 + 226 h 40 min = 2026-11-17 15:40 UTC, which is 2026-11-17 05:40 at UTC−10. The net clock change is −19 h: eastbound, clocks advanced 5 h and the date repeated once. Checked by hand.',
+    'Verification 2026-11-08: Yokohama (UTC+9) 2026-11-08 14:00 for 3 400 nmi at 15 kn is 226 h 40 min (9 d 10 h 40 min): UTC 05:00 + 226 h 40 min = 2026-11-17 15:40 UTC, which is 2026-11-17 05:40 at UTC−10. The net clock change is −19 h: eastbound, clocks advanced 5 h and the date repeated once. Recomputed independently.',
     'Design decision: dates are computed with the days-from-civil algorithm rather than the JavaScript Date object, which calc.js files may not use; leap years and the Gregorian century rule are tested.',
   ],
   sources: [

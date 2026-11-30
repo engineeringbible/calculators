@@ -56,7 +56,7 @@ export const schema = {
     'Battery current is the AC output power divided by the battery voltage and the inverter efficiency; it is highest at the low-voltage cutoff, which sets the cable and fuse sizes.',
   ],
   notes: [
-    'Verification 2026-11-08: the default list runs 2 360 W and 2 664 VA; the pump\'s 1 600 W surge gives a 3 960 W peak; with 25 % margin 3 330 VA continuous, surge needs 1 980 W at 2×, so 3 500 W; at 24 V and 90 % the battery current is 109 A running and 209 A at the peak with the 21 V cutoff. Checked by hand.',
+    'Verification 2026-11-08: the default list runs 2 360 W and 2 664 VA; the pump\'s 1 600 W surge gives a 3 960 W peak; with 25 % margin 3 330 VA continuous, surge needs 1 980 W at 2×, so 3 500 W; at 24 V and 90 % the battery current is 109 A running and 209 A at the peak with the 21 V cutoff. Recomputed independently.',
   ],
   sources: [
     'Sandia National Laboratories, Stand-Alone Photovoltaic Systems: A Handbook of Recommended Design Practices, SAND87-7023 (inverter sizing for continuous and surge loads)',

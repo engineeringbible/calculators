@@ -77,7 +77,7 @@ export const schema = {
     'Sling angle, hitch type, dynamic loads and wear are not included: use the lifting sling calculator for multi-leg slings and reduce for worn, kinked or corroded rope or chain.',
   ],
   notes: [
-    'Verification 2026-11-08: 20 mm 6×36 IWRC rope of grade 1770 has MBL 0.356 × 20² × 1 770 / 1 000 = 252.0 kN (PFEIFER 6x36WS-WC table: 252 kN); with a ferrule-secured eye (0.9) and factor 5 the SWL is 45.4 kN or 4.63 t. Checked by hand.',
+    'Verification 2026-11-08: 20 mm 6×36 IWRC rope of grade 1770 has MBL 0.356 × 20² × 1 770 / 1 000 = 252.0 kN (PFEIFER 6x36WS-WC table: 252 kN); with a ferrule-secured eye (0.9) and factor 5 the SWL is 45.4 kN or 4.63 t. Recomputed independently.',
     'Verification 2026-11-08: the ILO coefficient is continuous: 10⁴ / (8.85 × 10 + 1 910) = 5.00 at 10 t and 10⁴ / (8.85 × 160 + 1 910) = 3.01 at 160 t.',
     'Design decision: the D/d bending reduction is left to an efficiency input because published efficiency curves differ between rope makers.',
   ],

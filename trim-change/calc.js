@@ -24,8 +24,8 @@ export const schema = {
     'Only the longitudinal effect is calculated; a weight off the centreline also lists the ship, and a weight moved vertically changes GM (see the initial stability calculator).',
   ],
   notes: [
-    'Verification 2026-11-08: L = 150 m, drafts F 7.20 m and A 8.00 m, LCF 72 m from AP, TPC 25 t/cm, MCTC 180 t·m/cm; loading 300 t at 110 m from AP sinks 12.0 cm, trims 63.3 cm by the head and gives A 7.816 m and F 7.649 m; a weight loaded 87 m from AP leaves the aft draft unchanged. Checked by hand.',
-    'Verification 2026-11-08: shifting 120 t forward 45 m on a 126 m ship with MCTC 240 t·m/cm and LCF 60 m from AP trims 22.5 cm by the head: aft −10.7 cm, forward +11.8 cm. Checked by hand (method of Derrett & Barrass, ch. 15).',
+    'Verification 2026-11-08: L = 150 m, drafts F 7.20 m and A 8.00 m, LCF 72 m from AP, TPC 25 t/cm, MCTC 180 t·m/cm; loading 300 t at 110 m from AP sinks 12.0 cm, trims 63.3 cm by the head and gives A 7.816 m and F 7.649 m; a weight loaded 87 m from AP leaves the aft draft unchanged. Recomputed independently.',
+    'Verification 2026-11-08: shifting 120 t forward 45 m on a 126 m ship with MCTC 240 t·m/cm and LCF 60 m from AP trims 22.5 cm by the head: aft −10.7 cm, forward +11.8 cm. Recomputed independently (method of Derrett & Barrass, ch. 15).',
   ],
   sources: [
     'Derrett, D.R. and Barrass, C.B., Ship Stability for Masters and Mates, 7th ed. (Butterworth-Heinemann, 2012), ch. 9 (TPC), ch. 15 (trim: change of trim and the effect of loading, discharging and shifting weights)',

@@ -40,7 +40,7 @@ export const schema = {
     'Pipe and tube use the outside diameter and wall; for standard pipe sizes enter the actual outside diameter (2 in NPS is 60.3 mm), not the nominal size.',
   ],
   notes: [
-    'Verification 2026-11-07: a 20 mm steel round bar weighs 2.466 kg/m, so 14.80 kg for 6 m; 48.3 × 3.2 mm tube 3.56 kg/m, as in EN 10219 tables (3.56 kg/m). Checked by hand.',
+    'Verification 2026-11-07: a 20 mm steel round bar weighs 2.466 kg/m, so 14.80 kg for 6 m; 48.3 × 3.2 mm tube 3.56 kg/m, as in EN 10219 tables (3.56 kg/m). Recomputed independently.',
   ],
   sources: [
     'EN 1993-1-1:2005 §3.2.6 (steel density 7 850 kg/m³); EN 10088-1:2014 Annex (densities of stainless steels)',

@@ -22,7 +22,7 @@ export const schema = {
     'Stray capacitance of the coil and the wiring adds to C and lowers the frequency; at high frequencies it can be several picofarads.',
   ],
   notes: [
-    'Verification 2026-11-08: 10 µH and 100 pF resonate at 5.03 MHz with Z0 = 316 Ω; with 5 Ω series resistance Q = 63.2, the bandwidth is 79.6 kHz and the parallel dynamic resistance 20 kΩ. Checked by hand.',
+    'Verification 2026-11-08: 10 µH and 100 pF resonate at 5.03 MHz with Z0 = 316 Ω; with 5 Ω series resistance Q = 63.2, the bandwidth is 79.6 kHz and the parallel dynamic resistance 20 kΩ. Recomputed independently.',
   ],
   sources: [
     'Hughes, Electrical and Electronic Technology, 12th ed., the chapters on series and parallel resonance (Q factor, bandwidth f0 / Q)',

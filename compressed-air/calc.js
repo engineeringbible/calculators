@@ -61,7 +61,7 @@ export const schema = {
     'Pipe pressure drop is isothermal flow with the Darcy friction factor (Colebrook, roughness 0.046 mm for steel) and Sutherland viscosity; the Atlas Copco/BCAS empirical formula is shown for comparison. Fittings must be added as equivalent length.',
   ],
   notes: [
-    'Verification 2026-11-08: a 1/4 in hole at 100 psig, 14.7 psia and 68 °F leaks 104 cfm of free air (0.0591 kg/s), the published table value; at 18.4 kW per 100 cfm, 8 760 h and 0.10 per kWh it costs 16 764 a year, the CAGI fact sheet figure. Checked by hand.',
+    'Verification 2026-11-08: a 1/4 in hole at 100 psig, 14.7 psia and 68 °F leaks 104 cfm of free air (0.0591 kg/s), the published table value; at 18.4 kW per 100 cfm, 8 760 h and 0.10 per kWh it costs 16 764 a year, the CAGI fact sheet figure. Recomputed independently.',
   ],
   sources: [
     'US DOE, Compressed Air Tip Sheet #3 "Minimize Compressed Air Leaks" (leakage table at coefficient 1, ×0.61 sharp-edged, 18 kW/100 cfm) and CAGI / Compressed Air Challenge Fact Sheet #7 "Compressed Air System Leaks" (rev. 2026)',

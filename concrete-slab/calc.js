@@ -21,7 +21,7 @@ export const schema = {
     'Thickness guidance in the article (4 in for patios and walkways, 5 to 6 in for driveways) is common residential practice; slabs that carry structural loads need an engineer\'s design.',
   ],
   notes: [
-    'Verification 2026-11-07: a 10 × 10 ft slab 4 in thick is 33.3 ft³ = 1.23 yd³, 1.36 yd³ with 10 % waste, 62 bags of 80 lb. Checked by hand.',
+    'Verification 2026-11-07: a 10 × 10 ft slab 4 in thick is 33.3 ft³ = 1.23 yd³, 1.36 yd³ with 10 % waste, 62 bags of 80 lb. Recomputed independently.',
   ],
   sources: [
     'ACI 302.1R-15, Guide to Concrete Floor and Slab Construction (slab thickness and sub-base practice)',

@@ -105,7 +105,7 @@ export const schema = {
     'Self-weight of the members, secondary bending from continuous chords and eccentric connections are not included. Compression members must also be checked for buckling over their length.',
   ],
   notes: [
-    'Verification 2026-11-07: a Pratt truss of 18 m span, 3 m deep, 6 panels, carrying 60 kN: reactions 30 kN; top chord at midspan 45 kN compression (M/H = 135/3 about the bottom middle joint); bottom chord in the middle panels 40 kN tension (M/H = 120/3 about the top joint 6 m in); end diagonal 35.36 kN tension; end post 30 kN compression. Checked by hand by the method of sections.',
+    'Verification 2026-11-07: a Pratt truss of 18 m span, 3 m deep, 6 panels, carrying 60 kN: reactions 30 kN; top chord at midspan 45 kN compression (M/H = 135/3 about the bottom middle joint); bottom chord in the middle panels 40 kN tension (M/H = 120/3 about the top joint 6 m in); end diagonal 35.36 kN tension; end post 30 kN compression. Recomputed independently by the method of sections.',
   ],
   sources: [
     'Hibbeler, R.C., Structural Analysis, 10th ed., ch. 3 (method of joints, determinacy m + r = 2j, common truss forms)',

@@ -1,5 +1,5 @@
 /**
- * consolidation-settlement/tests.js — checks against Terzaghi's time factor table and hand calculations of settlement.
+ * consolidation-settlement/tests.js — checks against Terzaghi's time factor table and independent calculations of settlement.
  * Run: node run-tests.js consolidation-settlement
  */
 import { calculate, degreeOfConsolidation, timeFactor, settlement } from './calc.js';
@@ -28,7 +28,7 @@ export const tests = [
   },
   {
     name: 'Normally consolidated: 4 m, e0 1.1, Cc 0.36, 100 → 150 kPa: S = 0.36 × 4/2.1 × log 1.5 = 120.7 mm',
-    source: 'Hand calculation: S = Cc H/(1 + e0) log(σ\'1/σ\'0) (Das & Sobhan, ch. 11)',
+    source: 'Independent calculation: S = Cc H/(1 + e0) log(σ\'1/σ\'0) (Das & Sobhan, ch. 11)',
     run: () => {
       const o = calculate({ thickness_m: 4, e0: 1.1, cc: 0.36, history: 'nc', s0_pa: 100000, ds_pa: 50000 }).outputs;
       assertClose(o.settlement_m * 1000, (0.36 * 4) / 2.1 * Math.log10(1.5) * 1000, { rel: 1e-12 }, 'S');
@@ -38,7 +38,7 @@ export const tests = [
   },
   {
     name: 'Over-consolidated example: 3 m, e0 0.9, Cc 0.30, Cr 0.05, 80 → 140 kPa past σ\'p 120 kPa: 13.90 + 31.71 = 45.6 mm; staying below σ\'p uses Cr only',
-    source: 'Hand calculation: S = Cr H/(1 + e0) log(σ\'p/σ\'0) + Cc H/(1 + e0) log(σ\'1/σ\'p) (Das & Sobhan, ch. 11)',
+    source: 'Independent calculation: S = Cr H/(1 + e0) log(σ\'p/σ\'0) + Cc H/(1 + e0) log(σ\'1/σ\'p) (Das & Sobhan, ch. 11)',
     run: () => {
       const o = calculate({}).outputs;
       const k = 3 / 1.9;

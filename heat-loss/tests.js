@@ -1,5 +1,5 @@
 /**
- * heat-loss/tests.js — checks against hand calculations of Σ U A ΔT and the ventilation loss.
+ * heat-loss/tests.js — checks against independent calculations of Σ U A ΔT and the ventilation loss.
  * Run: node run-tests.js heat-loss
  */
 import { calculate, parseElements } from './calc.js';

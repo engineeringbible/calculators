@@ -49,7 +49,7 @@ export const schema = {
     'A machine speed limit caps the spindle speed and lowers the actual cutting speed; the feed per tooth or per revolution is kept.',
   ],
   notes: [
-    'Verification 2026-11-08: a 1/2 in four-flute carbide end mill in 1018 steel at 200 sfm runs 1 528 rpm; at 0.003 in per tooth it feeds 18.33 in/min, and a 0.25 in by 0.25 in cut removes 1.146 in³/min. Checked by hand.',
+    'Verification 2026-11-08: a 1/2 in four-flute carbide end mill in 1018 steel at 200 sfm runs 1 528 rpm; at 0.003 in per tooth it feeds 18.33 in/min, and a 0.25 in by 0.25 in cut removes 1.146 in³/min. Recomputed independently.',
     'Table provenance: HSS speeds read from Machinery\'s Handbook 31st ed. Table 1 (1117 at 100–150 HB 130 fpm; 1018 at 125–175 HB 110 fpm; 1045 at 175–225 HB 85 fpm), Table 3 (304 75 fpm, 316 70 fpm at 135–185 HB), Table 4a (Class 30–40 80 fpm), Table 6 (copper alloys group 1, cold drawn, 350 fpm) and Table 8 (wrought aluminium, solution treated and aged, 500 fpm); carbide ranges from harveytool.com General Machining Guidelines (aluminium 2024/6061/7075 800–1500, yellow and high-lead brass 800–1500, 10XX/11XX 100–300, austenitic 304/316 100–250, grey cast iron 100–400 sfm).',
   ],
   sources: [

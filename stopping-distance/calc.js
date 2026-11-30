@@ -36,7 +36,7 @@ export const schema = {
     'The calculation ignores brake response and pressure build-up beyond the reaction time, aerodynamic drag and load transfer; it is a single-vehicle estimate, not an accident reconstruction.',
   ],
   notes: [
-    'Verification 2026-11-08: 60 mph, 2.5 s, 3.4 m/s² on the level: reaction 220.0 ft, braking 347.1 ft, total 567.1 ft (172.9 m); at 45 mph with 11.2 ft/s² it gives 165.0 + 194.5 = 359.5 ft against the Green Book Table 3-1 values 165.4 + 194.4 ≈ 360 ft (the table uses the rounded factor 1.47). Checked by hand.',
+    'Verification 2026-11-08: 60 mph, 2.5 s, 3.4 m/s² on the level: reaction 220.0 ft, braking 347.1 ft, total 567.1 ft (172.9 m); at 45 mph with 11.2 ft/s² it gives 165.0 + 194.5 = 359.5 ft against the Green Book Table 3-1 values 165.4 + 194.4 ≈ 360 ft (the table uses the rounded factor 1.47). Recomputed independently.',
   ],
   sources: [
     'AASHTO, A Policy on Geometric Design of Highways and Streets (Green Book), 7th ed. 2018, Section 3.2.2 Stopping sight distance, Table 3-1 (level roadways) and the braking distance on grades',

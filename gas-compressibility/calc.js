@@ -83,7 +83,7 @@ export const schema = {
     'Density is P M / (Z R T) with M = 28.964 γ for natural gas; Bg is the reservoir volume per standard volume at 60 °F and 14.696 psia.',
   ],
   notes: [
-    'Verification 2026-11-08: a gas of specific gravity 0.65 at 2 000 psia and 200 °F has Tpc = 365.1 °R and ppc = 670.1 psia (Sutton), Tpr = 1.807, ppr = 2.98, and Z = 0.897 by DAK; density 94.95 kg/m³ (5.93 lb/ft³) against 85.20 kg/m³ for an ideal gas. Checked by hand.',
+    'Verification 2026-11-08: a gas of specific gravity 0.65 at 2 000 psia and 200 °F has Tpc = 365.1 °R and ppc = 670.1 psia (Sutton), Tpr = 1.807, ppr = 2.98, and Z = 0.897 by DAK; density 94.95 kg/m³ (5.93 lb/ft³) against 85.20 kg/m³ for an ideal gas. Recomputed independently.',
     'DAK reproduces the Standing–Katz chart readings digitised by Reyes (zFactor package): Tpr 1.3 at ppr 1.5 and 2.5 gives 0.756 and 0.638, Tpr 1.5 0.859 and 0.794, Tpr 2.0 0.956 and 0.941, all within 1 %. Pitzer–Abbott reproduces the n-butane example of Smith, Van Ness and Abbott (510 K, 25 bar: Z = 0.879).',
   ],
   sources: [

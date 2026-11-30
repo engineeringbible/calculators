@@ -25,7 +25,7 @@ export const schema = {
     'Premix bags yield 0.60 ft³ per 80 lb; the weight uses 2 400 kg/m³.',
   ],
   notes: [
-    'Verification 2026-11-07: walls on a 24 × 24 ft square of centrelines give 96 ft; a 16 × 8 in footing is 85.3 ft³ = 3.16 yd³, 3.48 yd³ with 10 % waste. Checked by hand.',
+    'Verification 2026-11-07: walls on a 24 × 24 ft square of centrelines give 96 ft; a 16 × 8 in footing is 85.3 ft³ = 3.16 yd³, 3.48 yd³ with 10 % waste. Recomputed independently.',
   ],
   sources: [
     'International Residential Code (2021), R403.1 and R403.1.1 (minimum footing width 12 in and thickness 6 in)',

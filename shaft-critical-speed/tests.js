@@ -11,26 +11,26 @@ const PSI = 6894.757293168;
 
 export const tests = [
   {
-    name: 'Shigley Example 7-5 influence coefficients (1 in shaft, 31 in span, 30 Mpsi): a11 = 2.061, a12 = 1.734, a22 = 2.472 × 10⁻⁴ in/lbf',
+    name: 'Shigley Example 7-5 influence coefficients (1 in shaft, 31 in span, 30 Mpsi): a11 = 2.061, a12 = 2.224, a22 = 3.534 × 10⁻⁴ in/lbf (gears at 7 in and 20 in)',
     source: "Shigley's Mechanical Engineering Design, 10th ed., Example 7-5 (Table A-9 deflection formulas)",
     run: () => {
       const EI = 30e6 * PSI * (Math.PI / 64) * IN ** 4;
       const unit = IN / LBF;
       assertClose(influence(7 * IN, 7 * IN, 31 * IN, EI) / unit * 1e4, 2.061, { abs: 0.001 }, 'a11');
-      assertClose(influence(7 * IN, 23 * IN, 31 * IN, EI) / unit * 1e4, 1.734, { abs: 0.001 }, 'a12');
-      assertClose(influence(23 * IN, 7 * IN, 31 * IN, EI) / unit * 1e4, 1.734, { abs: 0.001 }, 'a21 (Maxwell reciprocity)');
-      assertClose(influence(23 * IN, 23 * IN, 31 * IN, EI) / unit * 1e4, 2.472, { abs: 0.001 }, 'a22');
+      assertClose(influence(7 * IN, 20 * IN, 31 * IN, EI) / unit * 1e4, 2.224, { abs: 0.001 }, 'a12');
+      assertClose(influence(20 * IN, 7 * IN, 31 * IN, EI) / unit * 1e4, 2.224, { abs: 0.001 }, 'a21 (Maxwell reciprocity)');
+      assertClose(influence(20 * IN, 20 * IN, 31 * IN, EI) / unit * 1e4, 3.534, { abs: 0.001 }, 'a22');
     },
   },
   {
-    name: 'Example 7-5: Rayleigh 143.9 rad/s (1 374 rpm), Dunkerley 136.2 rad/s (1 301 rpm), shaft alone 520.4 rad/s (4 969 rpm), combined 1 325 rpm',
-    source: 'Shigley 10th ed., Example 7-5 data with eqs. 7-22, 7-23 and 7-32 (hand calculation)',
+    name: 'Example 7-5: Rayleigh 124.8 rad/s (1 192 rpm) and Dunkerley 120.4 rad/s (1 149 rpm) as published; shaft alone 520.4 rad/s (4 969 rpm), combined 1 159 rpm',
+    source: 'Shigley 10th ed., Example 7-5 (Rayleigh and Dunkerley results as printed); shaft alone and combined from eqs. 7-22 and 7-32',
     run: () => {
       const o = calculate({}).outputs;
-      assertClose(o.n_rayleigh_rpm, 1374.4, { abs: 0.5 }, 'Rayleigh');
-      assertClose(o.n_dunkerley_rpm, 1300.7, { abs: 0.5 }, 'Dunkerley');
+      assertClose(o.n_rayleigh_rpm * 2 * Math.PI / 60, 124.8, { abs: 0.05 }, 'Rayleigh');
+      assertClose(o.n_dunkerley_rpm * 2 * Math.PI / 60, 120.4, { abs: 0.05 }, 'Dunkerley');
       assertClose(o.n_shaft_rpm, 4969.0, { abs: 0.5 }, 'shaft');
-      assertClose(o.n_crit_rpm, 1324.6, { abs: 0.5 }, 'combined');
+      assertClose(o.n_crit_rpm, 1158.9, { abs: 0.5 }, 'combined');
       assertEqual(o.n_dunkerley_rpm < o.n_rayleigh_rpm, true, 'Dunkerley below Rayleigh');
     },
   },
@@ -60,11 +60,11 @@ export const tests = [
     },
   },
   {
-    name: 'Operating speed near critical warns (1 300 rpm against 1 325 rpm); ratio is reported',
+    name: 'Operating speed near critical warns (1 100 rpm against 1 159 rpm); ratio is reported',
     source: 'Validation contract',
     run: () => {
-      const r = calculate({ n_op_rpm: 1300 });
-      assertClose(r.outputs.speed_ratio, 1300 / r.outputs.n_crit_rpm, { rel: 1e-12 }, 'ratio');
+      const r = calculate({ n_op_rpm: 1100 });
+      assertClose(r.outputs.speed_ratio, 1100 / r.outputs.n_crit_rpm, { rel: 1e-12 }, 'ratio');
       assertEqual(r.warnings.some((w) => w.includes('within 30 %')), true, 'warning');
     },
   },

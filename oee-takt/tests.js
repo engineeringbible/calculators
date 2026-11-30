@@ -28,7 +28,7 @@ export const tests = [
   },
   {
     name: 'Takt: 420 min for 18 000 parts is 1.40 s; 1.337 s per good part meets it; at 20 000 parts (1.26 s) it falls short',
-    source: 'Takt time = available time / demand (hand calculation)',
+    source: 'Takt time = available time / demand (independent calculation)',
     run: () => {
       const o = calculate({}).outputs;
       assertClose(o.takt_s, 1.4, { rel: 1e-12 }, 'takt');

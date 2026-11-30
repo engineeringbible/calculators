@@ -8,7 +8,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: 'Tee 300 × 10 + 100 × 15 on a 600 × 12 plate: A = 117 cm², z̄ = 1 008 450/11 700 = 86.19 mm, I = 16 781 cm⁴, Z = 1947 cm³ at the plate and 697 cm³ at the flange',
-    source: 'Parallel-axis theorem (Roark, Appendix A); hand calculation',
+    source: 'Parallel-axis theorem (Roark, Appendix A); independent calculation',
     run: () => {
       const { outputs } = calculate({});
       const zbar = (7200 * 6 + 3000 * 162 + 1500 * 319.5) / 11700;
@@ -31,7 +31,7 @@ export const tests = [
   },
   {
     name: 'Equal plate and flat bar areas (100 × 10 each): neutral axis at 32.5 mm and I = 235.42 cm⁴',
-    source: 'Hand calculation: (5 + 60)/2 and 8333 + 833 333 + 2 × 1000 × 27.5² mm⁴',
+    source: 'Independent calculation: (5 + 60)/2 and 8333 + 833 333 + 2 × 1000 × 27.5² mm⁴',
     run: () => {
       const { outputs } = calculate({ plate_breadth_mm: 100, plate_thickness_mm: 10, profile: 'flat', web_height_mm: 100, web_thickness_mm: 10 });
       assertClose(outputs.neutral_axis_mm, 32.5, { rel: 1e-12 }, 'neutral axis');

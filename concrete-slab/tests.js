@@ -1,5 +1,5 @@
 /**
- * concrete-slab/tests.js — checks against hand calculations of V = L × W × t and premix yields.
+ * concrete-slab/tests.js — checks against independent calculations of V = L × W × t and premix yields.
  * Run: node run-tests.js concrete-slab
  */
 import { calculate } from './calc.js';

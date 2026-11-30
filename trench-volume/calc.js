@@ -30,7 +30,7 @@ export const schema = {
     'Backfill is the trench volume less the pipe\'s outside volume; compaction may need 10–25 % more loose material than the bank volume it fills.',
   ],
   notes: [
-    'Verification 2026-11-07: a 100 ft trench 2 ft wide and 4 ft deep is 800 ft³ = 29.63 yd³; with 25 % swell 37.04 yd³, four 10 yd³ loads. Checked by hand.',
+    'Verification 2026-11-07: a 100 ft trench 2 ft wide and 4 ft deep is 800 ft³ = 29.63 yd³; with 25 % swell 37.04 yd³, four 10 yd³ loads. Recomputed independently.',
   ],
   sources: [
     'OSHA 29 CFR 1926 Subpart P, Appendix B, Table B-1 (maximum allowable slopes) and 1926.652(a)(1) (excavations under 5 ft)',

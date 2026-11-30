@@ -73,7 +73,8 @@ export function validateValues(schema, raw) {
   const ignored = [];
   const byId = Object.fromEntries(schema.inputs.map((i) => [i.id, i]));
   for (const [id, value] of Object.entries(raw || {})) {
-    const spec = byId[id];
+    // Own properties only: an id such as "constructor" or "__proto__" from a crafted link must not find Object.prototype.
+    const spec = Object.hasOwn(byId, id) ? byId[id] : undefined;
     if (!spec) { ignored.push(id); continue; }
     if (spec.type === 'select') {
       if (selectOptionValues(spec).includes(String(value))) inputs[id] = String(value);
@@ -145,8 +146,8 @@ export function decodeState(schema, hash) {
     if (key.startsWith('i.')) rawInputs[key.slice(2)] = value;
     else if (key.startsWith('u.')) {
       const id = key.slice(2);
-      const spec = unitSpecs[id];
-      if (spec && getGroup(spec.group).units[value]) out.units[id] = value;
+      const spec = Object.hasOwn(unitSpecs, id) ? unitSpecs[id] : undefined;
+      if (spec && Object.hasOwn(getGroup(spec.group).units, value)) out.units[id] = value;
       else out.ignored.push(key);
     } else out.ignored.push(key);
   }

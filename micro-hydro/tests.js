@@ -19,7 +19,7 @@ export const tests = [
   },
   {
     name: '50 L/s, 200 m of 200 mm plastic pipe: v 1.592 m/s, Re 243 500, f 0.0151, loss 1.95 m, net 38.05 m, 11.19 kW at 60 %',
-    source: 'Hand calculation: Darcy–Weisbach with the Colebrook friction factor (Haaland gives 0.0150, within 1 %)',
+    source: 'Independent calculation: Darcy–Weisbach with the Colebrook friction factor (Haaland gives 0.0150, within 1 %)',
     run: () => {
       const o = calculate({}).outputs;
       assertClose(o.velocity_m_s, 1.59155, { abs: 1e-5 }, 'v');
@@ -32,7 +32,7 @@ export const tests = [
   },
   {
     name: 'Hazen–Williams with C = 150 gives 1.97 m for the same pipe, within 1 % of Darcy–Weisbach; 100 L/s in 300 mm, 1 km, C 130 loses 6.42 m',
-    source: 'Hazen–Williams SI form h_f = 10.67 L Q^1.852 / (C^1.852 D^4.8704), hand calculation',
+    source: 'Hazen–Williams SI form h_f = 10.67 L Q^1.852 / (C^1.852 D^4.8704), independent calculation',
     run: () => {
       const hw = calculate({ loss_mode: 'hw', hw_c: 150 }).outputs.friction_loss_m;
       assertClose(hw, 1.9671, { abs: 0.001 }, 'HW');

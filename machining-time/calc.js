@@ -23,7 +23,7 @@ export const schema = {
     'In milling the travel is the path length of the cutter centre; for a face mill to clear the part completely the overtravel must include the cutter diameter.',
   ],
   notes: [
-    'Verification 2026-11-08: turning 100 mm plus 3 mm of approach at 0.2 mm/rev and 1 000 rpm takes 0.515 min a pass; two passes are 1.03 min, and 50 parts with 30 min set-up and 0.5 min handling each take 106.5 min. Checked by hand.',
+    'Verification 2026-11-08: turning 100 mm plus 3 mm of approach at 0.2 mm/rev and 1 000 rpm takes 0.515 min a pass; two passes are 1.03 min, and 50 parts with 30 min set-up and 0.5 min handling each take 106.5 min. Recomputed independently.',
   ],
   sources: [
     'Groover, M. P., Fundamentals of Modern Manufacturing, Wiley, chapter on machining operations: T_m = L / f_r with f_r = N f (turning, drilling) and T_m = (L + A) / f_r with f_r = N n_t f (milling)',

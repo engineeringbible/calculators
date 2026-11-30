@@ -39,7 +39,7 @@ export const schema = {
     'The regime bands (subsonic below 0.8, transonic 0.8 to 1.2, supersonic to 5, hypersonic beyond) are the usual aerodynamic classification.',
   ],
   notes: [
-    'Verification 2026-11-08: ISA sea level (15 °C) a = 340.29 m/s = 761.2 mph = 661.5 kn; 500 mph at 35 000 ft (ISA −54.3 °C, a = 663.3 mph) is Mach 0.754; total temperature −29.5 °C. Checked by hand.',
+    'Verification 2026-11-08: ISA sea level (15 °C) a = 340.29 m/s = 761.2 mph = 661.5 kn; 500 mph at 35 000 ft (ISA −54.3 °C, a = 663.3 mph) is Mach 0.754; total temperature −29.5 °C. Recomputed independently.',
   ],
   sources: [
     'ICAO Doc 7488/3, Manual of the ICAO Standard Atmosphere, 3rd ed. 1993 (a0 = 340.294 m/s at 288.15 K; γ = 1.4; R = 287.05287 J/(kg·K); temperature profile)',

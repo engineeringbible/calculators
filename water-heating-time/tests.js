@@ -12,7 +12,7 @@ const F = (f) => (f - 32) / 1.8;
 export const tests = [
   {
     name: 'Recovery at 90 °F rise: 4.5 kW element 20.5 gal/h; 40 000 Btu/h gas at 76 % 40.5 gal/h',
-    source: 'Water heater recovery rule gph = Btu/h × η / (8.34 lb/gal × 1 Btu/(lb·°F) × ΔT) (ASHRAE HVAC Applications, Service Water Heating); hand calculation',
+    source: 'Water heater recovery rule gph = Btu/h × η / (8.34 lb/gal × 1 Btu/(lb·°F) × ΔT) (ASHRAE HVAC Applications, Service Water Heating); independent calculation',
     run: () => {
       const e = calculate({ heater: 'electric', power_w: 4500, eff_electric: 1, rise_k: 50 }).outputs;
       assertClose(e.recovery_gph, (4500 * 3.412142) / (8.337 * 90), { rel: 0.001 }, 'electric gph');
@@ -24,7 +24,7 @@ export const tests = [
   },
   {
     name: 'No standing loss: 50 US gal from 50 to 120 °F with 4.5 kW takes m c ΔT / P = 30.78 MJ / 4.5 kW = 114.0 min',
-    source: 'Q = m c ΔT; t = Q / P (hand calculation)',
+    source: 'Q = m c ΔT; t = Q / P (independent calculation)',
     run: () => {
       const o = calculate({ volume_m3: 50 * GAL, t_start_c: F(50), t_target_c: F(120), power_w: 4500, eff_electric: 1, ua_w_k: 0 }).outputs;
       const q = 999 * 50 * GAL * 4186 * (70 / 1.8);
@@ -52,7 +52,7 @@ export const tests = [
   },
   {
     name: 'A heat pump with COP 3 heats three times as fast and draws a third of the energy of the same electrical input as an element',
-    source: 'P_heat = COP × P_electric (hand calculation)',
+    source: 'P_heat = COP × P_electric (independent calculation)',
     run: () => {
       const base = { power_w: 1500, ua_w_k: 0, volume_m3: 0.2 };
       const el = calculate({ ...base, heater: 'electric', eff_electric: 1 }).outputs;

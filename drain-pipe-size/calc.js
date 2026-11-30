@@ -42,7 +42,7 @@ export const schema = {
     'This page sizes the pipe hydraulically. Building drains are sized by plumbing-code drainage fixture unit tables, which are not reproduced here.',
   ],
   notes: [
-    'Verification 2026-11-08: an 8 in pipe at 0.40 % with n = 0.013 carries 0.764 ft³/s (343 US gpm) at 2.19 ft/s flowing full, meeting the Ten States 2 ft/s rule that sets 0.40 % as the minimum slope for 8 in. A design flow of 150 gpm runs 0.46 of the diameter deep at 2.12 ft/s; 6 in is the smallest US size that carries it full. Checked by hand.',
+    'Verification 2026-11-08: an 8 in pipe at 0.40 % with n = 0.013 carries 0.764 ft³/s (343 US gpm) at 2.19 ft/s flowing full, meeting the Ten States 2 ft/s rule that sets 0.40 % as the minimum slope for 8 in. A design flow of 150 gpm runs 0.46 of the diameter deep at 2.12 ft/s; 6 in is the smallest US size that carries it full. Recomputed independently.',
   ],
   sources: [
     'Great Lakes–Upper Mississippi River Board (Ten States Standards), Recommended Standards for Wastewater Facilities (2014), §33.41 minimum slopes for 2.0 ft/s flowing full with n = 0.013',

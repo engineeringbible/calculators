@@ -8,7 +8,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: '2 : 1 drive, 17 and 34 teeth, C = 25 pitches: L/p = 50 + 25.5 + 0.293 = 75.79 → 76 pitches; actual C = 25.104 pitches',
-    source: "Shigley's Mechanical Engineering Design, 10th ed., eqs. 17-27 and 17-28 (hand calculation with the data of the §17-5 design example)",
+    source: "Shigley's Mechanical Engineering Design, 10th ed., eqs. 17-27 and 17-28 (independent calculation with the data of the §17-5 design example)",
     run: () => {
       assertClose(lengthPitches(25, 17, 34), 75.7928, { abs: 1e-4 }, 'L/p');
       assertClose(centrePitches(76, 17, 34), 25.1042, { abs: 1e-4 }, 'C/p');
@@ -19,7 +19,7 @@ export const tests = [
   },
   {
     name: 'Pitch diameter D = p / sin(180°/N): 1/2 in chain, 17 teeth = 2.721 in; 51 teeth = 8.122 in',
-    source: 'Shigley eq. 17-25 (hand calculation)',
+    source: 'Shigley eq. 17-25 (independent calculation)',
     run: () => {
       assertClose(pitchDiameter(0.5, 17), 2.7211, { abs: 1e-4 }, 'D17');
       assertClose(pitchDiameter(0.5, 51), 8.1220, { abs: 1e-4 }, 'D51');
@@ -27,7 +27,7 @@ export const tests = [
   },
   {
     name: 'No. 40, 17/51 teeth, 900 rpm, 500 mm: 300 rpm, 3.2385 m/s, 113.48 → 114 pitches (1 447.8 mm), C = 503.31 mm',
-    source: 'Shigley eqs. 17-25 to 17-28 (hand calculation)',
+    source: 'Shigley eqs. 17-25 to 17-28 (independent calculation)',
     run: () => {
       const o = calculate({ chain: '40', n1_teeth: 17, n2_teeth: 51, speed_rpm: 900, c_m: 0.5 }).outputs;
       assertClose(o.n2_rpm, 300, { rel: 1e-12 }, 'n2');

@@ -79,8 +79,8 @@ Because an interval has no offset: a rise of 10 °C is a rise of 18 °F. Only te
 **How do I convert fuel consumption units?**
 Specific fuel consumption (g/kWh, lb/hp·h, g/MJ) is its own quantity in the list. Daily consumption in t/day and kg/h is under mass flow.
 
-**Can I add a unit?**
-Yes: add it to the group in shared/units.js with its exact factor and it appears here and in every calculator automatically. Run `node run-tests.js unit-converter` to confirm the round-trip test still passes.
+**What if the unit I need is missing?**
+Write to contact@engineeringbible.com with the unit and its definition. Every unit here is defined by an exact factor to the SI unit, so a new one can be added once its definition is clear.
 
 **Why is pressure the same group as stress?**
 Both are force per area; MPa = N/mm² is the usual stress unit and is listed alongside bar, psi and atm.

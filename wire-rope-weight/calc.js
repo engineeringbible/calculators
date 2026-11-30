@@ -49,8 +49,8 @@ export const schema = {
     'The minimum breaking force is K d² R_r / 1 000 kN by EN 12385-4. The share of it taken by the rope\'s own weight is for the given length hanging straight down; it ignores sheaves, drums and dynamic loads.',
   ],
   notes: [
-    'Verification 2026-11-20: 20 mm 6×36 IWRC rope has W = 0.409, so 0.409 × 20² / 100 = 1.636 kg/m and 163.6 kg per 100 m (catalogue table: 164 kg); its MBL in grade 1770 is 0.356 × 400 × 1 770 / 1 000 = 252.0 kN (catalogue: 252 kN). Checked by hand.',
-    'Verification 2026-11-20: a 500 kg net coil of 16 mm 6×19 IWRC rope (1.024 kg/m) holds 500 / 1.024 = 488.3 m. Checked by hand.',
+    'Verification 2026-11-20: 20 mm 6×36 IWRC rope has W = 0.409, so 0.409 × 20² / 100 = 1.636 kg/m and 163.6 kg per 100 m (catalogue table: 164 kg); its MBL in grade 1770 is 0.356 × 400 × 1 770 / 1 000 = 252.0 kN (catalogue: 252 kN). Recomputed independently.',
+    'Verification 2026-11-20: a 500 kg net coil of 16 mm 6×19 IWRC rope (1.024 kg/m) holds 500 / 1.024 = 488.3 m. Recomputed independently.',
     'Design decision: the rope grade is offered for every construction, though makers do not stock every grade in every construction; the mass does not depend on the grade.',
   ],
   sources: [

@@ -1,5 +1,5 @@
 /**
- * concrete-column/tests.js — checks against hand calculations for post holes and round columns.
+ * concrete-column/tests.js — checks against independent calculations for post holes and round columns.
  * Run: node run-tests.js concrete-column
  */
 import { calculate } from './calc.js';

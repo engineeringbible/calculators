@@ -21,7 +21,7 @@ export const schema = {
     'Premix bags yield 0.60 ft³ per 80 lb; the weight uses 2 400 kg/m³ and counts only the concrete.',
   ],
   notes: [
-    'Verification 2026-11-07: a 12 in hole 36 in deep around a 4 × 4 post (3.5 in actual) holds 2.10 ft³, 3.5 bags of 80 lb; ten holes with 10 % waste need 39 bags. Checked by hand.',
+    'Verification 2026-11-07: a 12 in hole 36 in deep around a 4 × 4 post (3.5 in actual) holds 2.10 ft³, 3.5 bags of 80 lb; ten holes with 10 % waste need 39 bags. Recomputed independently.',
   ],
   sources: [
     'International Residential Code (2021), R507.3 (deck footings) and R403.1.4 (footing depth below frost)',

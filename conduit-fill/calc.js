@@ -37,7 +37,8 @@ export const WIRES = {
 };
 
 const wireLabel = (w) => (Number(w) >= 250 ? `${w} kcmil` : `${w} AWG`);
-const wireOptions = Object.keys(WIRES).map((w) => ({ value: w, label: wireLabel(w) }));
+// Smallest to largest by area: Object.keys() would put the integer-like keys (1, 2, …, 250, 500) before 1/0 to 4/0.
+const wireOptions = Object.keys(WIRES).sort((a, b) => WIRES[a][1] - WIRES[b][1]).map((w) => ({ value: w, label: wireLabel(w) }));
 const sizeOptions = TRADE_SIZES.map(([s, m]) => ({ value: s, label: `${s} in (metric ${m})` }));
 
 /** NEC Chapter 9 Table 1 and Note 4. */

@@ -97,7 +97,7 @@ export const schema = {
     'The liquid is pure. Dissolved salts lower the vapour pressure, and a mixture follows Raoult\'s law only roughly; this page does not treat mixtures.',
   ],
   notes: [
-    'Verification 2026-11-08: ethanol at 50 °C: log10 P = 5.24677 − 1598.673 / (323.15 − 46.424) = −0.5303, P = 29.49 kPa; the same constants give a normal boiling point of 351.45 K (78.3 °C), against 351.44 K in the NIST WebBook. Checked by hand.',
+    'Verification 2026-11-08: ethanol at 50 °C: log10 P = 5.24677 − 1598.673 / (323.15 − 46.424) = −0.5303, P = 29.49 kPa; the same constants give a normal boiling point of 351.45 K (78.3 °C), against 351.44 K in the NIST WebBook. Recomputed independently.',
     'Water against IAPWS-IF97: within 0.11 % from 0 to 100 °C (Bridgeman and Aldrich ranges) and 1.3 % from 100 to 374 °C (DDB). Ethanol and methanol ranges above their normal boiling points on the NIST page (Ambrose et al. 1975) are 6 to 8 % below the NIST equation of state and are not used; nor is the low-temperature n-heptane range (up to 5 % off).',
   ],
   sources: [

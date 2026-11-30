@@ -1,5 +1,5 @@
 /**
- * solar-panel/tests.js — checks against hand calculations of the PVWatts-style energy balance.
+ * solar-panel/tests.js — checks against independent calculations of the PVWatts-style energy balance.
  * Run: node run-tests.js solar-panel
  */
 import { calculate } from './calc.js';

@@ -151,7 +151,7 @@ export const schema = {
     'Northings in the southern hemisphere carry the 10 000 000 m false northing; eastings carry the 500 000 m false easting.',
   ],
   notes: [
-    'Verification 2026-11-08: 48.8582° N, 2.2945° E (Eiffel Tower) gives zone 31U, E 448 251.795 m, N 5 411 932.678 m, as in the Veness geodesy library example; 38N 444 500 3 688 500 gives 33.33424° N, 44.40363° E as in the GeoConvert manual. Fourteen points agree with the exact transverse Mercator (pygeodesy 26.10, elliptic-function method) within 0.01 mm. Checked by hand.',
+    'Verification 2026-11-08: 48.8582° N, 2.2945° E (Eiffel Tower) gives zone 31U, E 448 251.795 m, N 5 411 932.678 m, as in the Veness geodesy library example; 38N 444 500 3 688 500 gives 33.33424° N, 44.40363° E as in the GeoConvert manual. Fourteen points agree with the exact transverse Mercator (pygeodesy 26.10, elliptic-function method) within 0.01 mm. Recomputed independently.',
   ],
   sources: [
     'Karney, C.F.F. (2011), "Transverse Mercator with an accuracy of a few nanometers", Journal of Geodesy 85(8), 475–485 (sixth-order Krüger series, conformal latitude, convergence and scale)',

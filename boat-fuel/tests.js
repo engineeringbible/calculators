@@ -10,7 +10,7 @@ const HP = 745.69987158227;
 export const tests = [
   {
     name: '200 hp diesel at 70 % power: 104.4 kW × 225 g/kWh = 23.49 kg/h = 27.96 L/h = 7.39 US gal/h',
-    source: 'Fuel flow = P × SFC / ρ (Heywood §2.9); SFC 225 g/kWh within the Volvo Penta D4 data (220–232 g/kWh); hand calculation',
+    source: 'Fuel flow = P × SFC / ρ (Heywood §2.9); SFC 225 g/kWh within the Volvo Penta D4 data (220–232 g/kWh); independent calculation',
     run: () => {
       const o = calculate({ fuel: 'diesel', power_w: 200 * HP, load_basis: 'power', load_frac: 0.7 }).outputs;
       assertClose(o.power_used_w, 104397.98, { abs: 0.1 }, 'power');
@@ -21,7 +21,7 @@ export const tests = [
   },
   {
     name: 'Range: 400 L with 20 % reserve at 27.96 L/h lasts 11.44 h, 228.9 nmi at 20 kn; 1.80 per litre costs 50.33 per hour',
-    source: 'Endurance = usable fuel / flow, range = endurance × speed; hand calculation',
+    source: 'Endurance = usable fuel / flow, range = endurance × speed; independent calculation',
     run: () => {
       const o = calculate({}).outputs;
       assertClose(o.usable_m3, 0.32, { rel: 1e-12 }, 'usable');
@@ -42,7 +42,7 @@ export const tests = [
   },
   {
     name: 'Petrol: 150 hp at full power, 300 g/kWh and 0.745 kg/L burns 45.04 L/h (11.90 US gal/h); a 40 nmi trip at 35 kn uses 51.5 L',
-    source: 'Fuel flow = P × SFC / ρ; hand calculation',
+    source: 'Fuel flow = P × SFC / ρ; independent calculation',
     run: () => {
       const o = calculate({ fuel: 'petrol', power_w: 150 * HP, load_frac: 1, speed_kn: 35, trip_nmi: 40 }).outputs;
       assertClose(o.fuel_l_h, 45.0423, { abs: 1e-3 }, 'L/h');
@@ -52,7 +52,7 @@ export const tests = [
   },
   {
     name: 'Measured flow of 25 L/h at 8 kn: 3.125 L/nmi; with a 200 L tank and no reserve, 8 h and 64 nmi',
-    source: 'Hand calculation',
+    source: 'Independent calculation',
     run: () => {
       const o = calculate({ basis: 'flow', flow_l_h: 25, speed_kn: 8, tank_m3: 0.2, reserve_frac: 0 }).outputs;
       assertEqual(o.power_used_w, null, 'no power');

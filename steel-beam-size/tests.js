@@ -36,7 +36,7 @@ export const tests = [
   },
   {
     name: 'Worked example: 20 ft, 400 + 800 lb/ft plus self-weight, LRFD, A992: W14x22, M_u 89 320 lbf·ft, φM_n 124 500, φV_n 94.5 kip, δ_L 0.50 in ≤ 0.67 in',
-    source: 'Hand calculation: w_u = 1.2 × 422 + 1.6 × 800 = 1 786.4 lb/ft, M_u = w_u L²/8; φM_n = 0.9 × 50 × 33.2 / 12; φV_n = 0.6 × 50 × 13.7 × 0.23 (AISC G2.1(a))',
+    source: 'Independent calculation: w_u = 1.2 × 422 + 1.6 × 800 = 1 786.4 lb/ft, M_u = w_u L²/8; φM_n = 0.9 × 50 × 33.2 / 12; φV_n = 0.6 × 50 × 13.7 × 0.23 (AISC G2.1(a))',
     run: () => {
       const o = calculate({}).outputs;
       assertEqual(o.section, 'W14x22', 'section');
@@ -49,7 +49,7 @@ export const tests = [
   },
   {
     name: 'AISC G2.1: W12x14 (h/t_w 54.3 > 2.24√(E/F_y) = 53.9) takes φ_v = 0.90, φV_n = 64.3 kip; W14x22 (53.3) takes φ_v = 1.00; A36 makes W8x10 compact (b_f/2t_f 9.61 ≤ 10.8) but A992 does not (> 9.15)',
-    source: 'ANSI/AISC 360-22 G2.1(a) and (b), Table B4.1b case 10: λ_p = 0.38√(E/F_y); hand calculation 0.9 × 0.6 × 50 × 11.9 × 0.20',
+    source: 'ANSI/AISC 360-22 G2.1(a) and (b), Table B4.1b case 10: λ_p = 0.38√(E/F_y); independent calculation 0.9 × 0.6 × 50 × 11.9 × 0.20',
     run: () => {
       const c = checkSection(find('w', 'W12x14'), prep({ wL: 1000 }));
       assertClose(c.vCap / KIP, 0.9 * 0.6 * 50 * 11.9 * 0.2, { rel: 1e-9 }, 'W12x14 φV_n');

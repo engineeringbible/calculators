@@ -24,7 +24,7 @@ export const tests = [
   },
   {
     name: 'US punching: 1 in hole in 1/4 in steel of 60 ksi UTS, τ = 0.75 × 60 = 45 ksi: π × 1 × 0.25 × 45 000 = 35 343 lbf = 17.67 US tons',
-    source: 'F = L t τ with τ ≈ 0.75 UTS for wrought steel (Deutschman et al.) (hand calculation)',
+    source: 'F = L t τ with τ ≈ 0.75 UTS for wrought steel (Deutschman et al.) (independent calculation)',
     run: () => {
       const o = calculate({ strip: 0, margin: 0 }).outputs;
       assertClose(o.punch_n / 4.4482216152605, 35342.9, { abs: 0.1 }, 'lbf');

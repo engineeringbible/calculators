@@ -33,7 +33,7 @@ export const schema = {
     'Pipe roughness, plate edge sharpness, bending of the plate and upstream disturbances are assumed within the standard\'s limits; drain holes, wet gas and pulsating flow are excluded.',
   ],
   notes: [
-    'Verification 2026-10-30: the Reader-Harris/Gallagher equation was transcribed term by term against the HydrauCalc reproduction of ISO 5167-2:2003 eq. 4; the flange-tap case D 102.26 mm, d 51.13 mm, water 998.2 kg/m³ / 1.002 mPa·s, Δp 250 mbar converges to Re_D 112 800, C 0.6059, 9.078 kg/s (32.74 m³/h), the published calculator result; the gas expansibility for β 0.5, p₂/p₁ 0.9, κ 1.4 is 0.9731 by hand.',
+    'Verification 2026-10-30: the Reader-Harris/Gallagher equation was transcribed term by term against the HydrauCalc reproduction of ISO 5167-2:2003 eq. 4; the flange-tap case D 102.26 mm, d 51.13 mm, water 998.2 kg/m³ / 1.002 mPa·s, Δp 250 mbar converges to Re_D 112 800, C 0.6059, 9.078 kg/s (32.74 m³/h), the published calculator result; the gas expansibility for β 0.5, p₂/p₁ 0.9, κ 1.4 is 0.9731, recomputed independently.',
     'Design decision: three orifice tapping arrangements and three Venturi types are offered through one device select; the ISA 1932 and long-radius nozzles of ISO 5167-3 are not included.',
     'Design decision: mode "Δp from flow" is included because transmitter ranging needs it; it accepts mass or volume flow.',
   ],

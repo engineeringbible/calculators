@@ -25,7 +25,7 @@ export const schema = {
     'The speedometer is assumed to read correctly with the tire diameter it was calibrated for; it counts wheel or output-shaft revolutions, so it reads high with a smaller tire and low with a larger one.',
   ],
   notes: [
-    'Verification 2026-11-08: 3 000 rpm, 1.00 gear, 3.73 final drive, 28 in tire: 67.0 mph (3 000 × 28 / (3.73 × 336.13)); 720.3 tire revolutions per mile; with the speedometer calibrated for a 26 in tire it reads 62.2 mph, −7.1 %. Checked by hand.',
+    'Verification 2026-11-08: 3 000 rpm, 1.00 gear, 3.73 final drive, 28 in tire: 67.0 mph (3 000 × 28 / (3.73 × 336.13)); 720.3 tire revolutions per mile; with the speedometer calibrated for a 26 in tire it reads 62.2 mph, −7.1 %. Recomputed independently.',
   ],
   sources: [
     'T.D. Gillespie, Fundamentals of Vehicle Dynamics, SAE 1992, Chapter 2 Acceleration performance (road speed from engine speed, overall gear ratio and tire radius)',

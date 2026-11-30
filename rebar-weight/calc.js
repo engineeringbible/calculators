@@ -47,7 +47,7 @@ export const schema = {
     'The spacing and bar size come from the structural design; this page estimates quantities only.',
   ],
   notes: [
-    'Verification 2026-11-07: a 20 × 20 ft slab with #4 at 12 in each way and 3 in cover takes 20 + 20 bars of 19.5 ft, 780 ft and 521 lb; 12 mm bars weigh 0.888 kg/m. Checked by hand.',
+    'Verification 2026-11-07: a 20 × 20 ft slab with #4 at 12 in each way and 3 in cover takes 20 + 20 bars of 19.5 ft, 780 ft and 521 lb; 12 mm bars weigh 0.888 kg/m. Recomputed independently.',
   ],
   sources: [
     'ASTM A615/A615M-22, Deformed and Plain Carbon-Steel Bars for Concrete Reinforcement, Table 1 (nominal dimensions and unit weights)',
@@ -72,7 +72,7 @@ export const schema = {
     { id: 'bars', label: 'Number of bars', group: 'dimensionless', unit: 'none', decimals: 0 },
     { id: 'total_length_m', label: 'Total bar length with allowance', group: 'length', unit: 'm', display: 'ft' },
     { id: 'total_kg', label: 'Total weight', group: 'mass', unit: 'kg', display: 'lb' },
-    { id: 'as_m2_m', label: 'Steel area per foot or metre of width (each way, per layer)', group: 'dimensionless', unit: 'none', decimals: 1 },
+    { id: 'as_m2_m', label: 'Steel area per width, each way per layer (in²/ft for # bars, mm²/m for metric bars)', group: 'dimensionless', unit: 'none', decimals: 1 },
   ],
   example: {
     inputs: { bar: '#4', mode: 'grid', length_m: [20, 'ft'], width_m: [20, 'ft'], spacing_m: [12, 'in'], cover_m: [3, 'in'], layers: 1, laps: [0, 'pct'] },

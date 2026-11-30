@@ -41,7 +41,7 @@ export const schema = {
     'The Kirkbride equation places the feed so that the rectifying and stripping sections have N_R and N_S stages; the feed stage is the first stage below N_R, counted from the top.',
   ],
   notes: [
-    'Verification 2026-11-08: α = 2.5, z = 0.5, x_D = 0.95, x_B = 0.05, saturated liquid feed, R = 1.3 R_min: N_min = 6.43, R_min = 1.10, R = 1.43, X = 0.136, Y = 0.518, N = 14.4 including the reboiler, N_R = N_S = 7.2, feed on stage 8. Checked by hand.',
+    'Verification 2026-11-08: α = 2.5, z = 0.5, x_D = 0.95, x_B = 0.05, saturated liquid feed, R = 1.3 R_min: N_min = 6.43, R_min = 1.10, R = 1.43, X = 0.136, Y = 0.518, N = 14.4 including the reboiler, N_R = N_S = 7.2, feed on stage 8. Recomputed independently.',
   ],
   sources: [
     'J. D. Seader, E. J. Henley & D. K. Roper, Separation Process Principles, 3rd ed., Ch. 9 (Fenske eq., Underwood eqs., Gilliland correlation with the Molokanov equation, Kirkbride equation)',

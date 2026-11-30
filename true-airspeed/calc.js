@@ -48,7 +48,7 @@ export const schema = {
     'Ground speed is the true airspeed minus the head-wind component along the track (a tail wind is negative); the wind correction angle of a crosswind is not included.',
   ],
   notes: [
-    'Verification 2026-11-08: CAS 150 kn at 8 000 ft pressure altitude and 0 °C: Mach 0.2625, TAS 169.1 kn, EAS 149.7 kn; with a 20 kn head wind ground speed 149.1 kn; the 2 % per 1 000 ft rule gives 174.0 kn. Checked by hand.',
+    'Verification 2026-11-08: CAS 150 kn at 8 000 ft pressure altitude and 0 °C: Mach 0.2625, TAS 169.1 kn, EAS 149.7 kn; with a 20 kn head wind ground speed 149.1 kn; the 2 % per 1 000 ft rule gives 174.0 kn. Recomputed independently.',
   ],
   sources: [
     'ICAO Doc 7488/3, Manual of the ICAO Standard Atmosphere, 3rd ed. 1993 (p0 = 101 325 Pa, T0 = 288.15 K, a0 = 340.294 m/s, γ = 1.4, R = 287.05287 J/(kg·K))',

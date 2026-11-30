@@ -37,7 +37,7 @@ export const schema = {
     'The margin sizes the press above the calculated load for tool wear, material variation and thickness tolerance.',
   ],
   notes: [
-    'Verification 2026-11-08: a 20 mm hole in 3 mm steel with 300 MPa shear strength needs π × 20 × 3 × 300 = 56.55 kN (5.77 tf, as in Durma\'s example); with 10 % stripping and a 20 % margin the press should have 74.64 kN. A 1/4 in plate on a 2 in V-die needs 575 × 0.0625 / 2 = 17.97 tons per foot. Checked by hand.',
+    'Verification 2026-11-08: a 20 mm hole in 3 mm steel with 300 MPa shear strength needs π × 20 × 3 × 300 = 56.55 kN (5.77 tf, as in Durma\'s example); with 10 % stripping and a 20 % margin the press should have 74.64 kN. A 1/4 in plate on a 2 in V-die needs 575 × 0.0625 / 2 = 17.97 tons per foot. Recomputed independently.',
   ],
   sources: [
     'Durma (press maker), How to calculate punching force: F = L × t × τ, worked example 20 mm hole in 3 mm steel at 300 MPa = 56 547 N',

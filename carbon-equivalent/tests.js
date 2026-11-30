@@ -10,7 +10,7 @@ const ZERO = { c: 0, mn: 0, si: 0, cr: 0, mo: 0, v: 0, ni: 0, cu: 0, b: 0, nb: 0
 export const tests = [
   {
     name: 'C-Mn steel C 0.18, Mn 1.40, Si 0.30, Cr 0.05, Mo 0.02, V 0.01, Ni 0.05, Cu 0.10: CE 0.4393, CE(AWS) 0.4893, Pcm 0.2707, CET 0.3308',
-    source: 'EN 1011-2 Annex C (CE, CET); AWS D1.1 Annex B (CE + Si/6); Ito–Bessyo Pcm (hand calculation)',
+    source: 'EN 1011-2 Annex C (CE, CET); AWS D1.1 Annex B (CE + Si/6); Ito–Bessyo Pcm (independent calculation)',
     run: () => {
       const o = calculate({ preheat: 'none' }).outputs;
       assertClose(o.ce_iiw, 0.18 + 1.4 / 6 + 0.08 / 5 + 0.15 / 15, { abs: 1e-12 }, 'CE');
@@ -22,7 +22,7 @@ export const tests = [
   },
   {
     name: 'Plain carbon steel C 0.20, Mn 0.60: CE = 0.20 + 0.10 = 0.30, Pcm = 0.20 + 0.03 = 0.23, CET = 0.20 + 0.06 = 0.26',
-    source: 'Formulas of EN 1011-2 Annex C and Ito–Bessyo (hand calculation)',
+    source: 'Formulas of EN 1011-2 Annex C and Ito–Bessyo (independent calculation)',
     run: () => {
       const o = calculate({ ...ZERO, c: 0.2, mn: 0.6, preheat: 'none' }).outputs;
       assertClose(o.ce_iiw, 0.3, { abs: 1e-12 }, 'CE');
@@ -32,7 +32,7 @@ export const tests = [
   },
   {
     name: 'EN 1011-2 C.3 preheat: CET 0.35 %, d 20 mm, HD 2, Q 1.5 kJ/mm gives 57.4 °C; the example gives 108.1 °C',
-    source: 'T_p = 697 CET + 160 tanh(d/35) + 62 HD^0.35 + (53 CET − 32) Q − 328 (EN 1011-2 Annex C, method B; hand calculation)',
+    source: 'T_p = 697 CET + 160 tanh(d/35) + 62 HD^0.35 + (53 CET − 32) Q − 328 (EN 1011-2 Annex C, method B; independent calculation)',
     run: () => {
       const hand = 697 * 0.35 + 160 * Math.tanh(20 / 35) + 62 * 2 ** 0.35 + (53 * 0.35 - 32) * 1.5 - 328;
       assertClose(preheatEn1011(0.35, 20, 2, 1.5), hand, { rel: 1e-12 }, 'formula');

@@ -32,7 +32,7 @@ The result is the smallest AWG size and the smallest IEC 60228 metric size with 
 
 ## Assumptions and limitations
 
-- This sizes the wire for voltage drop only. The wire must also carry the current safely, which the wiring code sets from the insulation and installation: NEC Table 310.16 and 240.4(D) in the US, IEC 60364-5-52 elsewhere. Use the larger of the two sizes.
+- The wire must meet the voltage drop and also carry the current safely. The calculator gives both AWG sizes and the larger of the two: the current size is from NEC Table 310.16 (75 °C column, up to three current-carrying conductors, 30 °C ambient) and 240.4(D), before any derating for a hotter room, more conductors or 60 °C terminals. On a short run the current decides, not the drop. The metric size is from the drop only; check its current-carrying capacity in IEC 60364-5-52 for the installation method.
 - Reactance is neglected. That is conservative for wire up to about 1/0 AWG or 50 mm². For larger AC feeders at a low power factor, use the cable sizing calculator, which includes reactance.
 - The length is one way, from the supply to the load. The formula adds the return path.
 - 75 °C is the default conductor temperature because the NEC resistance table uses it. A lightly loaded wire runs cooler, so the real drop is a little smaller.

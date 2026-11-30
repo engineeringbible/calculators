@@ -1,5 +1,5 @@
 /**
- * concrete-footing/tests.js — checks against hand calculations for strip and pad footings.
+ * concrete-footing/tests.js — checks against independent calculations for strip and pad footings.
  * Run: node run-tests.js concrete-footing
  */
 import { calculate } from './calc.js';

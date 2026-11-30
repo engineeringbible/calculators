@@ -130,11 +130,12 @@ export const schema = {
     'Each load is the effect of one load case on the same quantity (a reaction, a moment, an axial force) in one consistent unit, positive in the direction of gravity.',
     'Wind and earthquake effects act in either direction, so every combination with W or E is evaluated with both signs; the minimum shows uplift or reversal.',
     'ASCE 7-16: the load factor on L in combinations 3, 4 and 5 may be 0.5 where the live load is 100 psf or less, except in garages and places of public assembly (2.3.1 Exception 1). E is the combined seismic load effect of 12.4; the special combinations of 2.3.6 with E_v are not split out.',
+    'ASCE 7-22 changed the snow loads to strength level and the snow load factor from 1.6 to 1.0 (1.2D + 1.0S + …). These combinations are ASCE 7-16: enter ASCE 7-16 snow loads here, not ASCE 7-22 ones, or the snow effect is overstated about 1.6 times.',
     'EN 1990: expressions 6.10 or 6.10a and 6.10b for persistent and transient STR design with the recommended γ_G = 1.35 (1.00 when favourable), γ_Q = 1.5 and ψ factors of Table A1.1; variable actions enter only where unfavourable, and roof imposed loads are not combined with snow or wind (A1.2.1(3)). National annexes can change the values. Rain R has no EN 1990 counterpart and is ignored there.',
     'The seismic combination of EN 1990 6.12b takes E as the design seismic action A_Ed with ψ2 on the imposed and snow loads.',
   ],
   notes: [
-    'Verification 2026-11-08: D 10, L 8, Lr 2, S 5, W 6: ASCE 7-16 LRFD maximum 1.2 × 10 + 6 + 8 + 0.5 × 5 = 28.5 (combination 4), minimum 0.9 × 10 − 6 = 3.0 (combination 6); ASD maximum 22.45 (6a), minimum 2.4 (7); EN 1990 6.10 maximum 34.8 with snow leading (category A, altitude ≤ 1 000 m). Checked by hand.',
+    'Verification 2026-11-08: D 10, L 8, Lr 2, S 5, W 6: ASCE 7-16 LRFD maximum 1.2 × 10 + 6 + 8 + 0.5 × 5 = 28.5 (combination 4), minimum 0.9 × 10 − 6 = 3.0 (combination 6); ASD maximum 22.45 (6a), minimum 2.4 (7); EN 1990 6.10 maximum 34.8 with snow leading (category A, altitude ≤ 1 000 m). Recomputed independently.',
   ],
   sources: [
     'ASCE/SEI 7-16 Minimum Design Loads and Associated Criteria for Buildings and Other Structures, 2.3.1 (LRFD basic combinations), 2.3.6 and 2.4.1 (ASD basic combinations)',

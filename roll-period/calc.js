@@ -70,10 +70,12 @@ export const schema = {
   ],
   // the worked example of content.md: "Load this example" on the page, and checked against the article (shared/example.js)
   example: {
-    inputs: {}, // the defaults are this example
+    inputs: { heading_deg: 0 },
     results: {
       c_coef: '0.358',
       roll_period_s: '18.7 s',
+      encounter_period_s: '6.7 s',
+      encounter_ratio: '0.36',
     },
   },
 };

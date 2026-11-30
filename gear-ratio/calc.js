@@ -20,7 +20,7 @@ export const schema = {
     'The output torque is the steady value; starting, shock and inertia loads are covered by the service factor used when choosing the gearbox.',
   ],
   notes: [
-    'Verification 2026-11-07: a 12-tooth pinion driving 48 teeth at 1450 rpm and 20 N·m gives a ratio of 4.00, 362.5 rpm and 78.4 N·m at 98 %. Checked by hand.',
+    'Verification 2026-11-07: a 12-tooth pinion driving 48 teeth at 1450 rpm and 20 N·m gives a ratio of 4.00, 362.5 rpm and 78.4 N·m at 98 %. Recomputed independently.',
   ],
   sources: [
     'Shigley\'s Mechanical Engineering Design, 11th ed., ch. 13 (gear trains: train value e = product of driving teeth / product of driven teeth)',

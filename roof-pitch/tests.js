@@ -1,5 +1,5 @@
 /**
- * roof-pitch/tests.js — checks against the pitch multipliers of the right triangle, hand calculations of rafter length
+ * roof-pitch/tests.js — checks against the pitch multipliers of the right triangle, independent calculations of rafter length
  * and roof area, and the IRC R905.2.2 shingle slope limits.
  * Run: node run-tests.js roof-pitch
  */
@@ -20,7 +20,7 @@ export const tests = [
   },
   {
     name: '24 × 40 ft gable, 6/12, 1 ft overhangs: rafter 14.53 ft, ridge 6 ft, area 1 221 ft², 13.43 squares, 41 bundles with 10 % waste',
-    source: 'Hand calculation: (12 + 1) × 1.1180 = 14.534; 26 × 42 × 1.1180 = 1 220.9 ft²; × 1.1 / 100 = 13.43; × 3 = 40.3 → 41',
+    source: 'Independent calculation: (12 + 1) × 1.1180 = 14.534; 26 × 42 × 1.1180 = 1 220.9 ft²; × 1.1 / 100 = 13.43; × 3 = 40.3 → 41',
     run: () => {
       const o = calculate({ pitch: 6, span_m: 24 * FT, length_m: 40 * FT, eave_m: FT, rake_m: FT, waste: 0.1, bundles_per_square: 3 }).outputs;
       assertClose(o.rafter_m / FT, 14.5344, { abs: 1e-4 }, 'rafter');
@@ -52,7 +52,7 @@ export const tests = [
   },
   {
     name: 'No overhang and no waste: a flat 10 × 10 m plan at 12/12 has 141.4 m² of roof; a zero span and 2.5 bundles per square are rejected',
-    source: 'Hand calculation: 100 m² × √2 = 141.42 m²; validation contract',
+    source: 'Independent calculation: 100 m² × √2 = 141.42 m²; validation contract',
     run: () => {
       const o = calculate({ pitch: 12, span_m: 10, length_m: 10, eave_m: 0, rake_m: 0, waste: 0 }).outputs;
       assertClose(o.area_m2, 141.421, { abs: 1e-3 }, 'area');

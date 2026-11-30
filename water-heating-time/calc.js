@@ -28,7 +28,7 @@ export const schema = {
     'The recovery rate is the volume heated through the given rise per hour with the full heater output, as manufacturers quote it; the standing loss is not deducted.',
   ],
   notes: [
-    'Verification 2026-11-08: 50 US gal (189.1 kg) from 50 to 120 °F with a 4.5 kW element and UA = 2 W/K in a 68 °F room: 8.55 kWh into the water, 114.5 min, 8.59 kWh drawn, 1.29 at 0.15 per kWh; recovery 20.5 gal/h at 90 °F rise. Checked by hand.',
+    'Verification 2026-11-08: 50 US gal (189.1 kg) from 50 to 120 °F with a 4.5 kW element and UA = 2 W/K in a 68 °F room: 8.55 kWh into the water, 114.5 min, 8.59 kWh drawn, 1.29 at 0.15 per kWh; recovery 20.5 gal/h at 90 °F rise. Recomputed independently.',
   ],
   sources: [
     'ASHRAE Handbook — HVAC Applications, chapter Service Water Heating (heater input, recovery efficiency and recovery rate)',

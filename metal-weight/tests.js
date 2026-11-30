@@ -1,5 +1,5 @@
 /**
- * metal-weight/tests.js — checks against hand calculations and EN section tables.
+ * metal-weight/tests.js — checks against independent calculations and EN section tables.
  * Run: node run-tests.js metal-weight
  */
 import { calculate } from './calc.js';

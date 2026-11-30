@@ -22,7 +22,7 @@ export const schema = {
     'The system curve H(Q) ≈ H_static + C Q² assumes the friction factor stays near its value at the design flow, which holds well in fully turbulent flow.',
   ],
   notes: [
-    'Verification 2026-11-07: 20 m³/h of water at 20 °C in 100 m of 77.9 mm pipe with 15 m lift and ΣK = 8: v = 1.166 m/s, Re = 90 400, f = 0.0210 (Haaland 0.0207), friction 1.86 m, fittings 0.55 m, TDH 17.42 m. Checked by hand.',
+    'Verification 2026-11-07: 20 m³/h of water at 20 °C in 100 m of 77.9 mm pipe with 15 m lift and ΣK = 8: v = 1.166 m/s, Re = 90 400, f = 0.0210 (Haaland 0.0207), friction 1.86 m, fittings 0.55 m, TDH 17.42 m. Recomputed independently.',
   ],
   sources: [
     'Crane Co., Technical Paper No. 410 (2018), ch. 2 (Darcy–Weisbach, Colebrook) and ch. 3 (pump head)',

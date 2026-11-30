@@ -79,7 +79,7 @@ export const schema = {
     'An acre is 43 560 international square feet (4 046.856 m²). The US survey foot, 1200/3937 m, can be chosen for older US state plane coordinates.',
   ],
   notes: [
-    'Verification 2026-11-08: the default four corners (the adjusted traverse of the traverse calculator, in feet) give 211 322 ft², 4.851 acres, 1.963 ha, perimeter 1 901.20 ft and centroid E 5 351.03, N 5 009.28. Checked by hand.',
+    'Verification 2026-11-08: the default four corners (the adjusted traverse of the traverse calculator, in feet) give 211 322 ft², 4.851 acres, 1.963 ha, perimeter 1 901.20 ft and centroid E 5 351.03, N 5 009.28. Recomputed independently.',
   ],
   sources: [
     'Ghilani, C.D. and Wolf, P.R., Elementary Surveying: An Introduction to Geomatics, 13th ed., Pearson, ch. 12 Area (area by coordinates)',

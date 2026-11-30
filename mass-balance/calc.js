@@ -29,7 +29,7 @@ export const schema = {
     'In the required-stream form, stream 2 must be weaker (or colder) than the target when stream 1 is stronger (or hotter), and the target must lie between the two.',
   ],
   notes: [
-    'Verification 2026-11-08: 1 000 kg/h of 26 % brine diluted to 10 % needs 1 000 × (26 − 10) / (10 − 0) = 1 600 kg/h of water, giving 2 600 kg/h of product. Checked by hand.',
+    'Verification 2026-11-08: 1 000 kg/h of 26 % brine diluted to 10 % needs 1 000 × (26 − 10) / (10 − 0) = 1 600 kg/h of water, giving 2 600 kg/h of product. Recomputed independently.',
     'Felder and Rousseau, mixing unit example: 200 g of 40 wt% methanol and 150 g of 70 wt% methanol give 350 g of 52.9 wt% methanol, reproduced in the tests.',
   ],
   sources: [

@@ -1,5 +1,5 @@
 /**
- * vertical-curve/tests.js — checks against the parabola by hand and the AASHTO Green Book tables.
+ * vertical-curve/tests.js — checks against the parabola, recomputed independently and the AASHTO Green Book tables.
  * Run: node run-tests.js vertical-curve
  */
 import { calculate, stationText, sightLengthCrest, sightLengthSag, sightDistance } from './calc.js';

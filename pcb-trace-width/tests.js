@@ -39,7 +39,7 @@ export const tests = [
   },
   {
     name: '2 A worked example: 2 in at 35 °C is 33.9 mΩ (R = ρ L / A with ρ = 1.7241e-8 × (1 + 0.00393 × 15)), 67.8 mV, 0.136 W',
-    source: 'IEC 60028 copper resistivity and temperature coefficient; hand calculation',
+    source: 'IEC 60028 copper resistivity and temperature coefficient; independent calculation',
     run: () => {
       const o = calculate({ current_a: 2, length_m: 0.0508, ambient_c: 25, rise_k: 10 }).outputs;
       const area = o.area_mil2 * MIL * MIL;

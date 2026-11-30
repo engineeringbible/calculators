@@ -22,7 +22,7 @@ export const schema = {
     'The mean piston speed is 2 × stroke × rpm; it is the average over a revolution, and the peak speed near mid-stroke is about 1.6 times higher for usual connecting-rod lengths.',
   ],
   notes: [
-    'Verification 2026-11-08: GM LS3, bore 4.065 in, stroke 3.622 in, 8 cylinders: 376.1 in³, 6.16 L (GM rates it 6.2 L, 376 cu in); mean piston speed at 6 600 rpm 3 984 ft/min. Checked by hand.',
+    'Verification 2026-11-08: GM LS3, bore 4.065 in, stroke 3.622 in, 8 cylinders: 376.1 in³, 6.16 L (GM rates it 6.2 L, 376 cu in); mean piston speed at 6 600 rpm 3 984 ft/min. Recomputed independently.',
   ],
   sources: [
     'J.B. Heywood, Internal Combustion Engine Fundamentals, McGraw-Hill 1988, Section 2.2 (displaced volume V_d = π B² L / 4 and mean piston speed 2 L N)',

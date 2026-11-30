@@ -1,5 +1,5 @@
 /**
- * heat-pump-cost/tests.js — checks against hand calculations, the EPA heat contents and CO₂ factors, and the
+ * heat-pump-cost/tests.js — checks against independent calculations, the EPA heat contents and CO₂ factors, and the
  * break-even COP.
  * Run: node run-tests.js heat-pump-cost
  */
@@ -9,7 +9,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: '12 000 kWh at SCOP 3.2 and 0.20/kWh: 3 750 kWh, 750.00; 90 % gas boiler at 0.07/kWh: 13 333 kWh, 933.33; saving 183.33; break-even COP 2.571',
-    source: 'Hand calculation: E = Q / SCOP, E = Q / η, COP_be = p_e η / p_f',
+    source: 'Independent calculation: E = Q / SCOP, E = Q / η, COP_be = p_e η / p_f',
     run: () => {
       const o = calculate({ heat_kwh: 12000, scop: 3.2, elec_price: 0.2, fuel: 'gas_kwh', fuel_price: 0.07, boiler_eff: 0.9 }).outputs;
       assertClose(o.hp_kwh, 3750, { rel: 1e-12 }, 'HP kWh');
@@ -55,7 +55,7 @@ export const tests = [
   },
   {
     name: 'Oil at 3.50 per US gallon in an 85 % boiler: 14 118 kWh, 349.1 gal, 1 221.74 a year',
-    source: 'Hand calculation with 40.444 kWh per gallon (EPA)',
+    source: 'Independent calculation with 40.444 kWh per gallon (EPA)',
     run: () => {
       const o = calculate({ fuel: 'oil_gal', fuel_price: 3.5, boiler_eff: 0.85 }).outputs;
       assertClose(o.fuel_kwh, 14117.647, { abs: 0.001 }, 'kWh');

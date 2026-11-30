@@ -11,7 +11,7 @@ const G = 9.80665;
 export const tests = [
   {
     name: '180 m ship at 14 kn: Fn = 0.171; in 20 m of water Fn_h = 0.514 and the critical speed is 27.2 kn',
-    source: 'Lewis, PNA Vol. II ch. 5 (Fn = V/√(gL), critical speed √(gh)); hand calculation',
+    source: 'Lewis, PNA Vol. II ch. 5 (Fn = V/√(gL), critical speed √(gh)); independent calculation',
     run: () => {
       const o = calculate({ length_m: 180, speed_kn: 14, depth_m: 20 }).outputs;
       assertClose(o.fn, 0.171423, { abs: 1e-5 }, 'Fn');
@@ -49,7 +49,7 @@ export const tests = [
   },
   {
     name: 'Fast craft: 30 kn with ∇ = 3 m³ gives Fn_∇ = 15.433 / √(9.80665 × 1.4422) = 4.10, planing',
-    source: 'Savitsky (2003): planing above Fn_∇ = 3; hand calculation',
+    source: 'Savitsky (2003): planing above Fn_∇ = 3; independent calculation',
     run: () => {
       const o = calculate({ length_m: 8, speed_kn: 30, depth_m: 0, volume_m3: 3 }).outputs;
       assertClose(o.fn_vol, 4.1037, { abs: 1e-3 }, 'Fn_vol');

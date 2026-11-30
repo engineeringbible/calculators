@@ -12,7 +12,7 @@ const PSI = 6894.757293168;
 export const tests = [
   {
     name: '450 hp NA gasoline (BSFC 0.50), 8 injectors at 80 %: 225 lb/hr in total, 35.2 lb/hr each, 369.1 cc/min',
-    source: 'EngineLabs (Acosta 2024): lb/hr = hp × BSFC / (injectors × duty cycle); hand calculation',
+    source: 'EngineLabs (Acosta 2024): lb/hr = hp × BSFC / (injectors × duty cycle); independent calculation',
     run: () => {
       const o = calculate({ power_w: 450 * HP, fuel: 'gas_na', injectors: 8, duty: 0.8 }).outputs;
       assertClose(o.total_kg_s / LB_H, 225, { rel: 1e-6 }, 'total');
@@ -22,7 +22,7 @@ export const tests = [
   },
   {
     name: '650 hp at BSFC 0.50 on 8 injectors at 85 % needs 650 × 0.5 / 6.8 = 47.8 lb/hr',
-    source: 'Same formula; hand calculation',
+    source: 'Same formula; independent calculation',
     run: () => {
       const o = calculate({ power_w: 650 * HP, injectors: 8, duty: 0.85 }).outputs;
       assertClose(o.injector_rated_kg_s / LB_H, 47.794, { abs: 0.001 }, 'lb/hr');

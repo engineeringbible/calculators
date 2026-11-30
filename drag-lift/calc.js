@@ -35,7 +35,7 @@ export const schema = {
     'The power is the drag force times the speed; the engine or rider must also supply rolling resistance and drivetrain losses, which are not included.',
   ],
   notes: [
-    'Verification 2026-11-08: Cd 0.30, 24 ft² frontal area, 70 mph at sea level and 59 °F: ρ 1.225 kg/m³, q 12.53 psf, drag 90.2 lbf, 16.84 hp to overcome it. Checked by hand.',
+    'Verification 2026-11-08: Cd 0.30, 24 ft² frontal area, 70 mph at sea level and 59 °F: ρ 1.225 kg/m³, q 12.53 psf, drag 90.2 lbf, 16.84 hp to overcome it. Recomputed independently.',
   ],
   sources: [
     'S.F. Hoerner, Fluid-Dynamic Drag, published by the author, 1965, Chapter 3 (flat plates and discs normal to the flow, C_D ≈ 1.17; sphere 0.47 subcritical)',

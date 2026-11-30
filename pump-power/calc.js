@@ -25,7 +25,7 @@ export const schema = {
     'Viscous liquids lower the pump efficiency below its water rating (ANSI/HI 9.6.7); correct the efficiency for oils.',
   ],
   notes: [
-    'Verification 2026-11-07: 50 m³/h of water against 30 m at 70 % pump and 90 % motor efficiency: at 998 kg/m³ hydraulic 4.08 kW, shaft 5.83 kW, input 6.47 kW, motor 7.5 kW with 10 % margin. Checked by hand.',
+    'Verification 2026-11-07: 50 m³/h of water against 30 m at 70 % pump and 90 % motor efficiency: at 998 kg/m³ hydraulic 4.08 kW, shaft 5.83 kW, input 6.47 kW, motor 7.5 kW with 10 % margin. Recomputed independently.',
   ],
   sources: [
     'ANSI/HI 14.6 and Europump/Hydraulic Institute, Pump Life Cycle Costs (P = ρ g Q H / η)',

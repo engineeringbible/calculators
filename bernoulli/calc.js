@@ -23,7 +23,7 @@ export const schema = {
     'Velocities are mean velocities, and the bores at the two points set them through continuity; the kinetic-energy correction factor of a non-uniform profile is taken as 1.',
   ],
   notes: [
-    'Verification 2026-11-07: water at 1 m/s through a 100 to 50 mm venturi at 200 kPa reaches 4 m/s and 192.5 kPa (a 7.49 kPa drop); a 10 m rise at constant velocity loses 97.9 kPa. Checked by hand.',
+    'Verification 2026-11-07: water at 1 m/s through a 100 to 50 mm venturi at 200 kPa reaches 4 m/s and 192.5 kPa (a 7.49 kPa drop); a 10 m rise at constant velocity loses 97.9 kPa. Recomputed independently.',
   ],
   sources: [
     'White, F. M., Fluid Mechanics, 7th ed., ch. 3.5 (Bernoulli equation) and ch. 3.6 (energy equation with head loss)',

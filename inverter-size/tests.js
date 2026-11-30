@@ -1,5 +1,5 @@
 /**
- * inverter-size/tests.js — checks against hand calculations of W, VA, surge and battery current.
+ * inverter-size/tests.js — checks against independent calculations of W, VA, surge and battery current.
  * Run: node run-tests.js inverter-size
  */
 import { calculate, parseLoads } from './calc.js';
@@ -8,7 +8,7 @@ import { assertClose, assertEqual, assertThrows } from '../shared/test-runner.js
 export const tests = [
   {
     name: 'Default list: 2 360 W, 2 664 VA, pump surge 1 600 W, peak 3 960 W, 3 330 VA with 25 % margin, 3 500 W inverter, 109.3 A at 24 V and 90 %',
-    source: 'Hand calculation: Σ W, Σ W/PF, largest (start − run), I = P / (V η)',
+    source: 'Independent calculation: Σ W, Σ W/PF, largest (start − run), I = P / (V η)',
     run: () => {
       const o = calculate({}).outputs;
       assertClose(o.running_w, 2360, { rel: 1e-12 }, 'W');
@@ -23,7 +23,7 @@ export const tests = [
   },
   {
     name: 'A 1 000 W pump starting at 3 000 W alone with a 2× surge inverter needs 1 500 W, set by the surge, not the 1 250 VA running load',
-    source: 'Hand calculation: peak / surge multiple = 3 000 / 2',
+    source: 'Independent calculation: peak / surge multiple = 3 000 / 2',
     run: () => {
       const o = calculate({ loads: 'Pump; 1000; 3000; 0.8', margin: 0, surge_multiple: 2 }).outputs;
       assertClose(o.running_va, 1250, { rel: 1e-12 }, 'VA');

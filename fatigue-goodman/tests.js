@@ -41,8 +41,8 @@ export const tests = [
     },
   },
   {
-    name: 'Criteria by hand: Goodman 1/(0.2470 + 0.0838) = 3.02, Soderberg 2.88; Gerber ≥ ASME-elliptic ≥ Goodman ≥ Soderberg ordering for this case',
-    source: "Shigley 10th ed., Tables 6-6 to 6-8 (hand calculation)",
+    name: 'Criteria recomputed independently: Goodman 1/(0.2470 + 0.0838) = 3.02, Soderberg 2.88; Gerber ≥ ASME-elliptic ≥ Goodman ≥ Soderberg ordering for this case',
+    source: "Shigley 10th ed., Tables 6-6 to 6-8 (independent calculation)",
     run: () => {
       const o = calculate(EX610).outputs;
       assertClose(o.n_goodman, 3.02, { abs: 0.005 }, 'Goodman');

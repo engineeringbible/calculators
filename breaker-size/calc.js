@@ -33,7 +33,7 @@ export const schema = {
     'The wire is not sized here because its ampacity depends on insulation, installation and ambient temperature; enter it from the code table to check the pair. NEC 240.4(D) limits 14, 12 and 10 AWG copper to 15, 20 and 30 A.',
   ],
   notes: [
-    'Verification 2026-11-07: a 7.2 kW EV charger at 240 V draws 30 A; as a continuous load it needs 37.5 A, so a 40 A breaker (NEC 625.41 and 210.20(A)). Checked by hand.',
+    'Verification 2026-11-07: a 7.2 kW EV charger at 240 V draws 30 A; as a continuous load it needs 37.5 A, so a 40 A breaker (NEC 625.41 and 210.20(A)). Recomputed independently.',
   ],
   sources: [
     'NFPA 70, National Electrical Code (2023): 210.20(A), 215.3 (125 % of continuous load), 240.4(B) and 240.4(D) (conductor protection), 240.6(A) (standard ratings), 625.41 (EV charging, 125 %)',

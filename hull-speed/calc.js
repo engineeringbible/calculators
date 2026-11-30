@@ -42,7 +42,7 @@ export const schema = {
     'Gerr\'s formula S/L = 8.26 / (D/L)^0.311 estimates the top speed a hull of that displacement–length ratio can reach without planing; it is an empirical fit, not a resistance calculation.',
   ],
   notes: [
-    'Verification 2026-11-08: LWL 30 ft gives 1.34 × √30 = 7.34 kn (2.43 × √9.144 m gives the same); at 6 kn S/L = 1.10 and Fn = 0.326; 10 000 lb gives D/L = 165 and Gerr S/L 1.69, 9.24 kn. Checked by hand.',
+    'Verification 2026-11-08: LWL 30 ft gives 1.34 × √30 = 7.34 kn (2.43 × √9.144 m gives the same); at 6 kn S/L = 1.10 and Fn = 0.326; 10 000 lb gives D/L = 165 and Gerr S/L 1.69, 9.24 kn. Recomputed independently.',
   ],
   sources: [
     'D. Gerr, The Propeller Handbook (International Marine, 1989), ch. 2: speed–length ratio, displacement–length ratio and the maximum S/L of semi-displacement hulls',

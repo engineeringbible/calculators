@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Every rotating shaft has speeds at which it whirls violently: its critical speeds. At the first critical speed, the speed of rotation matches the shaft's natural frequency of lateral vibration. A shaft carrying gears, pulleys or a fan must run well away from it. A 1 in steel shaft on bearings 31 in apart, carrying gears of 35 and 55 lbf, reaches its first critical speed at about 1 325 rpm.
+Every rotating shaft has speeds at which it whirls violently: its critical speeds. At the first critical speed, the speed of rotation matches the shaft's natural frequency of lateral vibration. A shaft carrying gears, pulleys or a fan must run well away from it. A 1 in steel shaft on bearings 31 in apart, carrying gears of 35 and 55 lbf, reaches its first critical speed at about 1 160 rpm.
 
 This calculator gives the first critical speed of a uniform shaft on two bearings with up to three masses. It uses Rayleigh's method with the static deflections under the weights, adds the shaft's own mass by Dunkerley's rule, and shows the pure Dunkerley estimate and the shaft-alone value for comparison. It is for designers of fans, pumps, conveyors and machine spindles, and follows Shigley chapter 7.
 
@@ -39,16 +39,16 @@ Dunkerley's rule (eq. 7-32), used to combine:
 
 ## Worked example
 
-A 1 in steel shaft (E = 30 000 ksi, 0.282 lbf/in³) runs in bearings 31 in apart. It carries a 35 lbf gear 7 in from the left bearing and a 55 lbf gear 23 in from it. These are the data of Shigley Example 7-5.
+A 1 in steel shaft (E = 30 000 ksi, 0.282 lbf/in³) runs in bearings 31 in apart. It carries a 35 lbf gear 7 in from the left bearing and a 55 lbf gear 20 in from it (11 in from the right bearing). These are the data of Shigley Example 7-5.
 
-1. I = π × 1⁴ / 64 = 0.0491 in⁴. Influence coefficients: a11 = 2.061, a12 = 1.734 and a22 = 2.472, all × 10⁻⁴ in/lbf.
-2. Deflections: y1 = 35 × 2.061e-4 + 55 × 1.734e-4 = 0.01675 in; y2 = 35 × 1.734e-4 + 55 × 2.472e-4 = 0.01966 in.
-3. Rayleigh: Σ W y = 1.668 and Σ W y² = 0.03109, so ω = √(386.1 × 1.668 / 0.03109) = 143.9 rad/s, or 1 374 rpm.
-4. Dunkerley with the gears only: 1 301 rpm, the lower bound.
+1. I = π × 1⁴ / 64 = 0.0491 in⁴. Influence coefficients: a11 = 2.061, a12 = 2.224 and a22 = 3.534, all × 10⁻⁴ in/lbf.
+2. Deflections: y1 = 35 × 2.061e-4 + 55 × 2.224e-4 = 0.01945 in; y2 = 35 × 2.224e-4 + 55 × 3.534e-4 = 0.02722 in.
+3. Rayleigh: Σ W y = 2.178 and Σ W y² = 0.05399, so ω = √(386.1 × 2.178 / 0.05399) = 124.8 rad/s, or 1 192 rpm, as in the book.
+4. Dunkerley with the gears only: 120.4 rad/s, or 1 149 rpm, the lower bound.
 5. Shaft alone: (π/31)² × √(E I / (ρ A)) = 520.4 rad/s, or 4 969 rpm.
-6. Combined: 1/ω² = 1/143.9² + 1/520.4², so ω = 138.7 rad/s, or 1 325 rpm.
+6. Combined: 1/ω² = 1/124.8² + 1/520.4², so ω = 121.4 rad/s, or 1 159 rpm.
 
-The shaft should run well below about 1 300 rpm, or be made stiffer if it must run faster.
+The shaft should run well below about 1 150 rpm, or be made stiffer if it must run faster.
 
 ## FAQ
 
@@ -68,7 +68,7 @@ Increase the diameter, shorten the bearing span, or move heavy masses towards th
 Yes, many turbines and centrifuges do, but they must pass through it quickly and with good balance and damping.
 
 **Does the shaft's own weight matter?**
-Yes. In the example, it lowers the critical speed from 1 374 to 1 325 rpm.
+Yes. In the example, it lowers the critical speed from 1 192 to 1 159 rpm.
 
 ## Related calculators
 

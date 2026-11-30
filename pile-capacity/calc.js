@@ -158,7 +158,7 @@ export const schema = {
     'The allowable load is the ultimate capacity divided by one factor of safety, commonly 2 to 3; LRFD design uses resistance factors instead, and load tests can justify lower factors.',
   ],
   notes: [
-    'Verification 2026-11-08: a driven 610 mm closed-end pipe pile 20 m long through 6 m of clay (s_u 40 kPa, γ\' 8), 8 m of clay (s_u 80 kPa, γ\' 9) and into dense sand (N60 35, γ\' 10) has shaft friction 100.97 + 332.67 + 414.0 = 847.6 kN per metre of perimeter, Q_s = 1 624 kN, end bearing 40 × 180 = 7 200 kPa, Q_b = 2 104 kN, Q_ult = 3 729 kN and 1 491 kN at FS 2.5 (integrals by hand).',
+    'Verification 2026-11-08: a driven 610 mm closed-end pipe pile 20 m long through 6 m of clay (s_u 40 kPa, γ\' 8), 8 m of clay (s_u 80 kPa, γ\' 9) and into dense sand (N60 35, γ\' 10) has shaft friction 100.97 + 332.67 + 414.0 = 847.6 kN per metre of perimeter, Q_s = 1 624 kN, end bearing 40 × 180 = 7 200 kPa, Q_b = 2 104 kN, Q_ult = 3 729 kN and 1 491 kN at FS 2.5 (integrals, recomputed independently).',
   ],
   sources: [
     'API RP 2GEO (2011, Addendum 1 2014), Geotechnical and Foundation Design Considerations, section 8.1 (α method for cohesive soils) and Table 1 (design parameters for cohesionless siliceous soil)',
