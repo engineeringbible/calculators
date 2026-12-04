@@ -16,18 +16,18 @@ El número de Reynolds:
 
 La longitud característica L depende de la geometría:
 
-    circular pipe:      L = D
-    non-circular duct:  L = D_h = 4 A / P
-    flat plate:         L = x, the distance from the leading edge
+    tubería circular:    L = D
+    conducto no circular: L = D_h = 4 A / P
+    placa plana:         L = x, la distancia desde el borde de ataque
 
 A partir de un caudal volumétrico:
 
-    V = Q / A,   A = π D² / 4 for a pipe
+    V = Q / A,   A = π D² / 4 en una tubería
 
 Límites de régimen:
 
-    pipe or duct:  laminar Re < 2300,  transitional 2300 to 4000,  turbulent Re > 4000
-    flat plate:    laminar Re_x < 5 × 10⁵,  turbulent beyond
+    tubería o conducto:  laminar Re < 2300,  transición de 2300 a 4000,  turbulento Re > 4000
+    placa plana:         laminar Re_x < 5 × 10⁵,  turbulento por encima
 
 - V — velocidad media, m/s
 - L — longitud característica, m

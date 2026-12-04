@@ -12,12 +12,12 @@ Esta calculadora lee resistencias de 4, 5 y 6 bandas. Da el valor, la tolerancia
 
 El código de colores (IEC 60062):
 
-    black 0, brown 1, red 2, orange 3, yellow 4, green 5, blue 6, violet 7, grey 8, white 9
+    negro 0, marrón 1, rojo 2, naranja 3, amarillo 4, verde 5, azul 6, violeta 7, gris 8, blanco 9
 
 Resistencia:
 
-    4 bands:     R = (10 d₁ + d₂) × 10^m
-    5 or 6 bands: R = (100 d₁ + 10 d₂ + d₃) × 10^m
+    4 bandas:      R = (10 d₁ + d₂) × 10^m
+    5 o 6 bandas:  R = (100 d₁ + 10 d₂ + d₃) × 10^m
 
 Banda multiplicadora m: plata −2, oro −1, y después los colores de cifra, del negro 0 al blanco 9.
 

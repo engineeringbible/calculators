@@ -12,18 +12,18 @@ Esta calculadora convierte kW en amperios para alimentaciones trifásicas, monof
 
 Potencia eléctrica de entrada:
 
-    P_in = P                 (electrical load)
-    P_in = P_shaft / η       (motor nameplate)
+    P_ent = P                 (carga eléctrica)
+    P_ent = P_eje / η         (placa del motor)
 
 Corriente:
 
-    three-phase:   I = P_in / (√3 × V × cos φ)
-    single-phase:  I = P_in / (V × cos φ)
-    DC:            I = P_in / V
+    trifásica:     I = P_ent / (√3 × V × cos φ)
+    monofásica:    I = P_ent / (V × cos φ)
+    CC:            I = P_ent / V
 
 Potencia aparente:
 
-    S = P_in / cos φ
+    S = P_ent / cos φ
 
 - V: tensión, V (entre fases en trifásica)
 - cos φ: factor de potencia (motores, entre 0.8 y 0.9 aproximadamente a plena carga)
@@ -40,7 +40,7 @@ Potencia aparente:
 
 Una batería de calefactores eléctricos de 22 kW funciona a 400 V trifásica. Su regulador da un factor de potencia de 0.85. ¿Qué corriente absorbe?
 
-1. Entrada eléctrica: P_in = 22 kW.
+1. Entrada eléctrica: P_ent = 22 kW.
 2. Corriente: I = 22 000 / (1.732 × 400 × 0.85) = 37.4 A por fase.
 3. Potencia aparente: S = 22 / 0.85 = 25.9 kVA.
 

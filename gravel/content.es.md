@@ -13,13 +13,13 @@ Esta calculadora hace las cuentas para grava, piedra triturada, arena, arena con
 Volumen colocado y volumen a pedir:
 
     V = L × W × d
-    V_order = V × (1 + c)
+    V_pedido = V × (1 + c)
 
 Peso, viajes de camión y costo:
 
-    m = V_order × ρ
-    loads = larger of V_order / truck volume and m / truck payload, rounded up
-    cost = tons × price per ton
+    m = V_pedido × ρ
+    viajes = el mayor de V_pedido / volumen del camión y m / carga útil del camión, redondeado hacia arriba
+    costo = toneladas × precio por tonelada
 
 - L, W: longitud y ancho del área; d: profundidad compactada, con las pulgadas divididas entre 12 para obtener pies
 - c: margen por compactación y asentamiento, como fracción

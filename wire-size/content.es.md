@@ -12,8 +12,8 @@ Esta calculadora encuentra el menor tamaño de cable, en calibre AWG y en secci�
 
 Caída de tensión de un circuito de longitud de ida L:
 
-    DC and single-phase:   ΔV = 2 × I × L × R′
-    three-phase:           ΔV = √3 × I × L × R′
+    CC y monofásica:   ΔV = 2 × I × L × R′
+    trifásica:         ΔV = √3 × I × L × R′
 
 Resistencia por metro de un conductor de sección A a la temperatura T:
 

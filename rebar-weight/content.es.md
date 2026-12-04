@@ -12,20 +12,20 @@ Esta calculadora da el peso por longitud de las barras de EE. UU. #3 a #18 y de 
 
 Masa por metro de una barra métrica (la regla d²/162):
 
-    m' = 7 850 × π d² / 4 = 0.006165 d²    kg/m, d in mm
+    m' = 7 850 × π d² / 4 = 0.006165 d²    kg/m, d en mm
 
 Barras de una malla, en cada dirección:
 
-    N = floor( (S − 2c) / s ) + 1,   each of length L − 2c
-    total length = Σ N × (L − 2c) × layers × (1 + allowance)
+    N = floor( (S − 2c) / s ) + 1,   cada una de longitud L − 2c
+    longitud total = Σ N × (L − 2c) × capas × (1 + margen)
 
 Área de acero por ancho:
 
-    A_s = A_bar / s        in² per ft or mm² per m
+    A_s = A_barra / s      in² por pie o mm² por metro
 
 - S: la luz sobre la que se reparten las barras; L: la longitud que recorren
 - s: separación; c: recubrimiento en los bordes
-- N: número de barras; layers: capas; allowance: margen por solapes y desperdicio; A_bar: área de una barra
+- N: número de barras; capas: número de capas; margen: margen por solapes y desperdicio; A_barra: área de una barra
 - Barras de EE. UU.: área y peso unitario según la tabla 1 de ASTM A615 (#4: 0.20 in², 0.668 lb/ft)
 
 ## Hipótesis y limitaciones

@@ -13,12 +13,12 @@ Esta calculadora hace la conversión para cualquier losa rectangular: patios, ac
 Volumen de la losa y volumen a pedir:
 
     V = L × W × t × n
-    V_order = V × (1 + waste)
+    V_pedido = V × (1 + desperdicio)
 
 Conversiones de unidades y sacos:
 
-    cubic yards = cubic feet / 27
-    bags = V_order / bag yield, rounded up
+    yardas cúbicas = pies cúbicos / 27
+    sacos = V_pedido / rendimiento del saco, redondeado hacia arriba
 
 - L, W: longitud y ancho; t: espesor, con las pulgadas divididas entre 12 para obtener pies
 - n: número de losas iguales

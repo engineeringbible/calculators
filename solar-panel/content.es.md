@@ -12,12 +12,12 @@ Esta calculadora hace ese cálculo para una instalación conectada a la red, el 
 
 Lo que produce en un año un kilovatio de paneles, la producción específica:
 
-    Y = PSH × 365 × (1 − losses)        kWh per kW per year
+    Y = HSP × 365 × (1 − pérdidas)        kWh por kW y año
 
 Potencia de la instalación y número de paneles:
 
     P = E × offset / Y
-    N = P / P_panel, rounded up
+    N = P / P_panel, redondeado hacia arriba
 
 Producción anual de los paneles instalados:
 
@@ -25,7 +25,7 @@ Producción anual de los paneles instalados:
 
 - E: consumo eléctrico anual, de 12 meses de facturas
 - offset: la parte de ese consumo que deben cubrir los paneles
-- PSH: horas de sol pico, la energía solar diaria sobre los paneles en kWh/m², promediada a lo largo del año
+- HSP: horas de sol pico, la energía solar diaria sobre los paneles en kWh/m², promediada a lo largo del año
 - losses: temperatura, suciedad, cableado, inversor y desajuste entre módulos, alrededor del 14 %
 - P_panel: la potencia nominal de un panel en condiciones estándar de prueba
 

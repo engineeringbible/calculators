@@ -12,16 +12,16 @@ Esta calculadora convierte entre pendiente x/12, ángulo y porcentaje, y resuelv
 
 Pendiente, ángulo y multiplicador:
 
-    s = pitch / 12 = tan θ
+    s = pendiente / 12 = tan θ
     k = √(1 + s²)
 
 Tejado a dos aguas:
 
-    rafter = (span / 2 + eave overhang) × k
-    ridge height = (span / 2) × s
-    area = (span + 2 × eave) × (length + 2 × rake) × k
-    squares = area × (1 + waste) / 100 ft²
-    bundles = squares × 3, rounded up
+    cabio = (luz / 2 + vuelo del alero) × k
+    altura de cumbrera = (luz / 2) × s
+    área = (luz + 2 × alero) × (longitud + 2 × vuelo lateral) × k
+    squares = área × (1 + desperdicio) / 100 ft²
+    paquetes = squares × 3, redondeado hacia arriba
 
 - pitch: elevación en pulgadas por cada 12 in de recorrido; θ: ángulo del tejado; s: pendiente como fracción
 - span: ancho del edificio de muro a muro; length: longitud a lo largo de la cumbrera

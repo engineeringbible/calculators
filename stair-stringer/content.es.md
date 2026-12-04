@@ -12,19 +12,19 @@ Esta calculadora traza un tramo recto a partir de la altura total, la contrahuel
 
 Contrahuellas, huellas y desarrollo:
 
-    n = H / R_max, rounded up
+    n = H / R_máx, redondeado hacia arriba
     R = H / n
-    treads = n − 1
-    run = treads × T
+    huellas = n − 1
+    recorrido = huellas × T
 
 Zanca, ángulo y comodidad:
 
-    stringer = √(H² + run²)
+    zanca = √(H² + recorrido²)
     θ = atan(R / T)
-    comfort = 2R + T
+    comodidad = 2R + T
 
 - H: altura total, de suelo terminado a suelo terminado
-- R_max: la contrahuella más alta que admites; R: la altura real e igual de cada contrahuella
+- R_máx: la contrahuella más alta que admites; R: la altura real e igual de cada contrahuella
 - T: profundidad de huella, de borde a borde de peldaño
 - n: número de contrahuellas (redondeado hacia arriba); la contrahuella superior llega a la planta de arriba, así que hay una huella menos
 - treads: número de huellas; run: desarrollo; stringer: zanca; θ: ángulo; comfort: comodidad

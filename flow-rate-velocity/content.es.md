@@ -22,9 +22,9 @@ Cada incógnita por separado:
 
 Velocidades de diseño habituales para líquidos, en m/s:
 
-    general water and pump discharge  1.0 to 3.0
-    pump suction                      0.6 to 1.5
-    fuel and lubricating oil          0.5 to 2.0
+    agua en general e impulsión de bombas  1.0 a 3.0
+    aspiración de bombas                   0.6 a 1.5
+    combustible y aceite lubricante        0.5 a 2.0
 
 - Q — caudal volumétrico, m³/s (1 m³/h = 1/3600 m³/s)
 - V — velocidad media, m/s

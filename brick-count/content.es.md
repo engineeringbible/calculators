@@ -12,17 +12,17 @@ Esta calculadora cuenta los ladrillos de un muro para cualquier ladrillo habitua
 
 Ladrillos:
 
-    bricks per area = 1 / ((L + j) × (H + j))
-    bricks = A_net × bricks per area × wythes × (1 + waste)
+    ladrillos por área = 1 / ((L + j) × (H + j))
+    ladrillos = A_neta × ladrillos por área × hojas × (1 + desperdicio)
 
 Mortero, con el método de la BIA Technical Note 10 (nota técnica de la Brick Industry Association):
 
-    mortar per brick = ((L + j) × (H + j) − L × H) × W
-    collar joint = A_net × j   (double wythe only)
+    mortero por ladrillo = ((L + j) × (H + j) − L × H) × W
+    junta entre hojas = A_neta × j   (solo en muro de dos hojas)
 
 - L, H, W: longitud, altura y ancho especificados del ladrillo
 - j: espesor de la junta de mortero, ⅜ in en EE. UU. y 10 mm en la albañilería métrica
-- A_net: superficie del muro menos puertas y ventanas
+- A_neta: superficie del muro menos puertas y ventanas
 - wythes: una o dos hojas de ladrillo
 - bricks: ladrillos; waste: desperdicio; mortar per brick: mortero por ladrillo; collar joint: junta intermedia entre hojas (solo con dos hojas)
 

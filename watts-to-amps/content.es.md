@@ -12,9 +12,9 @@ Esta calculadora convierte vatios en amperios para alimentaciones de CC, CA mono
 
 Corriente a partir de la potencia:
 
-    DC:            I = P / V
-    single-phase:  I = P / (V × cos φ)
-    three-phase:   I = P / (√3 × V × cos φ)
+    CC:            I = P / V
+    monofásica:    I = P / (V × cos φ)
+    trifásica:     I = P / (√3 × V × cos φ)
 
 Potencia aparente:
 

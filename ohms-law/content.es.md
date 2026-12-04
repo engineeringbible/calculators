@@ -17,12 +17,12 @@ La ley de Ohm y la ley de la potencia:
 
 A partir de cada par de valores conocidos:
 
-    V and I:  R = V / I,        P = V I
-    V and R:  I = V / R,        P = V² / R
-    I and R:  V = I R,          P = I² R
-    P and V:  I = P / V,        R = V² / P
-    P and I:  V = P / I,        R = P / I²
-    P and R:  I = √(P / R),     V = √(P R)
+    V e I:    R = V / I,        P = V I
+    V y R:    I = V / R,        P = V² / R
+    I y R:    V = I R,          P = I² R
+    P y V:    I = P / V,        R = V² / P
+    P e I:    V = P / I,        R = P / I²
+    P y R:    I = √(P / R),     V = √(P R)
 
 La conductancia es la inversa de la resistencia:
 

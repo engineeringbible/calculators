@@ -12,23 +12,23 @@ Está pensada para jefes de obra y técnicos de mediciones que hacen mediciones,
 
 Volúmenes:
 
-    Slab / footing:  V = L × W × t,    Wall:  V = L × H × t
-    Rectangular column:  V = b × d × H,    Round column:  V = π D² H / 4
-    V_net = V × count,    V_order = V_net (1 + waste),    m = ρ_concrete V_net
+    Losa / zapata:  V = L × W × t,    Muro:  V = L × H × t
+    Pilar rectangular:  V = b × d × H,    Pilar circular:  V = π D² H / 4
+    V_neto = V × número,    V_pedido = V_neto (1 + desperdicio),    m = ρ_hormigón V_neto
 
 Dosificación nominal 1 : a : b en volumen (factor de volumen seco 1.54, densidad aparente del cemento 1 440 kg/m³):
 
-    dry volume = 1.54 V_order
-    cement volume = dry volume / (1 + a + b),    cement mass = cement volume × 1 440,    bags = mass / bag size
-    sand = a × cement volume,    aggregate = b × cement volume
+    volumen seco = 1.54 V_pedido
+    volumen de cemento = volumen seco / (1 + a + b),    masa de cemento = volumen de cemento × 1 440,    sacos = masa / tamaño del saco
+    arena = a × volumen de cemento,    grava = b × volumen de cemento
 
 Armadura:
 
-    bar mass per metre = 7 850 × π d²/4 ≈ d² / 162   (kg/m, d in mm)
-    Mesh: bars along A = floor(B / s) + 1, bars along B = floor(A / s) + 1, length per layer = (bars along A) A + (bars along B) B
-    Bars + links: main length = n × member length; link length = (floor(member length / s_link) + 1) × [2 (a − 2c) + 2 (b − 2c) + 20 d_link]
-    total = (main + links) × count × (1 + lap allowance)
-    steel ratio = steel mass / V_net
+    masa de barra por metro = 7 850 × π d²/4 ≈ d² / 162   (kg/m, d en mm)
+    Malla: barras en dirección A = floor(B / s) + 1, barras en dirección B = floor(A / s) + 1, longitud por capa = (barras en A) A + (barras en B) B
+    Barras + estribos: longitud principal = n × longitud del elemento; longitud de estribos = (floor(longitud del elemento / s_estribo) + 1) × [2 (a − 2c) + 2 (b − 2c) + 20 d_estribo]
+    total = (principal + estribos) × número × (1 + margen de solape)
+    cuantía de acero = masa de acero / V_neto
 
 Cuantías de acero típicas: losas 80–120, muros 80–150, cimentaciones 60–150, columnas 150–300 kg/m³.
 

@@ -16,13 +16,13 @@ Peso de n piezas de longitud L:
 
 Áreas de la sección transversal:
 
-    plate, flat bar:   A = w t
-    round bar:         A = π d² / 4
-    hex bar:           A = (√3 / 2) s²          s across flats
-    round tube:        A = π t (D − t)
-    rectangular tube:  A = b h − (b − 2t)(h − 2t)
-    angle:             A = t (a + b − t)
-    I-beam, channel:   A = 2 b t_f + (h − 2 t_f) t_w
+    chapa, pletina:    A = w t
+    redondo:           A = π d² / 4
+    hexagonal:         A = (√3 / 2) s²          s entre caras
+    tubo redondo:      A = π t (D − t)
+    tubo rectangular:  A = b h − (b − 2t)(h − 2t)
+    angular:           A = t (a + b − t)
+    viga I, perfil U:  A = 2 b t_f + (h − 2 t_f) t_w
 
 - ρ: densidad; acero al carbono 7 850, inoxidable 304 7 900, aluminio 2 700, cobre 8 940 kg/m³
 - D, t: diámetro exterior y espesor de pared de un tubo; b, h: ancho y altura

@@ -12,11 +12,11 @@ Esta calculadora convierte cualquier volumen, en yardas cúbicas, pies cúbicos,
 
 Sacos para un volumen:
 
-    bags = V × (1 + waste) / yield, rounded up
+    sacos = V × (1 + desperdicio) / rendimiento, redondeado hacia arriba
 
 Rendimiento de un saco de masa m, a partir de 0.60 ft³ por 80 lb:
 
-    yield = m × 0.0075 ft³/lb
+    rendimiento = m × 0.0075 ft³/lb
 
 - bags: sacos, redondeados hacia arriba; V: volumen; waste: margen por desperdicio; yield: rendimiento de un saco; m: masa del saco
 

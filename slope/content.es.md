@@ -12,11 +12,11 @@ Esta calculadora convierte entre las cinco formas, o halla la pendiente a partir
 
 A partir de la elevación y el recorrido:
 
-    grade = rise / run                 percent = 100 × rise / run
-    θ = arctan(rise / run)
-    ratio 1 : n,  n = run / rise
-    pitch = 12 × rise / run            inches per foot
-    length along the slope = √(run² + rise²)
+    pendiente = desnivel / distancia horizontal     porcentaje = 100 × desnivel / distancia horizontal
+    θ = arctan(desnivel / distancia horizontal)
+    proporción 1 : n,  n = distancia horizontal / desnivel
+    pitch = 12 × desnivel / distancia horizontal     pulgadas por pie
+    longitud sobre la pendiente = √(distancia horizontal² + desnivel²)
 
 - rise: cambio vertical (elevación); run: distancia horizontal (recorrido)
 - θ: ángulo sobre la horizontal

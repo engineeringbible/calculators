@@ -4,7 +4,7 @@
  * (units.js, validate.js, stats.js, seawater.js, fuels.js, sections.js, format.js, eseries.js, fluids.js, power.js, awg.js, concrete.js, psychro.js, pipes.js, iapws97.js) and one of each calculator's calc.js.
  */
 export const LIBRARY_VERSION = '0.4.0';
-export const BUILD_DATE = '2026-11-29';
+export const BUILD_DATE = '2026-12-04';
 export const SHARED_HASH = '39de9b878fb6';
 export const CALC_HASHES = {
   'admiralty-coefficient': '1ad1da54e446',

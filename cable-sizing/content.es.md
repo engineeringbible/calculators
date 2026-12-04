@@ -12,7 +12,7 @@ Está pensada para ingenieros eléctricos navales que trazan circuitos de buques
 
 Resistencia del conductor por unidad de longitud:
 
-    R'₂₀ = IEC 60228 Table 2 value for the size (Ω/km), or ρ₂₀ / A for a non-standard size
+    R'₂₀ = valor de la tabla 2 de IEC 60228 para la sección (Ω/km), o ρ₂₀ / A para una sección no normalizada
     R'_T = R'₂₀ [1 + α (T − 20)]
 
 - ρ₂₀: resistividad a 20 °C: cobre 1.7241 × 10⁻⁸ Ω·m, aluminio 2.8264 × 10⁻⁸ Ω·m
@@ -22,14 +22,14 @@ Resistencia del conductor por unidad de longitud:
 Caída de tensión (L, longitud de ida del recorrido):
 
     R = R'_T L / 1000,   X = X' L / 1000            [Ω]
-    DC:            ΔU = 2 I R
-    Single-phase:  ΔU = 2 I (R cos φ + X sin φ)
-    Three-phase:   ΔU = √3 I (R cos φ + X sin φ)     (line-to-line)
+    CC:            ΔU = 2 I R
+    Monofásica:    ΔU = 2 I (R cos φ + X sin φ)
+    Trifásica:     ΔU = √3 I (R cos φ + X sin φ)     (entre fases)
     ΔU% = 100 ΔU / U_nominal
 
 Pérdida de potencia:
 
-    P_loss = n I² R,   n = 2 (DC, single-phase) or 3 (three-phase)
+    P_pérdida = n I² R,   n = 2 (CC, monofásica) o 3 (trifásica)
 
 Sección mínima: la menor sección normalizada IEC 60228 cuyo ΔU% ≤ caída admisible.
 

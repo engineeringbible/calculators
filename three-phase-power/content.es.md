@@ -12,21 +12,21 @@ Está pensada para electricistas navales y de planta, ingenieros que dimensionan
 
 Triángulo de potencias (V entre fases en trifásica, I corriente de línea):
 
-    Three-phase:  S = √3 V I,    Single-phase:  S = V I,    DC:  P = V I
+    Trifásica:  S = √3 V I,    Monofásica:  S = V I,    CC:  P = V I
     P = S cos φ,   Q = S sin φ = √(S² − P²),   φ = acos(pf)
 
 Corriente a partir de la potencia:
 
-    I = P / (√3 V cos φ)   (three-phase),   I = P / (V cos φ)   (single-phase),   I = P / V   (DC)
+    I = P / (√3 V cos φ)   (trifásica),   I = P / (V cos φ)   (monofásica),   I = P / V   (CC)
 
 Motor a partir de la placa:
 
-    P_in = P_shaft / η,   I_FL = P_in / (√3 V cos φ),   losses = P_in − P_shaft
-    I_start = k × I_FL,   S_start = √3 V I_start
+    P_ent = P_eje / η,   I_nom = P_ent / (√3 V cos φ),   pérdidas = P_ent − P_eje
+    I_arranque = k × I_nom,   S_arranque = √3 V I_arranque
 
 Corrección del factor de potencia:
 
-    Q_c = P (tan φ₁ − tan φ₂),   I_after = P / (√3 V cos φ₂)
+    Q_c = P (tan φ₁ − tan φ₂),   I_después = P / (√3 V cos φ₂)
 
 Potencia aparente que se pide al generador = S.
 

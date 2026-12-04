@@ -18,14 +18,14 @@ Fórmula de dilución y sus despejes:
 Factor de dilución, diluyente y proporción:
 
     DF = C1 / C2 = V2 / V1
-    diluent = V2 − V1
-    ratio = 1 : (DF − 1)    stock : diluent
+    diluyente = V2 − V1
+    proporción = 1 : (DF − 1)    madre : diluyente
 
 Dilución seriada de n pasos iguales de factor f:
 
     DF_total = f^n
     C_k = C1 / f^k
-    diluent per tube = (f − 1) × v_transfer
+    diluyente por tubo = (f − 1) × v_transferido
 
 - C1, V1: concentración y volumen de la disolución madre
 - C2, V2: concentración y volumen final de la disolución diluida

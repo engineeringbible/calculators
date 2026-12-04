@@ -27,20 +27,20 @@ Número de Reynolds:
 Factor de fricción (Darcy):
 
     Laminar, Re < 2 300:        f = 64 / Re
-    Turbulent, Colebrook–White: 1/√f = −2 log₁₀( ε/(3.7 D) + 2.51/(Re √f) )   (solved by iteration)
-    Swamee–Jain explicit:       f = 0.25 / [ log₁₀( ε/(3.7 D) + 5.74/Re^0.9 ) ]²
+    Turbulento, Colebrook–White: 1/√f = −2 log₁₀( ε/(3.7 D) + 2.51/(Re √f) )   (resuelta por iteración)
+    Swamee–Jain, explícita:     f = 0.25 / [ log₁₀( ε/(3.7 D) + 5.74/Re^0.9 ) ]²
 
 - ε — rugosidad absoluta de la pared de la tubería, m
 
 Pérdidas:
 
-    h_f  = f (L/D) V² / (2g)             friction head, m of fluid
-    Δp_f = f (L/D) ρ V² / 2              friction pressure drop, Pa
-    Δp_K = ΣK ρ V² / 2                   minor losses, Pa
-    Δp_z = ρ g Δz                        static pressure from elevation, Pa
+    h_f  = f (L/D) V² / (2g)             pérdida de carga por fricción, m de fluido
+    Δp_f = f (L/D) ρ V² / 2              caída de presión por fricción, Pa
+    Δp_K = ΣK ρ V² / 2                   pérdidas locales, Pa
+    Δp_z = ρ g Δz                        presión estática por desnivel, Pa
     Δp_total = Δp_f + Δp_K + Δp_z
     H_total  = Δp_total / (ρ g)
-    H_loss   = (Δp_f + Δp_K) / (ρ g)     friction and fittings only (the suction-line loss of an NPSH check)
+    H_pérdida = (Δp_f + Δp_K) / (ρ g)    solo fricción y accesorios (la pérdida en la aspiración para el NPSH)
 
 - L — longitud de la tubería, m; ρ — densidad, kg/m³; ΣK — suma de coeficientes de pérdidas menores; Δz — altura de la salida sobre la entrada, m; g = 9.80665 m/s²
 

@@ -22,9 +22,9 @@ Energía a partir de la capacidad, y capacidad a partir de la energía:
 
 Límites de las aerolíneas para baterías de iones de litio que llevan los pasajeros (IATA):
 
-    up to 100 Wh          allowed in carry-on
-    over 100, up to 160   airline approval needed
-    over 160 Wh           not allowed in passenger baggage
+    hasta 100 Wh              permitida en cabina
+    de 100 a 160 Wh           con permiso de la aerolínea
+    más de 160 Wh             no permitida en el equipaje del pasajero
 
 Es decir: hasta 100 Wh, permitida en equipaje de mano; de más de 100 hasta 160 Wh, hace falta la aprobación de la aerolínea; por encima de 160 Wh, no permitida en el equipaje de los pasajeros.
 

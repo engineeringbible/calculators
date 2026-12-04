@@ -14,7 +14,7 @@ ASTM B258 define cada calibre a partir de dos puntos fijos, 0000 con 0.4600 in y
 
     d = 0.005 in × 92^((36 − n) / 39)
     A = π × d² / 4
-    area in circular mils = (d in mils)²
+    sección en circular mils = (d en mils)²
 
 Resistencia y peso por unidad de longitud:
 

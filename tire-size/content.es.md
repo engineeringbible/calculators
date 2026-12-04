@@ -22,8 +22,8 @@ Las medidas flotation, como 33x12.50R15, dan D y W en pulgadas:
 Circunferencia, vueltas y velocímetro:
 
     C = π D
-    revs per mile = 63 360 / (π D[in])
-    true speed = reading × D_B / D_A
+    vueltas por milla = 63 360 / (π D[in])
+    velocidad real = lectura × D_B / D_A
 
 - H: altura del flanco; D: diámetro total
 - D_A: el neumático original para el que se ajustó el velocímetro; D_B: el neumático nuevo

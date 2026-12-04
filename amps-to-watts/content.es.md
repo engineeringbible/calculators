@@ -12,9 +12,9 @@ Esta calculadora convierte amperios en vatios para circuitos de CC, monofásicos
 
 Potencia a partir de la corriente:
 
-    DC:            P = V × I
-    single-phase:  P = V × I × cos φ
-    three-phase:   P = √3 × V × I × cos φ
+    CC:            P = V × I
+    monofásica:    P = V × I × cos φ
+    trifásica:     P = √3 × V × I × cos φ
 
 Potencia aparente:
 

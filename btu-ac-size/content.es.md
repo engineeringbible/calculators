@@ -12,7 +12,7 @@ Esta calculadora aplica esa tabla y sus ajustes a tu habitación, y da el result
 
 Capacidad según la tabla de ENERGY STAR para la superficie A, y después los ajustes:
 
-    Q = chart(A) × f_sun + 600 × (people − 2) + 4 000 × kitchen    Btu/h
+    Q = tabla(A) × f_sol + 600 × (personas − 2) + 4 000 × cocina    Btu/h
 
 | Superficie (ft²) | Superficie (m²) | Capacidad (Btu/h) |
 |---|---|---|
@@ -33,7 +33,7 @@ Capacidad según la tabla de ENERGY STAR para la superficie A, y después los aj
 
 Conversiones:
 
-    1 Btu/h = 0.29307 W,   1 ton of refrigeration = 12 000 Btu/h = 3.517 kW
+    1 Btu/h = 0.29307 W,   1 tonelada de refrigeración = 12 000 Btu/h = 3.517 kW
 
 - f_sun — 0.9 para una habitación muy sombreada, 1.1 para una muy soleada, 1 en los demás casos
 - people — ocupantes habituales; la tabla ya cuenta con dos

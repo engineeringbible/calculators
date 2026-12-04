@@ -12,23 +12,23 @@ Esta calculadora cubre las cinco máquinas clásicas: palancas de los tres géne
 
 Ventaja mecánica ideal (relación de desplazamientos) y ventaja mecánica real:
 
-    AMA = W / F,    efficiency η = AMA / IMA
+    VM real = W / F,    rendimiento η = VM real / VM ideal
 
 Palanca, polipasto y torno:
 
-    lever:   IMA = a_e / a_l,   F = W a_l / a_e
-    pulley:  IMA = n,           F = W / (η n)
-    winch:   IMA = R / r,       F = W / (η R / r)
+    palanca:   VM ideal = a_e / a_l,   F = W a_l / a_e
+    polea:     VM ideal = n,           F = W / (η n)
+    torno:     VM ideal = R / r,       F = W / (η R / r)
 
 Plano inclinado, con la fuerza paralela a la pendiente:
 
-    IMA = 1 / sin θ,    F = W (sin θ + μ cos θ)
+    VM ideal = 1 / sen θ,    F = W (sen θ + μ cos θ)
 
 Gato de husillo (Shigley ecs. 8-1, 8-5, 8-6):
 
     T_R = (W d_m / 2) (l + π μ d_m sec α) / (π d_m − μ l sec α) + W μ_c d_c / 2
     T_L = (W d_m / 2) (π μ d_m sec α − l) / (π d_m + μ l sec α) + W μ_c d_c / 2
-    IMA = 2π R / l,    F = T_R / R
+    VM ideal = 2π R / l,    F = T_R / R
 
 - W: carga; F: fuerza aplicada; a_e, a_l: brazos de la fuerza y de la carga desde el apoyo
 - n: ramales de cable que sostienen el motón móvil; R, r: radios de la rueda y del eje
@@ -52,7 +52,7 @@ Un gato de husillo tiene una rosca cuadrada de 32 mm de diámetro exterior, paso
 2. Par en el collarín: 6 400 × 0.08 × 0.040 / 2 = 10.24 N·m, así que el par de subida es de 26.18 N·m.
 3. Par de bajada: −0.466 + 10.24 = 9.77 N·m. La rosca sola dejaría bajar la carga, pero el collarín la retiene.
 4. Fuerza en la palanca: 26.18 / 0.300 = 87.3 N.
-5. IMA = 2π × 300 / 8 = 235.6; AMA = 6 400 / 87.3 = 73.3; rendimiento 31.1 %.
+5. VM ideal = 2π × 300 / 8 = 235.6; VM real = 6 400 / 87.3 = 73.3; rendimiento 31.1 %.
 
 Más de dos tercios de la fuerza se pierden en rozamiento, y es el rozamiento del collarín lo que impide que el gato baje solo.
 

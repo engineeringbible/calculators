@@ -12,17 +12,17 @@ Esta calculadora da la energía y el costo por hora de funcionamiento, por día 
 
 Energía por día de uso:
 
-    E_day = P × duty × hours per day
+    E_día = P × ciclo de trabajo × horas al día
 
 Energía mensual y anual, con el mes medio de 30.44 días:
 
-    E_month = E_day × (days per week / 7) × 30.44
-    E_year  = E_day × (days per week / 7) × 365.25
+    E_mes = E_día × (días por semana / 7) × 30.44
+    E_año = E_día × (días por semana / 7) × 365.25
 
 Costo:
 
-    cost = E [kWh] × price per kWh
-    1 kWh = 1000 W for one hour = 3.6 MJ
+    costo = E [kWh] × precio por kWh
+    1 kWh = 1000 W durante una hora = 3.6 MJ
 
 - P: potencia en funcionamiento, W o kW
 - duty: fracción del tiempo en que la carga consume realmente esa potencia, de 0 a 100 %
