@@ -41,6 +41,8 @@ Annex II defaults (LCV MJ/g; WtT gCO₂e/MJ; Cf CO₂ g/g; CH₄; N₂O; slip): 
 - The ETS treats methane slip with the same engine-class percentages as FuelEU, at GWP 28; the actual MRV monitoring plan may use certified values.
 - Exemptions and special cases (transhipment ports, outermost regions, small islands, public-service routes, ice-class adjustments) are not applied, and the ETS non-surrender penalty (100 EUR/t plus the allowances) is not included.
 
+**From practice (Christos Papandreou):** Companies most often got the cost wrong on the share of the voyage covered (50 % for voyages into or out of the EU, 100 % between EU ports and at berth) and on the phase-in years. With 2026 emissions counted in full and methane included, the argument is now mostly about who pays under the charter.
+
 ## Worked example
 
 A bulk carrier burns 5 000 t of VLSFO and 400 t of MGO in 2025; 30 % of the fuel is used on intra-EEA voyages and in EEA ports, 50 % on voyages to or from non-EEA ports, 20 % elsewhere. No wind assistance, first year of FuelEU, EUA at 70 EUR.

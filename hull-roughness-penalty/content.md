@@ -26,6 +26,8 @@ Schultz (2007) equivalent roughness: as-applied coating 150 µm, deteriorated co
 - The equivalent sand roughness of fouling is an approximation (±30 %); a roughness survey (Rt50) should replace the presets when available.
 - Water properties from the ITTC 35 g/kg table, held at the ends outside 0–35 °C.
 
+**From practice (Christos Papandreou):** Fouling usually costs a few percent of fuel a year, and often 5–15 % before the next cleaning. A long idle period in warm water can add that within weeks. A hull cleaning plus a propeller polish usually wins back most of it; a propeller polish alone wins back about 1 %.
+
 ## Worked example
 
 A 180 m tanker, wetted surface 5 500 m², 12.6 kn in 15 °C sea water, form factor 1.20, 3 200 kW delivered with η_D 0.68, SFOC 175 g/kWh, fuel 550 per tonne, 250 days at sea. Clean hull 150 µm, present condition heavy slime (600 µm).

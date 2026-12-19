@@ -29,6 +29,8 @@ It is for project engineers matching an engine to a propeller, superintendents c
 - The light curve rpm at full power should not exceed 110 % of the SMCR rpm on sea trial (line 9).
 - The torque/speed limit, barred speed ranges and the L1 rating need the engine's own data.
 
+**From practice (Christos Papandreou):** New ships typically run with a light running margin of about 4–7 %. They run heavy with fouling, heavy weather, shallow water and deep draft, and between dockings the operating point creeps towards the engine's limit.
+
 ## Worked example
 
 The propeller design point is 7000 kW at 80 rpm. The margins are 15 % sea, 10 % engine and 5 % light running.

@@ -35,6 +35,8 @@ Checks (Circ.1228 §4.2):
 - The surf-riding and high-wave criteria use L between perpendiculars, as in the circular.
 - The ±10 % and ±20 % bands around resonance are this calculator's reading of "nearly equal"; the circular gives no numbers.
 
+**From practice (Christos Papandreou):** Some masters still use the roll period as a quick check of GM, especially with containers or timber deck cargo.
+
 ## Worked example
 
 A 200 m ship (L_WL 205 m, B 32 m, d 10 m) with a fluid GM of 1.5 m steams at 15 knots.

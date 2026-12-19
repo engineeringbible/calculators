@@ -57,6 +57,8 @@ Cost and emissions:
 - CO₂ is tank-to-wake (combustion only), using the IMO factors. Well-to-wake factors are different and larger.
 - Cost ignores port dues, canal fees, lubricating oil and hire. Price is in any single currency; there is no exchange-rate conversion.
 
+**From practice (Christos Papandreou):** In the data I have seen, the speed exponent runs from about 2.2 to 4 rather than a fixed 3, and it falls as the hull fouls. At slow steaming the cube law also overstates the saving: the engine burns more fuel per kWh at low load, and the generators and boilers burn the same every day. The most common mistake I see in voyage fuel estimates is overestimating how accurate the model is.
+
 ## Worked example
 
 A 3 000 nmi passage at 14 knots. The main engine develops 8 000 kW at 175 g/kWh. Auxiliaries burn 2.5 t/day. No margin, no port time, HFO at 550 $/t.

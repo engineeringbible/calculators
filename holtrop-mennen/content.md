@@ -57,6 +57,8 @@ Powering:
 - lcb is relative to ½L_WL in % of L_WL (negative aft). The paper's example prints −2.02 % relative to ½L_PP; the value that reproduces its intermediates is −0.75 % of L_WL.
 - The open-water efficiency is an input. Use the B-series calculator with the wake and thrust from this page to find it.
 
+**From practice (Christos Papandreou):** Against sea-trial data, near the design condition and for conventional hulls, the estimate is usually within about 5–10 %. It drifts most for unusual hull forms, in ballast, and for ships outside the method's speed and form range. In service, fouling and weather come on top.
+
 ## Worked example
 
 The paper's hypothetical single-screw ship: L_WL 205 m, B 32 m, T 10 m, ∇ 37 500 m³, lcb −0.75 % of L_WL, C_M 0.98, C_WP 0.75, bulb 20 m² at 4 m above keel, transom 16 m², appendages 50 m² with 1+k2 = 1.5, U-shaped stern with Hogner (C_stern +10), 25 knots, 1982 variant.

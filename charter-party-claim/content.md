@@ -30,6 +30,8 @@ It is for charterers and owners checking a performance claim, superintendents pr
 - Currents are corrected only when entered; whether they should be when the charter party is silent is unsettled.
 - Excluded periods, off-hire, interest and the evidence are for the charter party and the tribunal.
 
+**From practice (Christos Papandreou):** In practice, the good-weather definition and the data source decide most claims. Noon-report weather often disagrees with independent weather data, and the current correction is the usual next fight. The most common mistakes on either side: too few good-weather days to be representative, and the "about" allowance handled wrongly, left out where the charter party gives it or used where it does not.
+
 ## Worked example
 
 A ship is warranted at about 14 knots on about 30 t/day. In good weather it sailed 1200 nmi in 90 h and burned 120 t; the passage was 5000 nmi; hire is 15 000 per day and fuel costs 600 per tonne.

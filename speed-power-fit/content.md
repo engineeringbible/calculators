@@ -24,6 +24,8 @@ It is for performance analysts, superintendents tracking hull fouling and the ef
 - A power law is a local description; extrapolation outside the data is flagged.
 - Least squares in log space weights percentage errors equally.
 
+**From practice (Christos Papandreou):** When companies measure hull performance, with ISO 19030 or their own method, what goes wrong is usually the data, not the method: an uncalibrated speed log, noon reports instead of sensors, no filtering for weather, draft and trim, and reference periods too short to compare.
+
 ## Worked example
 
 Eight service points between 11.0 and 15.3 kn, with power from 3573 to 10 776 kW, against sea trial points of the clean hull from 11 to 15 kn.

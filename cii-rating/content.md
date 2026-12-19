@@ -76,6 +76,8 @@ Derived quantities:
 - Reduction factors beyond 2030 do not exist yet; the IMO will decide them in the next review.
 - The rating thresholds use strict comparisons; a value exactly on a boundary is rated in the better band, which is immaterial at realistic precision.
 
+**From practice (Christos Papandreou):** What surprised operators most once ratings became real in 2023: a rating can fall for reasons the crew does not control, such as waiting at anchor, ballast legs and short voyages, and the limit tightens every year, so a ship doing the same work can slip a grade.
+
 ## Worked example
 
 Bulk carrier, 80 000 DWT, reporting year 2026, 60 000 nmi sailed, 5 000 t HFO consumed, no other fuel.

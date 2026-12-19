@@ -48,6 +48,8 @@ Quantities:
 - LCV is not a BDN requirement; use the analysis certificate. Energy and reference-fuel outputs are only as good as that value.
 - No sulphur, water-content, flash-point or compatibility checks; those belong to the fuel analysis.
 
+**From practice (Christos Papandreou):** Density and temperature corrections often explain a gap of a few tonnes in a bunker dispute, and aerated deliveries make the gap worse.
+
 ## Worked example
 
 Delivery of residual fuel: tank tables give 500.0 m³ at 45 °C; the BDN states 985.0 kg/m³ at 15 °C in vacuo, LCV 40.5 MJ/kg, price 550 $/t, BDN quantity 490.0 t.
